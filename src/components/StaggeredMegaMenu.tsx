@@ -4,7 +4,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { gsap } from "gsap";
-import { useReducedMotion } from "motion/react";
 import { megaMenuActions, megaMenuItems } from "@/lib/megaMenu";
 import styles from "./StaggeredMegaMenu.module.css";
 
@@ -13,7 +12,9 @@ const focusableSelector = 'a[href], button:not([disabled]), [tabindex]:not([tabi
 
 export function StaggeredMegaMenu() {
   const [open, setOpen] = useState(false);
-  const reducedMotion = useReducedMotion();
+  const [closing, setClosing] = useState(false);
+  // Native media query avoids loading the motion/react bundle just for a flag.
+  const [reducedMotion, setReducedMotion] = useState(false);
   const overlayRef = useRef<HTMLDivElement>(null);
   const panelRef = useRef<HTMLElement>(null);
   const layerRefs = useRef<Array<HTMLDivElement | null>>([]);
@@ -21,99 +22,77 @@ export function StaggeredMegaMenu() {
   const timelineRef = useRef<gsap.core.Timeline | null>(null);
 
   const closeMenu = useCallback((restoreFocus = true) => {
+    setClosing(true);
     setOpen(false);
     if (restoreFocus) {
       window.requestAnimationFrame(() => triggerRef.current?.focus());
     }
   }, []);
 
-  useLayoutEffect(() => {
-    const panel = panelRef.current;
-    const layers = layerRefs.current.filter(Boolean) as HTMLDivElement[];
-    const overlay = overlayRef.current;
-    if (!panel || !overlay) return;
-
-    gsap.set([panel, ...layers], { xPercent: 105 });
-    const backdrop = overlay.querySelector<HTMLElement>("[data-mega-backdrop]");
-    if (backdrop) gsap.set(backdrop, { opacity: 0 });
+  useEffect(() => {
+    const query = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const update = () => setReducedMotion(query.matches);
+    update();
+    query.addEventListener("change", update);
+    return () => query.removeEventListener("change", update);
   }, []);
 
-  useEffect(() => {
-    const overlay = overlayRef.current;
+  // Build the menu timeline ONCE, then play/reverse it on demand. Rebuilding
+  // timelines and measuring all labels on every click produced a visible pause
+  // against the continuously animated sticky hero.
+  useLayoutEffect(() => {
     const panel = panelRef.current;
+    const overlay = overlayRef.current;
     const layers = layerRefs.current.filter(Boolean) as HTMLDivElement[];
-    if (!overlay || !panel) return;
-
-    timelineRef.current?.kill();
+    if (!panel || !overlay) return;
     const labels = Array.from(panel.querySelectorAll<HTMLElement>("[data-mega-label]"));
     const numbers = Array.from(panel.querySelectorAll<HTMLElement>("[data-mega-number]"));
     const backdrop = overlay.querySelector<HTMLElement>("[data-mega-backdrop]");
 
-    if (reducedMotion) {
-      gsap.set([panel, ...layers], { xPercent: open ? 0 : 105 });
-      if (backdrop) gsap.set(backdrop, { opacity: open ? 1 : 0 });
-      gsap.set(labels, { yPercent: open ? 0 : 120, rotate: 0 });
-      gsap.set(numbers, { opacity: open ? 1 : 0 });
-      return;
-    }
+    gsap.set([panel, ...layers], { xPercent: 105, force3D: true });
+    gsap.set(labels, { yPercent: 115, rotate: 4 });
+    gsap.set(numbers, { opacity: 0 });
+    if (backdrop) gsap.set(backdrop, { opacity: 0 });
 
-    if (open) {
-      gsap.set(labels, { yPercent: 125, rotate: 7 });
-      gsap.set(numbers, { opacity: 0 });
-
-      const tl = gsap.timeline();
-      timelineRef.current = tl;
-      if (backdrop) tl.to(backdrop, { opacity: 1, duration: 0.28, ease: "power2.out" }, 0);
-      layers.forEach((layer, index) => {
-        tl.fromTo(
-          layer,
-          { xPercent: 105 },
-          { xPercent: 0, duration: 0.5, ease: "power4.out" },
-          index * 0.065,
-        );
-      });
-      const panelStart = Math.max(0.12, layers.length * 0.065 + 0.02);
-      tl.fromTo(
-        panel,
-        { xPercent: 105 },
-        { xPercent: 0, duration: 0.66, ease: "power4.out" },
-        panelStart,
-      );
-      tl.to(
-        labels,
-        {
-          yPercent: 0,
-          rotate: 0,
-          duration: 0.9,
-          ease: "power4.out",
-          stagger: 0.075,
-        },
-        panelStart + 0.12,
-      );
-      tl.to(
-        numbers,
-        { opacity: 1, duration: 0.45, ease: "power2.out", stagger: 0.06 },
-        panelStart + 0.2,
-      );
-    } else {
-      const tl = gsap.timeline();
-      timelineRef.current = tl;
-      tl.to([panel, ...layers.slice().reverse()], {
-        xPercent: 105,
-        duration: 0.34,
-        ease: "power3.in",
-        stagger: 0.025,
-      });
-      if (backdrop) tl.to(backdrop, { opacity: 0, duration: 0.2, ease: "power2.in" }, 0.06);
-    }
-
+    const tl = gsap.timeline({ paused: true, onReverseComplete: () => setClosing(false) });
+    if (backdrop) tl.to(backdrop, { opacity: 1, duration: .18, ease: "power1.out" }, 0);
+    layers.forEach((layer, i) => {
+      tl.to(layer, { xPercent: 0, duration: .38, ease: "power3.out", force3D: true }, i * .038);
+    });
+    const panelAt = .065;
+    tl.to(panel, { xPercent: 0, duration: .45, ease: "power3.out", force3D: true }, panelAt);
+    tl.to(labels, { yPercent: 0, rotate: 0, duration: .43, ease: "power3.out", stagger: .028 }, panelAt + .105);
+    tl.to(numbers, { opacity: 1, duration: .24, ease: "power1.out", stagger: .02 }, panelAt + .14);
+    timelineRef.current = tl;
     return () => {
-      timelineRef.current?.kill();
+      tl.kill();
+      timelineRef.current = null;
     };
-  }, [open, reducedMotion]);
+  }, []);
 
   useEffect(() => {
-    if (!open) return;
+    const panel = panelRef.current;
+    const overlay = overlayRef.current;
+    const layers = layerRefs.current.filter(Boolean) as HTMLDivElement[];
+    const tl = timelineRef.current;
+    if (!tl || !panel || !overlay) return;
+    // Pause offscreen visual FX when the menu is in front of them.
+    if (open || closing) document.body.dataset.drtasksMenuOpen = "true";
+    else delete document.body.dataset.drtasksMenuOpen;
+
+    if (reducedMotion) {
+      tl.pause(open ? tl.duration() : 0);
+      if (!open && closing) setClosing(false);
+      return;
+    }
+    if (open) tl.timeScale(1.25).play();
+    else tl.timeScale(1.4).reverse();
+  }, [open, closing, reducedMotion]);
+
+  useEffect(() => () => { delete document.body.dataset.drtasksMenuOpen; }, []);
+
+  useEffect(() => {
+    if (!open && !closing) return;
 
     const panel = panelRef.current;
     if (!panel) return;
@@ -124,7 +103,7 @@ export function StaggeredMegaMenu() {
     const getFocusable = () => Array.from(panel.querySelectorAll<HTMLElement>(focusableSelector))
       .filter((element) => !element.hasAttribute("disabled") && element.getAttribute("aria-hidden") !== "true");
 
-    window.requestAnimationFrame(() => {
+    if (open) window.requestAnimationFrame(() => {
       getFocusable()[0]?.focus();
     });
 
@@ -163,7 +142,7 @@ export function StaggeredMegaMenu() {
       document.body.style.overflow = previousOverflow;
       window.removeEventListener("keydown", handleKeyDown);
     };
-  }, [closeMenu, open]);
+  }, [closeMenu, open, closing]);
 
   const handleNavigate = () => {
     closeMenu(false);
@@ -174,11 +153,14 @@ export function StaggeredMegaMenu() {
       <button
         ref={triggerRef}
         type="button"
-        className={`${styles.trigger} ${open ? styles.triggerOpen : ""}`}
+        className={`${styles.trigger} ${open || closing ? styles.triggerOpen : ""}`}
         aria-label={open ? "Fechar menu completo" : "Abrir menu completo"}
         aria-expanded={open}
         aria-controls={PANEL_ID}
-        onClick={() => setOpen((value) => !value)}
+        onClick={() => {
+          if (open) closeMenu(false);
+          else { document.body.dataset.drtasksMenuOpen = "true"; setClosing(false); setOpen(true); }
+        }}
       >
         <span className={styles.icon} aria-hidden="true">
           <span className={styles.iconLine} />
@@ -188,7 +170,7 @@ export function StaggeredMegaMenu() {
 
       <div
         ref={overlayRef}
-        className={`${styles.overlay} ${open ? styles.overlayOpen : ""}`}
+        className={`${styles.overlay} ${open ? styles.overlayOpen : closing ? styles.overlayClosing : ""}`}
         aria-hidden={!open}
       >
         <button

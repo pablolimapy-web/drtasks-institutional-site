@@ -19,9 +19,9 @@ function indexInOrder(source: string, tokens: string[]) {
 
 test("home uses the approved compact dark commercial composition", () => {
   indexInOrder(page, [
-    "<HomeNarrativeHero />",
+    "<CodropsReferenceHome />",
     "<HomeModulesOverview />",
-    "<HomeCommercialJourney />",
+    "<OperationalEfficiencyStory />",
     "<OriginStory />",
     "<FinalCTA />",
   ]);

@@ -1,10 +1,8 @@
 import { createPageMetadata } from "@/lib/seo";
 import { homeHeroNarrative } from "@/lib/homeCommercialNarrative";
+import { CodropsReferenceHome } from "@/components/home-commercial/CodropsReferenceHome";
 import { Header } from "@/components/Header";
-import { HomeNarrativeHero } from "@/components/home-commercial/HomeNarrativeHero";
-import { HomeMotionOrchestrator } from "@/components/home-commercial/HomeMotionOrchestrator";
 import { HomeModulesOverview } from "@/components/home-commercial/HomeModulesOverview";
-import { HomeCommercialJourney } from "@/components/home-commercial/HomeCommercialJourney";
 import { OperationalEfficiencyStory } from "@/components/home-commercial/OperationalEfficiencyStory";
 import { OperationalProof } from "@/components/home-commercial/OperationalProof";
 import { CompetitiveDifference } from "@/components/home-commercial/CompetitiveDifference";
@@ -19,13 +17,11 @@ export const metadata = createPageMetadata("Gestão operacional conectada", home
 export default function HomePage() {
   return (
     <>
-      <Header />
-      <HomeMotionOrchestrator />
+      <div className={editorial.homeHeader}><Header /></div>
       <main className={editorial.home}>
-        <HomeNarrativeHero />
+        <CodropsReferenceHome />
         <HomeModulesOverview />
         <OperationalEfficiencyStory />
-        <HomeCommercialJourney />
         <OperationalProof />
         <CompetitiveDifference />
         <AIPositioning />

@@ -1,0 +1,173 @@
+/* The Codrops Sticky Grid choreography, adapted to DR.TASKS imagery and brand.
+   One sticky scene: the page itself owns scroll; ScrollTrigger only scrubs time. */
+.root {
+  position: relative;
+  height: 260svh;
+  isolation: isolate;
+  background: #060b13;
+  color: #f2f5fa;
+  font-weight: 400;
+}
+.sticky {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  height: 100svh;
+  overflow: hidden;
+  isolation: isolate;
+  background: #060b13;
+}
+.opening {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  overflow: hidden;
+  background: #061021;
+  transform: translate3d(0,0,0);
+  will-change: transform;
+  pointer-events: none;
+}
+.openingArtwork {
+  position: absolute;
+  inset: -4%;
+  background: url("/hero/drtasks-ribbons-optimized.svg") center / cover no-repeat;
+  transform-origin: 50% 50%;
+  will-change: transform;
+}
+.openingShade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(3,8,16,.04), transparent 42%, rgba(3,8,16,.22));
+}
+.scrollCue {
+  position: absolute;
+  left: 50%;
+  bottom: 10svh;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 17px;
+  color: #ccd6eb;
+  font-size: 10px;
+  letter-spacing: .2em;
+  text-align: center;
+  white-space: nowrap;
+}
+.scrollCue span { font-size: 19px; letter-spacing: 0; }
+.gallery {
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  left: 50%;
+  width: min(790px, 72vw);
+  opacity: 0;
+  visibility: hidden;
+  transform: translate3d(-50%,-50%,0) scale(1);
+  transform-origin: center;
+  will-change: transform;
+  pointer-events: none;
+}
+.galleryGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0,1fr));
+  column-gap: clamp(14px,2.2vw,32px);
+  row-gap: clamp(17px,2.5vw,40px);
+}
+.galleryItem {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border: 0;
+  border-radius: 0;
+  background: #1c2736;
+  backface-visibility: hidden;
+  will-change: transform;
+}
+.galleryImage {
+  object-fit: cover;
+  filter: saturate(.90);
+}
+.message {
+  position: absolute;
+  z-index: 3;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 105px 20px 55px;
+  text-align: center;
+  pointer-events: none;
+}
+.wordmark {
+  margin: 0;
+  color: #f5f7ff;
+  font-size: clamp(74px, 12.5vw, 187px);
+  font-weight: 440;
+  line-height: 1;
+  letter-spacing: -.086em;
+  white-space: nowrap;
+  text-shadow: 0 6px 52px rgba(4,10,19,.53);
+  opacity: 0;
+  visibility: hidden;
+}
+.wordmark span { color: #538bfa; }
+.tagline {
+  margin: clamp(18px, 2.3svh, 32px) 0 0;
+  color: #d4def0;
+  font-size: clamp(17px,1.7vw,25px);
+  font-weight: 400;
+  line-height: 1.48;
+  letter-spacing: -.027em;
+  text-shadow: 0 6px 30px rgba(3,10,21,.65);
+  opacity: 0;
+  visibility: hidden;
+}
+.action {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-top: 23px;
+  padding: 11px 18px;
+  color: #e6edff;
+  font-size: 13px;
+  font-weight: 400;
+  text-decoration: none;
+  border: 0;
+  border-bottom: 1px solid rgba(151,178,232,.45);
+  background: transparent;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: auto;
+}
+.action:hover { color: white; border-color: #f3f7ff; }
+.action:focus-visible { outline: 2px solid #b6cbf8; outline-offset: 6px; }
+@media (max-width: 920px) {
+  .root { height: 240svh; }
+  .gallery { width: min(760px, 86vw); }
+  .message { padding-top: 100px; }
+  .wordmark { font-size: clamp(60px, 12.6vw, 120px); }
+}
+@media (max-width: 620px) {
+  .root { height: 225svh; }
+  .gallery { width: 115vw; }
+  .galleryGrid { gap: 9px; }
+  .galleryItem:nth-child(n + 10) { display: none; }
+  .wordmark { font-size: clamp(56px, 14vw, 82px); }
+  .tagline { font-size: 16px; }
+  .message { padding: 120px 17px 30px; }
+  .scrollCue { bottom: 13svh; }
+  .openingArtwork { inset: -7%; background-position: 48% center; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .root { height: auto; }
+  .sticky { position: relative; height: auto; min-height: 100svh; padding: 100px 0 90px; }
+  .opening { display: none; }
+  .gallery { position: relative; inset: auto; width: min(810px, 90vw); margin: 0 auto; opacity: 1; visibility: visible; transform: none; }
+  .galleryItem { transform: none!important; }
+  .message { position: relative; padding: 55px 20px 20px; }
+  .wordmark, .tagline, .action { opacity: 1; visibility: visible; transform: none!important; }
+}

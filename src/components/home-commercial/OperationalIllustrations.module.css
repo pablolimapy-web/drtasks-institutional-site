@@ -1,0 +1,64 @@
+/* Scroll decides when a composition enters; independent keyframes keep each
+ * vector part alive while the visitor rests on the station. */
+.artwork { display: block; width: 100%; height: auto; overflow: visible; color: #adc8fc; }
+.artwork [data-draw] { stroke-dasharray: 1; stroke-dashoffset: calc(1 - var(--station-draw, .1)); vector-effect: non-scaling-stroke; }
+.artwork text { font-family: inherit; font-weight: 400; user-select: none; }
+.eyebrowText { fill: #8199bf; font-size: 10px; letter-spacing: 2.1px; }
+.ambientText { fill: #6f8ab4; font-size: 10px; letter-spacing: 1.2px; }
+.nodeLabel { fill: #9ab2d6; font-size: 12px; letter-spacing: 1.25px; }
+.valueText { fill: #e6eeff; font-size: 30px; letter-spacing: -1.8px; }
+.receiptValue { fill: #e4eeff; font-size: 27px; letter-spacing: -1.3px; }
+.aura { opacity: calc(.38 + var(--station-enter, .5) * .62); }
+.arcA { transform: translate3d(calc((1 - var(--station-enter, 0)) * -22px),0,0); transform-origin: 280px 200px; }
+.arcB { transform: translate3d(calc((1 - var(--station-enter, 0)) * 24px),0,0); transform-origin: 280px 200px; }
+.backPaper { transform-origin: 265px 200px; transform: translate3d(calc((1 - var(--station-enter, 0)) * -26px), calc((1 - var(--station-enter, 0)) * 18px), 0) rotate(calc((1 - var(--station-enter, 0)) * -8deg)); opacity: calc(.35 + var(--station-enter, 0) * .65); }
+.frontPaper { transform-origin: 280px 201px; transform: translate3d(0, calc((1 - var(--station-enter, 0)) * 35px), 0) rotate(calc((1 - var(--station-enter, 0)) * 6deg)); }
+.note { opacity: var(--station-enter, 0); transform: translate3d(0,calc((1 - var(--station-enter, 0)) * 20px),0); }
+.firstNode { transform-origin: 122px 222px; transform: scale(calc(.5 + var(--station-enter, 0) * .5)); opacity: var(--station-enter, 0); }
+.midNode { transform-origin: 278px 136px; transform: scale(calc(.65 + var(--station-enter, 0) * .35)); }
+.lastNode { transform-origin: 435px 222px; transform: scale(calc(.3 + var(--station-draw, 0) * .7)); opacity: var(--station-enter, 0); }
+.movingSatellite { transform: translate3d(calc((1 - var(--station-enter, 0)) * -35px), calc((1 - var(--station-enter, 0)) * 20px), 0); opacity: var(--station-draw, 0); }
+.personSilhouette { opacity: var(--station-enter, 0); transform: translate3d(0,calc((1 - var(--station-enter, 0)) * 29px),0); }
+.approvalSignature { transform-origin: 337px 267px; transform: scale(calc(.18 + var(--station-draw, 0) * .82)) rotate(calc((1 - var(--station-draw, 0)) * -28deg)); opacity: var(--station-enter, 0); }
+.receiptBody { transform-origin: 280px 180px; transform: translate3d(0,calc((1 - var(--station-enter, 0)) * 50px),0) rotate(calc((1 - var(--station-enter, 0)) * -5deg)); }
+.coinOne { transform-origin: 392px 226px; transform: translate3d(calc((1 - var(--station-enter, 0)) * 65px), calc((1 - var(--station-enter, 0)) * -40px), 0) rotate(calc((1 - var(--station-draw, 0)) * 90deg)); opacity: var(--station-enter, 0); }
+.coinTwo { transform-origin: 166px 269px; transform: translate3d(calc((1 - var(--station-enter, 0)) * -55px),calc((1 - var(--station-enter, 0)) * 37px),0); opacity: var(--station-enter, 0); }
+.bankArchitecture { transform-origin: 280px 205px; transform: translate3d(0, calc((1 - var(--station-enter, 0)) * 42px), 0); }
+.matchCore { transform-origin: 280px 231px; transform: scale(calc(.52 + var(--station-draw, 0) * .48)); }
+.streamLeft { transform: translate3d(calc((1 - var(--station-enter, 0)) * -39px),0,0); opacity: var(--station-enter, 0); }
+.streamRight { transform: translate3d(calc((1 - var(--station-enter, 0)) * 39px),0,0); opacity: var(--station-enter, 0); }
+.livingMark { transform-origin: 429px 276px; }
+:global([data-film-station][data-active="true"]) .livingMark,
+:global([data-film-station][data-active="true"]) .movingSatellite { animation: livingPulse 2.5s ease-in-out infinite alternate; }
+@keyframes livingPulse { from { opacity: .58; } to { opacity: 1; } }
+
+/* A live animation clock per illustrated component. The scroll transform stays
+   intact: `translate`, `rotate` and `scale` compose with the vector transforms. */
+:global([data-film-station][data-active="true"]) .backPaper { animation: gentleFloat 4.5s ease-in-out infinite alternate; }
+:global([data-film-station][data-active="true"]) .frontPaper { animation: gentleFloat 4s ease-in-out infinite alternate-reverse; }
+:global([data-film-station][data-active="true"]) .frontPaper text { animation: vectorGlow 3.8s ease-in-out infinite; }
+:global([data-film-station][data-active="true"]) .note { animation: detailDrift 3.6s ease-in-out infinite alternate; }
+:global([data-film-station][data-active="true"]) .firstNode { animation: nodeBeat 2.7s ease-in-out infinite; }
+:global([data-film-station][data-active="true"]) .midNode { animation: gentleFloat 3.8s ease-in-out infinite alternate; }
+:global([data-film-station][data-active="true"]) .lastNode { animation: nodeBeat 3.4s ease-in-out infinite -1s; }
+:global([data-film-station][data-active="true"]) .movingSatellite { animation: detailDrift 2.6s ease-in-out infinite alternate; }
+:global([data-film-station][data-active="true"]) .personSilhouette { animation: gentleFloat 4.4s ease-in-out infinite alternate; }
+:global([data-film-station][data-active="true"]) .approvalSignature { animation: approvalBeat 3.5s ease-in-out infinite; }
+:global([data-film-station][data-active="true"]) .receiptBody { animation: gentleFloat 4.1s ease-in-out infinite alternate; }
+:global([data-film-station][data-active="true"]) .coinOne { animation: coinOrbit 3.3s ease-in-out infinite alternate; }
+:global([data-film-station][data-active="true"]) .coinTwo { animation: coinOrbit 4.1s ease-in-out infinite alternate-reverse; }
+:global([data-film-station][data-active="true"]) .bankArchitecture { animation: gentleFloat 5.2s ease-in-out infinite alternate; }
+:global([data-film-station][data-active="true"]) .streamLeft { animation: bankStream 2.7s ease-in-out infinite alternate; }
+:global([data-film-station][data-active="true"]) .streamRight { animation: bankStream 2.7s ease-in-out infinite alternate-reverse; }
+:global([data-film-station][data-active="true"]) .matchCore { animation: nodeBeat 2.6s ease-in-out infinite; }
+:global([data-film-station][data-active="true"]) .livingMark { animation: markTwinkle 2.2s ease-in-out infinite; }
+@keyframes gentleFloat { from { translate: 0 4px; rotate: -1deg; } to { translate: 0 -7px; rotate: 1deg; } }
+@keyframes detailDrift { from { translate: -6px 4px; opacity: .55; } to { translate: 7px -9px; opacity: 1; } }
+@keyframes vectorGlow { 0%,100% { opacity: .76; } 55% { opacity: 1; } }
+@keyframes nodeBeat { 0%,100% { scale: .94; } 50% { scale: 1.08; } }
+@keyframes approvalBeat { 0%,100% { scale: 1; rotate: 0deg; } 45% { scale: 1.08; rotate: 2deg; } }
+@keyframes coinOrbit { from { translate: -5px 9px; rotate: -6deg; } to { translate: 9px -9px; rotate: 8deg; } }
+@keyframes bankStream { from { translate: -8px 0; opacity: .55; } to { translate: 8px 0; opacity: 1; } }
+@keyframes markTwinkle { 0%,100% { opacity: .5; scale: .85; } 50% { opacity: 1; scale: 1.25; } }
+
+@media (prefers-reduced-motion: reduce) { .artwork * { animation: none !important; transition: none !important; } }

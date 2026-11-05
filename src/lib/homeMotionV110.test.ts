@@ -22,7 +22,8 @@ test("V110 orchestrates viewport motion without replacing module story animation
   assert.match(source, /IntersectionObserver/);
   assert.match(source, /prefers-reduced-motion: reduce/);
   assert.match(source, /data-home-reveal-state/);
-  assert.match(page, /HomeMotionOrchestrator/);
+  assert.doesNotMatch(page, /<HomeMotionOrchestrator\s*\/>/);
+  assert.match(page, /<CodropsReferenceHome\s*\/>/);
 });
 
 test("V110 assigns semantic motion roles to the static commercial sections", () => {

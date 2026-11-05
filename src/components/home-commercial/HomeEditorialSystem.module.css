@@ -31,3 +31,10 @@
     --home-section-body: 15px;
   }
 }
+
+/* Keep the original global navigation above the isolated sticky grid and make
+   the fixed mega menu independent of the gallery overflow clipping. */
+.homeHeader {
+  position: relative;
+  z-index: 200;
+}

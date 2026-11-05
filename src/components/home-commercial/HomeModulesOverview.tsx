@@ -103,7 +103,7 @@ export function HomeModulesOverview() {
 
         <nav className={styles.list} aria-label="Módulos do Dr. Tasks">
           {homeCommercialModules.map((module) => (
-            <Link className={styles.item} href={`#${module.anchor}`} key={module.id} data-module={module.id}>
+            <Link className={styles.item} href={module.href} id={module.anchor} key={module.id} data-module={module.id}>
               <span className={styles.topline}>
                 <span className={styles.index}>{module.index}</span>
                 <span className={styles.icon}>{moduleIcons[module.id]}</span>

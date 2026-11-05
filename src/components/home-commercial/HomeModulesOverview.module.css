@@ -93,7 +93,7 @@
 }
 
 .section[data-visible="true"] .list::after {
-  animation: networkPulse 5.8s cubic-bezier(0.4, 0, 0.2, 1) 1.2s infinite;
+  animation: networkPulse 1.4s cubic-bezier(0.4, 0, 0.2, 1) 1.2s 1 both;
 }
 
 .item {

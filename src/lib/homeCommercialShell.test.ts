@@ -12,7 +12,7 @@ test("module overview is sourced from the single commercial module list", () => 
   const source = fs.readFileSync(overview, "utf8");
   assert.match(source, /homeCommercialModules\.map/);
   assert.match(source, /id="modulos"/);
-  assert.match(source, /`#\$\{module\.anchor\}`/);
+  assert.match(source, /href=\{module\.href\} id=\{module\.anchor\}/);
   assert.equal((source.match(/FluxOS/g) ?? []).length, 0, "overview must not duplicate literal module labels");
 });
 

@@ -48,8 +48,8 @@ test("V104 adds the approved commercial narrative without adding new narrative-l
     const source = read(`src/components/home-commercial/${component}.tsx`);
     assert.doesNotMatch(source, /useNarrativeLoop|setInterval|setTimeout|requestAnimationFrame/);
   }
-  assert.ok(page.indexOf("<OperationalEfficiencyStory />") < page.indexOf("<HomeCommercialJourney />"));
-  assert.ok(page.indexOf("<OperationalProof />") > page.indexOf("<HomeCommercialJourney />"));
+  assert.ok(page.indexOf("<CodropsReferenceHome />") < page.indexOf("<OperationalEfficiencyStory />"));
+  assert.ok(page.indexOf("<OperationalProof />") > page.indexOf("<OperationalEfficiencyStory />"));
   assert.ok(page.indexOf("<CompetitiveDifference />") > page.indexOf("<OperationalProof />"));
   assert.ok(page.indexOf("<AIPositioning />") > page.indexOf("<CompetitiveDifference />"));
 });

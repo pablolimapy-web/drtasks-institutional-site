@@ -16,7 +16,7 @@ test("module overview preserves the approved eight-module map instead of the rej
 
 test("module map keeps real navigation, focus and existing reduced-motion reveal guardrails", () => {
   assert.match(source, /homeCommercialModules\.map/);
-  assert.match(source, /href=\{`#\$\{module\.anchor\}`\}/);
+  assert.match(source, /href=\{module\.href\} id=\{module\.anchor\}/);
   assert.match(source, /data-module=\{module\.id\}/);
   assert.match(css, /focus-visible/);
   assert.match(css, /prefers-reduced-motion:\s*reduce/);

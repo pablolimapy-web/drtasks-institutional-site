@@ -89,15 +89,18 @@
   visibility: visible;
   pointer-events: auto;
 }
+.overlayClosing { visibility: visible; pointer-events: none; }
 
 .backdrop {
   position: absolute;
   inset: 0;
   border: 0;
   padding: 0;
-  background: rgba(8, 17, 34, 0.2);
-  backdrop-filter: blur(4px);
-  -webkit-backdrop-filter: blur(4px);
+  /* A full-viewport backdrop blur made the 4K hero and SVG waves repaint
+     during menu entry. A translucent solid scrim is GPU-friendly. */
+  background: rgba(6, 14, 31, 0.54);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
   opacity: 0;
   cursor: default;
 }
@@ -109,8 +112,12 @@
   right: 0;
   width: min(46vw, 720px);
   height: 100dvh;
-  will-change: transform;
+  /* Reserve transform layers only while visible to save GPU memory. */
+  will-change: auto;
 }
+
+.overlayOpen .layer,
+.overlayOpen .panel { will-change: transform; }
 
 .layer {
   pointer-events: none;
@@ -490,4 +497,10 @@
   .triggerOpen:hover .icon {
     transform: none !important;
   }
+}
+
+/* Avoid animating a costly all-screen blur or moving the hero underneath. */
+.overlayOpen .backdrop { backdrop-filter: none; -webkit-backdrop-filter: none; }
+@media (prefers-reduced-motion: reduce) {
+  .trigger, .icon, .iconLine, .item { transition-duration: .01ms !important; }
 }

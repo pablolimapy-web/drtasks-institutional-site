@@ -7,7 +7,9 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "test:unit": "node --experimental-strip-types --test src/lib/*.test.ts"
+    "test:unit": "node --experimental-strip-types --test src/lib/*.test.ts",
+    "setup:topography": "node scripts/install-reactbits-topography.mjs",
+    "verify:topography": "node scripts/install-reactbits-topography.mjs --check"
   },
   "dependencies": {
     "@react-spring/web": "10.0.3",

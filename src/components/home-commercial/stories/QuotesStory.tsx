@@ -51,7 +51,7 @@ export function QuotesStory() {
               <article
                 className={styles.proposal}
                 data-proposal={proposal.id}
-                data-selected={proposal.selected ? "true" : undefined}
+                data-selected={"selected" in proposal && proposal.selected ? "true" : undefined}
                 key={proposal.id}
               >
                 <span className={styles.paperIcon}><ProposalGlyph id={proposal.id} /></span>
