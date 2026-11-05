@@ -25,6 +25,8 @@ const DIRECTIONS = { forward: [0, 1], backward: [0, -1], left: [-1, 0], right: [
 const HOVER_EFFECTS = ['lift', 'trace', 'light'];
 const MARKER_STYLES = { plus: 0, dots: 1 };
 const MARKER_SPACING = 1.25;
+// Buildings on the terrain (units of terrain frequency space).
+const CITY = { block: '1.6', lots: '3', edge: '0.018', street: '0.07', zoneScale: '0.33', zoneMin: '-0.06', emptyBlocks: '40.0', maxBase: '0.62', downtown: '-0.02', pitch: '0.75' };
 
 const COMMON = `
 precision highp float;
@@ -69,7 +71,7 @@ vec2 octave(vec2 p, vec2 shift) {
   return vec2(1.6 * p.x - 1.2 * p.y, 1.2 * p.x + 1.6 * p.y) + shift;
 }
 
-float relief(vec2 t) {
+float terrain(vec2 t) {
   vec2 p = t * uFrequency;
   vec2 w = vec2(noise(p * 0.42 + uMorph), noise(p * 0.42 - uMorph.yx + vec2(5.2, 1.3)));
   p += w * 0.8;
@@ -80,6 +82,64 @@ float relief(vec2 t) {
   n += noise(p) * 0.04;
   float s = log(1.0 + exp(7.0 * (3.0 * n + 0.05))) / 7.0;
   return s * s * 1.4 + 0.1 * n;
+}
+
+
+// DR.TASKS — a city standing on the terrain, part of the same height field:
+// walls carry the same contour lines (floors), roofs the same light and fog,
+// and everything travels with the landscape.
+//  - towns cluster where a low-frequency "zone" noise is high and the ground
+//    is low; each block is levelled and split into ${CITY.lots}×${CITY.lots} lots with streets;
+//  - downtown lots: towers on a podium, some with a setback crown;
+//  - residential lots: houses with gable roofs (1–2 storeys), gardens.
+float box(vec2 q, vec2 s) {
+  vec2 d = abs(q) - s;
+  return 1.0 - smoothstep(-${CITY.edge}, ${CITY.edge}, max(d.x, d.y));
+}
+
+float relief(vec2 t) {
+  float ground = terrain(t);
+  vec2 p = t * uFrequency;
+  vec2 id = floor(p / ${CITY.block});
+  vec2 l = p - id * ${CITY.block};
+  float zone = noise(id * ${CITY.zoneScale} + vec2(3.7, 9.1));
+  if (zone < ${CITY.zoneMin}) return ground;
+  uint hb = lattice(ivec2(id) + ivec2(913, 271));
+  if (float(hb & 255u) < ${CITY.emptyBlocks}) return ground;
+  float base = terrain((id + 0.5) * ${CITY.block} / uFrequency);
+  if (base > ${CITY.maxBase}) return ground;
+  // level the block (a cleared, built-up plateau)
+  float site = box(l - 0.5 * ${CITY.block}, vec2(0.5 * ${CITY.block} - 0.06)) ;
+  float level = mix(ground, base, smoothstep(0.0, 1.0, site));
+  // which lot, and where inside it
+  float lot = ${CITY.block} / ${CITY.lots}.0;
+  vec2 li = floor(l / lot);
+  vec2 q = l - (li + 0.5) * lot;
+  uint h = lattice(ivec2(id * ${CITY.lots}.0 + li) + ivec2(-517, 829));
+  float r1 = float(h & 255u) / 255.0, r2 = float((h >> 8u) & 255u) / 255.0;
+  float r3 = float((h >> 16u) & 255u) / 255.0, r4 = float(h >> 24u) / 255.0;
+  if (r1 < 0.16) return level;                       // garden / empty lot
+  float half_ = 0.5 * lot - ${CITY.street};
+  float downtown = smoothstep(${CITY.downtown} - 0.08, ${CITY.downtown} + 0.08, zone);
+  if (r4 < downtown) {
+    // tower on a podium, optional setback crown
+    vec2 s = vec2(half_ * (0.72 + 0.28 * r2), half_ * (0.72 + 0.28 * r3));
+    float podium = base + 0.06 + 0.05 * r3;
+    float hgt = base + 0.5 + 0.85 * r2 + 0.4 * max(zone, 0.0);
+    float hgtV = max(level, podium * box(q, s) + level * (1.0 - box(q, s)));
+    vec2 st = s * (0.62 + 0.15 * r1);
+    hgtV = max(hgtV, mix(level, hgt, box(q, st)));
+    if (r3 > 0.4) hgtV = max(hgtV, mix(level, hgt + 0.16 + 0.18 * r1, box(q, st * 0.6)));
+    return hgtV;
+  }
+  // house with a gable roof, ridge along the longer side
+  bool turn = r2 > 0.5;
+  vec2 qq = turn ? q.yx : q;
+  vec2 s = vec2(half_ * (0.78 + 0.2 * r3), half_ * (0.52 + 0.18 * r1));
+  float walls = base + (r3 > 0.6 ? 0.26 : 0.16);
+  float roof = max(0.0, s.y - abs(qq.y)) * ${CITY.pitch};
+  float house = mix(level, walls + roof, box(qq, s));
+  return max(level, house);
 }
 
 float swell(vec2 t) {
@@ -561,7 +621,7 @@ const noise = (x, y) => {
   return top + (d + (e - d) * ux - top) * uy;
 };
 
-const relief = (tx, tz, frequency, morphX, morphZ) => {
+const terrainRelief = (tx, tz, frequency, morphX, morphZ) => {
   let px = tx * frequency;
   let pz = tz * frequency;
   const wx = noise(px * 0.42 + morphX, pz * 0.42 + morphZ);
@@ -575,6 +635,59 @@ const relief = (tx, tz, frequency, morphX, morphZ) => {
   n += noise(1.6 * qx - 1.2 * qz + 1.9, 1.2 * qx + 1.6 * qz + 8.3) * 0.04;
   const s = Math.log(1 + Math.exp(7 * (3 * n + 0.05))) / 7;
   return s * s * 1.4 + 0.1 * n;
+};
+
+
+// Mirror of the GLSL relief() with the city, used for pointer picking.
+const cityNum = key => Number(CITY[key]);
+const boxMask = (qx, qz, sx, sz) => {
+  const d = Math.max(Math.abs(qx) - sx, Math.abs(qz) - sz);
+  const e = cityNum('edge');
+  const t = clamp((d + e) / (2 * e), 0, 1);
+  return 1 - t * t * (3 - 2 * t);
+};
+const relief = (tx, tz, frequency, morphX, morphZ) => {
+  const ground = terrainRelief(tx, tz, frequency, morphX, morphZ);
+  const B = cityNum('block'), lots = cityNum('lots');
+  const px = tx * frequency, pz = tz * frequency;
+  const ix = Math.floor(px / B), iz = Math.floor(pz / B);
+  const lx = px - ix * B, lz = pz - iz * B;
+  const zone = noise(ix * cityNum('zoneScale') + 3.7, iz * cityNum('zoneScale') + 9.1);
+  if (zone < cityNum('zoneMin')) return ground;
+  const hb = lattice(ix + 913, iz + 271);
+  if ((hb & 255) < cityNum('emptyBlocks')) return ground;
+  const base = terrainRelief(((ix + 0.5) * B) / frequency, ((iz + 0.5) * B) / frequency, frequency, morphX, morphZ);
+  if (base > cityNum('maxBase')) return ground;
+  const mix = (a, b, m) => a + (b - a) * m;
+  const sm = x => { const t = clamp(x, 0, 1); return t * t * (3 - 2 * t); };
+  const site = boxMask(lx - 0.5 * B, lz - 0.5 * B, 0.5 * B - 0.06, 0.5 * B - 0.06);
+  const level = mix(ground, base, sm(site));
+  const lot = B / lots;
+  const lix = Math.floor(lx / lot), liz = Math.floor(lz / lot);
+  const qx = lx - (lix + 0.5) * lot, qz = lz - (liz + 0.5) * lot;
+  const h = lattice(ix * lots + lix - 517, iz * lots + liz + 829);
+  const r1 = (h & 255) / 255, r2 = ((h >>> 8) & 255) / 255, r3 = ((h >>> 16) & 255) / 255, r4 = (h >>> 24) / 255;
+  if (r1 < 0.16) return level;
+  const half = 0.5 * lot - cityNum('street');
+  const dt = cityNum('downtown');
+  const downtown = sm((zone - (dt - 0.08)) / 0.16);
+  if (r4 < downtown) {
+    const sx = half * (0.72 + 0.28 * r2), sz = half * (0.72 + 0.28 * r3);
+    const podium = base + 0.06 + 0.05 * r3;
+    const hgt = base + 0.5 + 0.85 * r2 + 0.4 * Math.max(zone, 0);
+    const m0 = boxMask(qx, qz, sx, sz);
+    let v = Math.max(level, podium * m0 + level * (1 - m0));
+    const k = 0.62 + 0.15 * r1;
+    v = Math.max(v, mix(level, hgt, boxMask(qx, qz, sx * k, sz * k)));
+    if (r3 > 0.4) v = Math.max(v, mix(level, hgt + 0.16 + 0.18 * r1, boxMask(qx, qz, sx * k * 0.6, sz * k * 0.6)));
+    return v;
+  }
+  const turn = r2 > 0.5;
+  const ax = turn ? qz : qx, ay = turn ? qx : qz;
+  const sx = half * (0.78 + 0.2 * r3), sy = half * (0.52 + 0.18 * r1);
+  const walls = base + (r3 > 0.6 ? 0.26 : 0.16);
+  const roof = Math.max(0, sy - Math.abs(ay)) * cityNum('pitch');
+  return Math.max(level, mix(level, walls + roof, boxMask(ax, ay, sx, sy)));
 };
 
 const fineDetail = (tx, tz, frequency) => {

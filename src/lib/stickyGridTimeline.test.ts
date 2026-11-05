@@ -19,8 +19,9 @@ test("V19 retains the reference grid choreography with DR.TASKS branding", () =>
   assert.match(page, /<CodropsReferenceHome\s*\/>/);
   assert.match(component, /Gestão que acompanha/);
   assert.match(page, /<Header \/>/);
-  assert.match(component, /DR\.TASKS<\/h1>/);
-  assert.match(component, /IMAGE_ORIGIN/);
+  assert.match(component, /dr-tasks-wordmark\.svg" alt="DR TASKS"/);
+  assert.match(component, /\/home-grid\/dashboard\.webp/);
+  assert.match(component, /<GalleryIconTile/);
   assert.match(component, /galleryImages/);
   assert.match(component, /Conhecer o DR\.TASKS/);
   assert.doesNotMatch(component, /product\/overview|drtasks-ribbons-optimized/);

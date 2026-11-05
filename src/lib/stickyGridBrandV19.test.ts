@@ -11,7 +11,7 @@ test("original DR.TASKS header replaces Codrops menu and promotional label", () 
   assert.match(page, /import \{ Header \}/);
   assert.match(page, /<Header \/>/);
   assert.doesNotMatch(home, /styles\.sponsor|styles\.infos|styles\.frameContainer|With Readymag/);
-  assert.match(home, /DR\.TASKS<\/h1>/);
+  assert.match(home, /<img src="\/brand\/dr-tasks-wordmark\.svg" alt="DR TASKS"/);
 });
 
 test("React Bits contours replace the old ribbons without an extra page scroll loop", () => {

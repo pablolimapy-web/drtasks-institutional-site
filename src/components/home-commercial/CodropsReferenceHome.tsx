@@ -11,6 +11,11 @@ import dynamic from "next/dynamic";
 // The renderer includes an isolated Strict Mode-safe teardown.
 const Topography = dynamic(() => import("@/components/motion/TopographyStrictMode"), { ssr: false });
 import Link from "next/link";
+import { Archivo } from "next/font/google";
+import { GalleryIconTile, type GalleryIcon } from "./GalleryIconTile";
+
+// Wide, heavy geometric sans — the closest match to the DR TASKS wordmark.
+const brandFont = Archivo({ subsets: ["latin"], axes: ["wdth"], variable: "--font-brand", display: "swap" });
 
 /**
  * A direct Next.js/React port of Theo Plawinski's MIT-licensed Codrops
@@ -21,11 +26,25 @@ import Link from "next/link";
  * DR.TASKS brand integration: the original navigation is restored and the
  * sticky grid keeps its reference choreography while the cover carries our art.
  */
-const IMAGE_ORIGIN = "https://tympanus.net/Tutorials/StickyGridScroll";
-const galleryImages = Array.from({ length: 12 }, (_, index) => ({
-  id: index + 1,
-  src: `${IMAGE_ORIGIN}/${index + 1}.webp`,
-}));
+// Sticky grid tiles: real DR TASKS screens alternating with animated icons.
+// 3 columns; the pattern keeps screens and icons in a checkerboard.
+type GalleryTile =
+  | { id: number; kind: "screen"; src: string }
+  | { id: number; kind: "icon"; icon: GalleryIcon; title: string; caption: string };
+const galleryImages: GalleryTile[] = [
+  { id: 1, kind: "screen", src: "/home-grid/dashboard.webp" },
+  { id: 2, kind: "icon", icon: "obra", title: "Obras", caption: "Cada etapa da obra acompanhada de perto" },
+  { id: 3, kind: "screen", src: "/home-grid/financeiro.webp" },
+  { id: 4, kind: "icon", icon: "ordem", title: "Ordens de serviço", caption: "Checklists que andam junto com a equipe" },
+  { id: 5, kind: "screen", src: "/home-grid/estagios.webp" },
+  { id: 6, kind: "icon", icon: "aprovacao", title: "Aprovações", caption: "Quem aprovou, quando e por quê" },
+  { id: 7, kind: "screen", src: "/home-grid/solicitacoes.webp" },
+  { id: 8, kind: "icon", icon: "fluxo", title: "Fluxo por estágios", caption: "Do pedido à entrega, sem perder o fio" },
+  { id: 9, kind: "screen", src: "/home-grid/controle.webp" },
+  { id: 10, kind: "icon", icon: "financeiro", title: "Financeiro", caption: "Do orçamento ao banco, conciliado" },
+  { id: 11, kind: "screen", src: "/home-grid/ordens.webp" },
+  { id: 12, kind: "icon", icon: "campo", title: "Registro de campo", caption: "Fotos, local e documentos da obra" },
+];
 
 export function CodropsReferenceHome() {
   const rootRef = useRef<HTMLElement>(null);
@@ -191,7 +210,7 @@ export function CodropsReferenceHome() {
   }, []);
 
   return (
-    <section id="codrops-reference" ref={rootRef} className={styles.replica} aria-label="Apresentação DR.TASKS com Sticky Grid Scroll">
+    <section id="codrops-reference" ref={rootRef} className={`${styles.replica} ${brandFont.variable}`} aria-label="Apresentação DR.TASKS com Sticky Grid Scroll">
       <div className={styles.intro} data-codrops-intro>
         <figure className={styles.media}>
           <div className={styles.mediaArtwork} data-codrops-intro-artwork>
@@ -222,15 +241,23 @@ export function CodropsReferenceHome() {
       <section ref={mainRef} className={styles.main} aria-label="Sticky Grid Scroll — grade animada">
         <div ref={wrapperRef} className={styles.sticky}>
           <div className={styles.content}>
-            <h1 ref={titleRef} className={styles.title}>DR.TASKS</h1>
+            <h1 ref={titleRef} className={styles.title}>
+              {/* The wordmark itself (vector trace of /brand/dr-tasks-wordmark.png). */}
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/brand/dr-tasks-wordmark.svg" alt="DR TASKS" className={styles.titleMark} width={2212} height={392} />
+            </h1>
             <p ref={descriptionRef} className={styles.description}>Da obra à aprovação. Do financeiro ao banco. Uma operação conectada, do início ao fim.</p>
             <Link ref={buttonRef} href="/demo" className={styles.readTutorial}>Conhecer o DR.TASKS</Link>
           </div>
           <div className={styles.gallery} aria-hidden="true">
             <ul ref={galleryRef} className={styles.galleryGrid}>
-              {galleryImages.map((item) => <li className={styles.galleryItem} data-codrops-tile key={item.id}>
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={item.src} alt="" className={styles.galleryImage} loading={item.id <= 6 ? "eager" : "lazy"} />
+              {galleryImages.map((item) => <li className={styles.galleryItem} data-codrops-tile data-tile-kind={item.kind} key={item.id}>
+                {item.kind === "screen" ? (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img src={item.src} alt="" className={styles.galleryImage} loading={item.id <= 6 ? "eager" : "lazy"} />
+                ) : (
+                  <GalleryIconTile icon={item.icon} title={item.title} caption={item.caption} />
+                )}
               </li>)}
             </ul>
           </div>

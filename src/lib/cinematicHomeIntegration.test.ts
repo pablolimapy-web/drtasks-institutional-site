@@ -29,7 +29,8 @@ test("one GSAP timeline maps native scrolling to entry, zoom, dispersion and rev
 });
 
 test("reference preserves original imagery and article action while product sections remain intact", () => {
-  assert.match(component, /IMAGE_ORIGIN/);
+  assert.match(component, /\/home-grid\/dashboard\.webp/);
+  assert.match(component, /<GalleryIconTile/);
   assert.match(component, /12/);
   assert.match(component, /Conhecer o DR\.TASKS/);
   assert.match(stylesheet, /height: 425vh/);

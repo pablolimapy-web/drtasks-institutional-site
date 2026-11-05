@@ -582,3 +582,78 @@
   width: 100%;
   height: 100%;
 }
+
+/* V25 — black sticky section; typography follows the DR TASKS wordmark
+   (wide, heavy geometric sans in the brand blue), subtitles in white. */
+.replica, .main, .sticky { background: #000; color: #fff; }
+.title {
+  font-family: var(--font-brand), "Arial Black", Arial, sans-serif;
+  font-weight: 800;
+  font-stretch: 125%;
+  font-variation-settings: "wdth" 125;
+  letter-spacing: -.035em;
+  line-height: 1;
+  color: #2b62e3;
+  text-transform: uppercase;
+}
+.description, .readTutorial {
+  font-family: var(--font-brand), Arial, sans-serif;
+  color: #fff;
+}
+.description { font-weight: 500; letter-spacing: .01em; }
+.readTutorial { font-weight: 700; letter-spacing: .14em; }
+.replica a:focus-visible { outline-color: #8fb2ff; }
+@media (max-width: 700px) {
+  .title { font-size: clamp(40px, 11.5vw, 84px); }
+}
+
+/* V26 — the title IS the wordmark (vector), identical to the header logo. */
+.title { width: min(56vw, 1040px); line-height: 0; font-size: 0; }
+.titleMark { display: block; width: 100%; height: auto; }
+@media (max-width: 700px) {
+  .title { width: 86vw; }
+}
+
+/* V27 — slimmer, smaller wordmark title; charcoal instead of pure black. */
+.replica, .main, .sticky { background: #1b1d22; }
+.title { width: min(44vw, 820px); }
+@media (max-width: 700px) {
+  .title { width: 74vw; }
+}
+
+/* V28 — product grid: interface screens + interactive icon tiles; lighter
+   subtitle; "Conhecer" as the brand-blue button. */
+.galleryItem { background: #262931; }
+.galleryItem[data-tile-kind="icon"] { pointer-events: auto; }
+.galleryItem[data-tile-kind="screen"] { box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .08); }
+.galleryImage { object-position: left top; }
+.description {
+  font-weight: 300;
+  color: rgba(255, 255, 255, .82);
+  letter-spacing: .005em;
+  line-height: 1.6;
+}
+.readTutorial {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 0 26px;
+  border-radius: 12px;
+  background: #1c55c9;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .06em;
+  box-shadow: 0 12px 32px rgba(28, 85, 201, .35);
+  transition: background .2s ease, transform .2s ease, box-shadow .2s ease;
+}
+.replica a.readTutorial:hover {
+  background: #2a63de;
+  text-decoration: none;
+  transform: translateY(-2px);
+  box-shadow: 0 16px 40px rgba(28, 85, 201, .45);
+}
+/* Keep the blue wordmark readable when it crosses the blue icon tiles. */
+.titleMark { filter: drop-shadow(0 6px 28px rgba(8, 12, 24, .55)) drop-shadow(0 0 2px rgba(8, 12, 24, .35)); }
