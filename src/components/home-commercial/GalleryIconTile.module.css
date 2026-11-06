@@ -1,87 +1,67 @@
+/* The illustrations read --station-enter (assembly) and --station-draw
+   (stroke drawing) from 0 to 1. Registering them lets CSS animate both. */
+@property --station-enter { syntax: "<number>"; inherits: true; initial-value: 1; }
+@property --station-draw { syntax: "<number>"; inherits: true; initial-value: 1; }
+
 .tile {
-  --speed: 1;
+  --station-enter: 1;
+  --station-draw: 1;
   position: absolute;
   inset: 0;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  padding: 9%;
-  color: #fff;
-  background:
-    radial-gradient(120% 90% at 78% 12%, rgba(120, 165, 255, .42), transparent 55%),
-    linear-gradient(155deg, #2a63de 0%, #1c55c9 45%, #0d2f7d 100%);
+  align-items: center;
+  justify-content: center;
+  gap: 7%;
   pointer-events: auto;
   cursor: default;
-  transition: filter .35s ease;
 }
-.tile::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border: 1px solid rgba(255, 255, 255, .14);
-  pointer-events: none;
-}
-.tile:hover { --speed: .45; filter: brightness(1.12); }
+.tile[data-in-view="false"] { --station-enter: 0; --station-draw: 0; }
+.tile[data-in-view="true"] { animation: assemble 1.8s cubic-bezier(.2, .7, .2, 1) both; }
+.tile[data-in-view="true"]:hover { animation: assembleAgain 1.5s cubic-bezier(.2, .7, .2, 1) both; }
 
-.icon {
-  width: 52%;
-  height: auto;
-  fill: none;
-  stroke: #fff;
-  stroke-width: 2.6;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  overflow: visible;
-  transition: transform .45s cubic-bezier(.2, .8, .2, 1);
+.art {
+  width: 90%;
+  background: transparent;
+  transition: transform .5s cubic-bezier(.2, .8, .2, 1), filter .5s ease;
 }
-.tile:hover .icon { transform: scale(1.08) translateY(-2%); }
-.fill { fill: rgba(255, 255, 255, .92); stroke: none; }
-.dim { stroke-opacity: .45; }
+.tile:hover .art {
+  transform: scale(1.035);
+  filter: brightness(1.12);
+}
 
-.label { display: flex; flex-direction: column; gap: .35em; text-align: left; }
-.label strong {
+.label {
+  margin: 0;
   font-family: var(--font-brand), Arial, sans-serif;
-  font-weight: 700;
-  font-size: clamp(13px, 1.25vw, 22px);
-  letter-spacing: -.01em;
-  line-height: 1.1;
+  font-weight: 500;
+  font-size: clamp(10px, .82vw, 14px);
+  letter-spacing: .035em;
+  text-transform: none;
+  color: #dbe6ff;
+  max-width: 100%;
+  text-align: center;
+  text-wrap: balance;
 }
-.label span {
-  font-family: var(--font-brand), Arial, sans-serif;
-  font-weight: 300;
-  font-size: clamp(10px, .78vw, 14px);
-  line-height: 1.35;
-  color: rgba(255, 255, 255, .78);
+.label span { color: #6f8fd0; margin-right: .35em; }
+
+@keyframes assemble {
+  0% { --station-enter: 0; --station-draw: 0; }
+  45% { --station-enter: 1; }
+  100% { --station-enter: 1; --station-draw: 1; }
+}
+@keyframes assembleAgain {
+  0% { --station-enter: .35; --station-draw: 0; }
+  40% { --station-enter: 1; }
+  100% { --station-enter: 1; --station-draw: 1; }
 }
 
-/* --- idle motion (faster on hover through --speed) ---------------------- */
-@media (prefers-reduced-motion: no-preference) {
-  .jib { transform-box: view-box; transform-origin: 42px 27px; animation: jib calc(7s * var(--speed)) ease-in-out infinite alternate; }
-  .hook { animation: hook calc(3.2s * var(--speed)) ease-in-out infinite alternate; }
-  .tick { stroke-dasharray: 22; animation: tick calc(3.6s * var(--speed)) ease-in-out infinite; }
-  .stamp { animation: stamp calc(3.4s * var(--speed)) cubic-bezier(.5, 0, .3, 1) infinite; }
-  .seal { animation: seal calc(3.4s * var(--speed)) ease-out infinite; }
-  .bar { transform-box: fill-box; transform-origin: 50% 100%; animation: bar calc(3s * var(--speed)) ease-in-out infinite alternate; }
-  .trend { stroke-dasharray: 90; animation: trend calc(3s * var(--speed)) ease-in-out infinite alternate; }
-  .pin { animation: pin calc(2.6s * var(--speed)) cubic-bezier(.4, 0, .2, 1) infinite; }
-  .ping { transform-box: fill-box; transform-origin: center; animation: ping calc(2.6s * var(--speed)) ease-out infinite; }
-  .token { animation: token calc(4.4s * var(--speed)) cubic-bezier(.6, 0, .3, 1) infinite; }
-}
-@keyframes jib { from { transform: scaleX(1); } to { transform: scaleX(.55); } }
-@keyframes hook { from { transform: translateY(0); } to { transform: translateY(-16px); } }
-@keyframes tick { 0%, 10% { stroke-dashoffset: 22; } 35%, 85% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 22; } }
-@keyframes stamp { 0%, 20% { transform: translate(0, -18px); } 42% { transform: translate(-22px, 14px); } 52%, 70% { transform: translate(-22px, 10px); } 100% { transform: translate(0, -18px); } }
-@keyframes seal { 0%, 42% { opacity: 0; } 50%, 85% { opacity: 1; } 100% { opacity: 0; } }
-@keyframes bar { from { transform: scaleY(.55); } to { transform: scaleY(1); } }
-@keyframes trend { from { stroke-dashoffset: 90; } to { stroke-dashoffset: 0; } }
-@keyframes pin { 0% { transform: translateY(-14px); } 35%, 100% { transform: translateY(0); } }
-@keyframes ping { 0%, 30% { transform: scale(.4); opacity: 0; } 40% { opacity: .9; } 100% { transform: scale(2.2); opacity: 0; } }
-@keyframes token {
-  0%, 12% { transform: translateX(0); }
-  25%, 37% { transform: translateX(25px); }
-  50%, 62% { transform: translateX(50px); }
-  75%, 90% { transform: translateX(76px); }
-  100% { transform: translateX(0); opacity: 0; }
-}
-
+:global(body[data-drtasks-menu-open="true"]) .tile,
 :global(body[data-drtasks-menu-open="true"]) .tile * { animation-play-state: paused !important; }
+@media (prefers-reduced-motion: reduce) {
+  .tile, .tile[data-in-view], .tile[data-in-view]:hover { animation: none; --station-enter: 1; --station-draw: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .art { transition: none; }
+  .tile:hover .art { transform: none; }
+}

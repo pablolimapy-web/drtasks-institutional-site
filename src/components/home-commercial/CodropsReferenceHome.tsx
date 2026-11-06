@@ -30,20 +30,31 @@ const brandFont = Archivo({ subsets: ["latin"], axes: ["wdth"], variable: "--fon
 // 3 columns; the pattern keeps screens and icons in a checkerboard.
 type GalleryTile =
   | { id: number; kind: "screen"; src: string }
-  | { id: number; kind: "icon"; icon: GalleryIcon; title: string; caption: string };
+  | { id: number; kind: "icon"; icon: GalleryIcon; index: string; title: string };
 const galleryImages: GalleryTile[] = [
   { id: 1, kind: "screen", src: "/home-grid/dashboard.webp" },
-  { id: 2, kind: "icon", icon: "obra", title: "Obras", caption: "Cada etapa da obra acompanhada de perto" },
+  { id: 2, kind: "icon", icon: "document", index: "01", title: "Ordem de serviço" },
   { id: 3, kind: "screen", src: "/home-grid/financeiro.webp" },
-  { id: 4, kind: "icon", icon: "ordem", title: "Ordens de serviço", caption: "Checklists que andam junto com a equipe" },
+  { id: 4, kind: "icon", icon: "layers", index: "02", title: "Etapas" },
   { id: 5, kind: "screen", src: "/home-grid/estagios.webp" },
-  { id: 6, kind: "icon", icon: "aprovacao", title: "Aprovações", caption: "Quem aprovou, quando e por quê" },
+  { id: 6, kind: "icon", icon: "person", index: "03", title: "Aprovação" },
   { id: 7, kind: "screen", src: "/home-grid/solicitacoes.webp" },
-  { id: 8, kind: "icon", icon: "fluxo", title: "Fluxo por estágios", caption: "Do pedido à entrega, sem perder o fio" },
+  { id: 8, kind: "icon", icon: "receipt", index: "04", title: "Pagamento" },
   { id: 9, kind: "screen", src: "/home-grid/controle.webp" },
-  { id: 10, kind: "icon", icon: "financeiro", title: "Financeiro", caption: "Do orçamento ao banco, conciliado" },
+  { id: 10, kind: "icon", icon: "bank", index: "05", title: "Banco e conciliação" },
   { id: 11, kind: "screen", src: "/home-grid/ordens.webp" },
-  { id: 12, kind: "icon", icon: "campo", title: "Registro de campo", caption: "Fotos, local e documentos da obra" },
+  { id: 12, kind: "screen", src: "/home-grid/linha-do-tempo.webp" },
+];
+
+// Final composition: three icons on each side of the wordmark, never below
+// the button. Positions live in CodropsReferenceHome.module.css (V33).
+const finalIconSet: { icon: GalleryIcon; title: string; side: "left" | "right" }[] = [
+  { icon: "document", title: "Ordem de serviço", side: "left" },
+  { icon: "obra", title: "Obra", side: "left" },
+  { icon: "person", title: "Aprovação", side: "left" },
+  { icon: "layers", title: "Etapas", side: "right" },
+  { icon: "bank", title: "Banco e conciliação", side: "right" },
+  { icon: "receipt", title: "Pagamento", side: "right" },
 ];
 
 export function CodropsReferenceHome() {
@@ -52,6 +63,7 @@ export function CodropsReferenceHome() {
   const wrapperRef = useRef<HTMLDivElement>(null);
   const galleryRef = useRef<HTMLUListElement>(null);
   const titleRef = useRef<HTMLHeadingElement>(null);
+  const finalIconsRef = useRef<HTMLDivElement>(null);
   const descriptionRef = useRef<HTMLParagraphElement>(null);
   const buttonRef = useRef<HTMLAnchorElement>(null);
 
@@ -61,14 +73,23 @@ export function CodropsReferenceHome() {
     const root = rootRef.current;
     const gallery = galleryRef.current;
     const title = titleRef.current;
+    const finalIcons = finalIconsRef.current;
     const description = descriptionRef.current;
     const button = buttonRef.current;
     const intro = root?.querySelector<HTMLElement>("[data-codrops-intro]");
     const introArtwork = root?.querySelector<HTMLElement>("[data-codrops-intro-artwork]");
     const introCaption = root?.querySelector<HTMLElement>("[data-codrops-intro-caption]");
-    if (!root || !main || !wrapper || !gallery || !title || !description || !button || !intro || !introArtwork || !introCaption) return;
+    if (!root || !main || !wrapper || !gallery || !title || !finalIcons || !description || !button || !intro || !introArtwork || !introCaption) return;
 
     gsap.registerPlugin(ScrollTrigger);
+    // Final icons lean toward the cursor (3D tilt + depth parallax, CSS-driven).
+    const onPointer = (event: PointerEvent) => {
+      const box = wrapper.getBoundingClientRect();
+      finalIcons.style.setProperty("--mx", (((event.clientX - box.left) / box.width) * 2 - 1).toFixed(3));
+      finalIcons.style.setProperty("--my", (((event.clientY - box.top) / box.height) * 2 - 1).toFixed(3));
+    };
+    const tilt = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (tilt) wrapper.addEventListener("pointermove", onPointer);
     // Topography owns its canvas animation and pauses outside the viewport.
     // No overlapping WebGL renderer is mounted beside it.
     const mm = gsap.matchMedia();
@@ -105,6 +126,7 @@ export function CodropsReferenceHome() {
 
         gsap.set([description, button], { autoAlpha: 0, pointerEvents: "none" });
         gsap.set(title, { yPercent: titleOffset });
+        gsap.set(finalIcons, { autoAlpha: 0, y: 24 });
         // Never hide the whole gallery: the offscreen initial transforms of
         // the three columns control the entrance. Hiding its parent made all
         // 12 images disappear when the visibility tween was not advanced.
@@ -187,6 +209,9 @@ export function CodropsReferenceHome() {
           .add(reveal, 0)
           .add(zoom, "-=0.42")
           .to(title, { yPercent: 0, duration: .85, ease: "power2.inOut" }, "-=0.4")
+          // Final composition: the screens leave, only the journey icons stay.
+          .to(gallery, { autoAlpha: 0, duration: .5, ease: "power1.out" }, "-=0.6")
+          .to(finalIcons, { autoAlpha: 1, y: 0, duration: .65, ease: "power2.out" }, "<")
           .to([description, button], {
             autoAlpha: 1,
             duration: .55,
@@ -204,6 +229,7 @@ export function CodropsReferenceHome() {
     }, root);
 
     return () => {
+      wrapper.removeEventListener("pointermove", onPointer);
       mm.revert();
       ctx.revert();
     };
@@ -241,6 +267,13 @@ export function CodropsReferenceHome() {
       <section ref={mainRef} className={styles.main} aria-label="Sticky Grid Scroll — grade animada">
         <div ref={wrapperRef} className={styles.sticky}>
           <div className={styles.content}>
+            <div ref={finalIconsRef} className={styles.finalIcons} aria-hidden="true">
+              {finalIconSet.map((item) => (
+                <div className={styles.finalIcon} data-icon={item.icon} data-side={item.side} key={item.icon}>
+                  <GalleryIconTile icon={item.icon} index="" title={item.title} showLabel={false} />
+                </div>
+              ))}
+            </div>
             <h1 ref={titleRef} className={styles.title}>
               {/* The wordmark itself (vector trace of /brand/dr-tasks-wordmark.png). */}
               {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -256,7 +289,7 @@ export function CodropsReferenceHome() {
                   // eslint-disable-next-line @next/next/no-img-element
                   <img src={item.src} alt="" className={styles.galleryImage} loading={item.id <= 6 ? "eager" : "lazy"} />
                 ) : (
-                  <GalleryIconTile icon={item.icon} title={item.title} caption={item.caption} />
+                  <GalleryIconTile icon={item.icon} index={item.index} title={item.title} showLabel={false} />
                 )}
               </li>)}
             </ul>

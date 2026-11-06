@@ -62,3 +62,16 @@
 @keyframes markTwinkle { 0%,100% { opacity: .5; scale: .85; } 50% { opacity: 1; scale: 1.25; } }
 
 @media (prefers-reduced-motion: reduce) { .artwork * { animation: none !important; transition: none !important; } }
+
+/* Gallery artwork is open linework: no plates, filled badges or halos. */
+.artwork[data-bare] { background: transparent; }
+.artwork[data-bare] path,
+.artwork[data-bare] circle { fill: none; }
+.artwork[data-bare] .ambientText { display: none; }
+.artwork[data-bare] .eyebrowText { fill: #afc3e3; letter-spacing: 1.3px; }
+.artwork[data-bare] .nodeLabel { fill: #b7c9e6; letter-spacing: .7px; }
+.artwork[data-bare] .backPaper { opacity: .55; }
+.artwork[data-bare] .livingMark,
+.artwork[data-bare] .movingSatellite circle:first-child,
+.artwork[data-bare] .streamLeft circle,
+.artwork[data-bare] .streamRight circle { fill: #adc8fc; }

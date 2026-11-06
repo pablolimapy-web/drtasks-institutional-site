@@ -176,7 +176,7 @@
   top: 50%;
   left: 50%;
   transform: translate3d(-50%, -50%, 0);
-  width: 51.111vw;
+  width: 60vw;
   pointer-events: none;
   /* Column transforms (not parent visibility) control when tiles enter. */
   will-change: transform;
@@ -186,8 +186,10 @@
   display: grid;
   list-style: none;
   grid-template-columns: repeat(3, minmax(0,1fr));
-  column-gap: 2.222vw;
-  row-gap: 2.778vw;
+  column-gap: clamp(36px, 4.5vw, 88px);
+  row-gap: clamp(48px, 5.5vw, 108px);
+  padding: 0;
+  margin: 0;
 }
 .galleryItem {
   display: block;
@@ -210,8 +212,8 @@
 }
 @media (max-width: 1024px) {
   .title { width: 92vw; font-size: clamp(60px, 7.4vw, 110px); }
-  .gallery { width: 65vw; }
-  .galleryGrid { gap: 22px; }
+  .gallery { width: 76vw; }
+  .galleryGrid { column-gap: 32px; row-gap: 48px; }
 }
 @media (max-width: 700px) {
   .frame { padding: 20px 16px; gap: 16px; grid-template-columns: 1fr; grid-template-areas: "infos" "sponsor" "tags" "author"; grid-template-rows: auto auto 1fr auto; }
@@ -225,7 +227,7 @@
   .content { height: auto; }
   .title { white-space: normal; font-size: clamp(44px, 10vw, 80px); width: 100%; }
   .gallery { position: relative; width: min(620px, 100%); top: auto; left: auto; transform: none; margin: 50px auto 0; }
-  .galleryGrid { gap: 10px; }
+  .galleryGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 22px; row-gap: 36px; }
   .galleryItem { transform: none; }
   .description { font-size: 12px; }
 }
@@ -657,3 +659,128 @@
 }
 /* Keep the blue wordmark readable when it crosses the blue icon tiles. */
 .titleMark { filter: drop-shadow(0 6px 28px rgba(8, 12, 24, .55)) drop-shadow(0 0 2px rgba(8, 12, 24, .35)); }
+
+/* V29 — icon tiles have no background: the illustration floats on the section. */
+.galleryItem[data-tile-kind="icon"] { background: transparent; overflow: visible; }
+
+/* The final composition brings the operational journey back beside the brand. */
+.finalIcons {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: clamp(16px, 2vw, 36px);
+  width: min(60vw, 960px);
+  margin-bottom: clamp(24px, 4vh, 44px);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+.finalIcon { position: relative; height: clamp(90px, 9vw, 145px); }
+@media (max-width: 1024px) {
+  .finalIcons { width: 86vw; gap: 12px; }
+}
+@media (max-width: 700px), (prefers-reduced-motion: reduce) {
+  .finalIcons { display: none; }
+}
+
+/* V30 — final icons scattered around the wordmark, no text, each floating
+   on its own rhythm (the illustrations keep their internal motion). */
+.finalIcons {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: auto;
+  margin: 0;
+  z-index: 0;
+}
+.finalIcon {
+  position: absolute;
+  height: auto;
+  aspect-ratio: 1;
+  width: var(--size);
+  left: var(--x);
+  top: var(--y);
+  rotate: var(--tilt, 0deg);
+  pointer-events: auto;
+  animation: finalIconDrift var(--drift, 9s) ease-in-out var(--delay, 0s) infinite alternate;
+}
+.finalIcon[data-icon="document"] { --x: 9%;  --y: 13%; --size: clamp(110px, 11vw, 190px); --tilt: -7deg; --drift: 8.5s; }
+.finalIcon[data-icon="layers"]   { --x: 70%; --y: 8%;  --size: clamp(120px, 13vw, 220px); --tilt: 4deg;  --drift: 10s; --delay: -3s; }
+.finalIcon[data-icon="person"]   { --x: 13%; --y: 60%; --size: clamp(100px, 10vw, 175px); --tilt: 5deg;  --drift: 9.5s; --delay: -6s; }
+.finalIcon[data-icon="receipt"]  { --x: 81%; --y: 52%; --size: clamp(105px, 10.5vw, 180px); --tilt: -5deg; --drift: 11s; --delay: -2s; }
+.finalIcon[data-icon="bank"]     { --x: 63%; --y: 74%; --size: clamp(90px, 8.5vw, 150px); --tilt: 3deg;  --drift: 8s;  --delay: -4.5s; }
+.content > :not(.finalIcons) { position: relative; z-index: 1; }
+@keyframes finalIconDrift {
+  from { translate: -6px 8px; }
+  to { translate: 8px -10px; }
+}
+@media (max-width: 1024px) {
+  .finalIcons { width: auto; }
+  .finalIcon[data-icon="layers"] { --x: 66%; }
+  .finalIcon[data-icon="receipt"] { --x: 76%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .finalIcon { animation: none; }
+}
+
+/* V31 — larger final icons, placed clear of the wordmark and the button. */
+.finalIcon[data-icon="document"] { --x: 6%;  --y: 6%;  --size: clamp(150px, 15vw, 270px); }
+.finalIcon[data-icon="layers"]   { --x: 73%; --y: 3%;  --size: clamp(165px, 17vw, 300px); }
+.finalIcon[data-icon="person"]   { --x: 9%;  --y: 55%; --size: clamp(145px, 14.5vw, 260px); }
+.finalIcon[data-icon="receipt"]  { --x: 78%; --y: 50%; --size: clamp(150px, 15vw, 270px); }
+.finalIcon[data-icon="bank"]     { --x: 61%; --y: 68%; --size: clamp(135px, 13vw, 235px); }
+@media (max-width: 1024px) {
+  .finalIcon[data-icon="layers"] { --x: 68%; }
+  .finalIcon[data-icon="receipt"] { --x: 72%; }
+}
+
+/* V32 — balanced composition: mirrored pairs around the wordmark and the
+   bank closing the vertical axis. --x/--y are each icon's CENTER. */
+.finalIcon {
+  --size: clamp(150px, 12.5vw, 230px);
+  margin-left: calc(var(--size) / -2);
+  margin-top: calc(var(--size) / -2);
+}
+.finalIcon[data-icon="document"] { --x: 17%; --y: 27%; --size: clamp(150px, 12.5vw, 230px); --tilt: -6deg; --drift: 9s;  --delay: 0s; }
+.finalIcon[data-icon="layers"]   { --x: 83%; --y: 27%; --size: clamp(150px, 12.5vw, 230px); --tilt: 6deg;  --drift: 9s;  --delay: -4.5s; }
+.finalIcon[data-icon="person"]   { --x: 21%; --y: 70%; --size: clamp(150px, 12.5vw, 230px); --tilt: 5deg;  --drift: 10s; --delay: -2s; }
+.finalIcon[data-icon="receipt"]  { --x: 79%; --y: 70%; --size: clamp(150px, 12.5vw, 230px); --tilt: -5deg; --drift: 10s; --delay: -7s; }
+.finalIcon[data-icon="bank"]     { --x: 50%; --y: 86%; --size: clamp(130px, 10.5vw, 195px); --tilt: 0deg;  --drift: 8s;  --delay: -3s; }
+@media (max-width: 1024px) {
+  .finalIcon[data-icon="document"] { --x: 14%; }
+  .finalIcon[data-icon="layers"]   { --x: 86%; }
+  .finalIcon[data-icon="person"]   { --x: 16%; }
+  .finalIcon[data-icon="receipt"]  { --x: 84%; }
+}
+
+/* V33 — three icons per side, scattered, kept away from the wordmark and the
+   button (nothing below the button). --x/--y are each icon's CENTER. */
+.finalIcon[data-icon="document"] { --x: 15%; --y: 22%; --size: clamp(140px, 11.5vw, 215px); --tilt: -6deg; --drift: 9s;   --delay: 0s; }
+.finalIcon[data-icon="obra"]     { --x: 6.5%; --y: 54%; --size: clamp(120px, 10vw, 185px);  --tilt: 3deg;  --drift: 10.5s; --delay: -5s; }
+.finalIcon[data-icon="person"]   { --x: 19%; --y: 79%; --size: clamp(140px, 11.5vw, 215px); --tilt: 5deg;  --drift: 9.5s; --delay: -2s; }
+.finalIcon[data-icon="layers"]   { --x: 85%; --y: 22%; --size: clamp(140px, 11.5vw, 215px); --tilt: 6deg;  --drift: 9s;   --delay: -4.5s; }
+.finalIcon[data-icon="bank"]     { --x: 93.5%; --y: 54%; --size: clamp(120px, 10vw, 185px); --tilt: -3deg; --drift: 10.5s; --delay: -1s; }
+.finalIcon[data-icon="receipt"]  { --x: 81%; --y: 79%; --size: clamp(140px, 11.5vw, 215px); --tilt: -5deg; --drift: 9.5s; --delay: -7s; }
+@media (max-width: 1024px) {
+  .finalIcon[data-icon="document"] { --x: 13%; }
+  .finalIcon[data-icon="person"]   { --x: 15%; }
+  .finalIcon[data-icon="layers"]   { --x: 87%; }
+  .finalIcon[data-icon="receipt"]  { --x: 85%; }
+}
+
+/* V34 — icons lean toward the cursor: 3D tilt + depth parallax. Outer icons
+   (obra, bank) sit "closer" and move more. Composes with the drift animation
+   (which uses the separate translate/rotate properties). */
+.finalIcons { --mx: 0; --my: 0; perspective: 900px; }
+.finalIcon {
+  --depth: 16;
+  transform:
+    translate3d(calc(var(--mx) * var(--depth) * 1px), calc(var(--my) * var(--depth) * 1px), 0)
+    rotateY(calc(var(--mx) * 16deg))
+    rotateX(calc(var(--my) * -16deg));
+  transition: transform .7s cubic-bezier(.2, .8, .2, 1);
+  transform-style: preserve-3d;
+}
+.finalIcon[data-icon="obra"], .finalIcon[data-icon="bank"] { --depth: 30; }
+@media (prefers-reduced-motion: reduce) {
+  .finalIcon { transform: none; transition: none; }
+}

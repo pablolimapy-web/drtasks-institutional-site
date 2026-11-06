@@ -22,8 +22,10 @@ export function Header() {
         </Link>
 
         <div className={styles.actions}>
-          <Link className={`button button-primary button-small ${styles.demoButton}`} href={primaryCta.href} data-eva-trigger="header">
-            Falar com a Eva
+          {/* Eva is always one click away in the floating button; the header
+              carries the other primary action. */}
+          <Link className={`button button-primary button-small ${styles.demoButton}`} href={primaryCta.href}>
+            {primaryCta.label}
           </Link>
           <StaggeredMegaMenu />
         </div>

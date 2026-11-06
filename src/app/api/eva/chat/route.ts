@@ -16,6 +16,26 @@ function extractText(payload: any) {
   return assistant?.content || "";
 }
 
+// Finds an encaminhar_whatsapp tool call anywhere in the chat output.
+function findHandoff(node: any, depth = 0): { nome?: string; motivo?: string } | null {
+  if (!node || typeof node !== "object" || depth > 8) return null;
+  const fn = node.function;
+  if (fn?.name === "encaminhar_whatsapp" || node.name === "encaminhar_whatsapp") {
+    const raw = fn?.arguments ?? node.arguments;
+    try {
+      const args = typeof raw === "string" ? JSON.parse(raw) : raw || {};
+      return { nome: args.nome, motivo: args.motivo };
+    } catch {
+      return {};
+    }
+  }
+  for (const value of Object.values(node)) {
+    const found = findHandoff(value, depth + 1);
+    if (found) return found;
+  }
+  return null;
+}
+
 export async function POST(request: Request) {
   const apiKey = process.env.VAPI_PRIVATE_API_KEY;
   const assistantId = process.env.VAPI_ASSISTANT_ID || process.env.NEXT_PUBLIC_VAPI_ASSISTANT_ID;
@@ -69,5 +89,6 @@ export async function POST(request: Request) {
   return NextResponse.json({
     chatId: data?.id,
     response: extractText(data),
+    handoff: findHandoff(data),
   });
 }

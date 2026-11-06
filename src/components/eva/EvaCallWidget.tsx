@@ -52,6 +52,28 @@ type VapiMessage = {
   }>;
 };
 
+type Handoff = { nome: string; motivo: string };
+
+// Team WhatsApp (digits only, with country code). Empty → hand-off falls back to /demo.
+const WHATSAPP_NUMBER = (process.env.NEXT_PUBLIC_EVA_WHATSAPP_NUMBER || "").replace(/\D/g, "");
+const HANDOFF_PATTERN = /(atendente|humano|pessoa|algu[eé]m da equipe|whats|zap|suporte|falar com (o )?comercial)/i;
+
+// Turns http(s) URLs in Eva's replies into links.
+function linkify(text: string) {
+  return text.split(/(https?:\/\/[^\s)]+)/g).map((part, i) =>
+    /^https?:\/\//.test(part)
+      ? <a key={i} href={part.replace(/[.,;!?]+$/, "")} target="_blank" rel="noopener noreferrer">{part}</a>
+      : part,
+  );
+}
+
+function whatsappUrl(handoff: Handoff) {
+  const parts = ["Olá! Vim pelo site do DR TASKS (conversa com a Eva)."];
+  if (handoff.nome) parts.push(`Nome: ${handoff.nome}.`);
+  if (handoff.motivo) parts.push(`Assunto: ${handoff.motivo}.`);
+  return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(parts.join(" "))}`;
+}
+
 type DataLayerWindow = Window & {
   dataLayer?: Array<Record<string, unknown>>;
   DrTasksWidget?: RuntimeConfig & {
@@ -134,6 +156,17 @@ function createRingtone() {
   };
 }
 
+const FALLBACK_ANSWERS: [RegExp, string][] = [
+  [/(cust|pre[cç]o|valor|plano|quanto)/i, "Os valores ainda não estão publicados: os primeiros planos estão em validação. Na demonstração entendemos o tamanho da sua operação e apresentamos as condições para o seu cenário."],
+  [/(construtor|obra|engenharia|reforma)/i, "Sim! O DR TASKS nasceu para operações com obras: cada OS, etapa, aprovação, pagamento e conciliação bancária fica ligada à obra de origem, com responsável e prazo visíveis."],
+  [/(funciona|o que [eé]|como)/i, "O DR TASKS conecta a operação de ponta a ponta: a ordem de serviço abre o trabalho, as etapas mostram onde cada obra está, as aprovações ficam registradas e o financeiro acompanha do pedido à conciliação, tudo no mesmo rastro."],
+];
+
+function fallbackAnswer(text: string) {
+  const match = FALLBACK_ANSWERS.find(([pattern]) => pattern.test(text));
+  return match ? match[1] : "Boa pergunta! Para te responder com precisão, o melhor caminho é uma demonstração rápida com um especialista. Use \"Agendar demonstração\" aqui embaixo.";
+}
+
 export function EvaCallWidget() {
   const [open, setOpen] = useState(false);
   const [callState, setCallState] = useState<CallState>("idle");
@@ -150,6 +183,15 @@ export function EvaCallWidget() {
   const [chatInput, setChatInput] = useState("");
   const [chatBusy, setChatBusy] = useState(false);
   const [chatId, setChatId] = useState<string | undefined>();
+  const threadRef = useRef<HTMLDivElement>(null);
+  const [handoff, setHandoff] = useState<Handoff | null>(null);
+  // Visitor answered (or skipped) the post-call form; independent of CRM success.
+  const [leadStep, setLeadStep] = useState<"open" | "sent" | "skipped">("open");
+  // Voice needs getUserMedia, which browsers only expose on HTTPS/localhost.
+  const [voiceSupported, setVoiceSupported] = useState(true);
+  useEffect(() => {
+    setVoiceSupported(Boolean(window.isSecureContext && navigator.mediaDevices?.getUserMedia));
+  }, []);
 
   const vapiRef = useRef<Vapi | null>(null);
   const ringtoneStopRef = useRef<(() => void) | null>(null);
@@ -221,6 +263,20 @@ export function EvaCallWidget() {
         void persistLead(next, "assistant_tool");
       }
 
+      if (name === "encaminhar_whatsapp") {
+        const next: Handoff = { nome: String(args.nome || ""), motivo: String(args.motivo || "") };
+        setHandoff(next);
+        analytics("whatsapp_handoff", { origin: "assistant_tool" });
+        const phone = String(args.telefone || "");
+        if (phone || next.nome) {
+          setLead((current) => {
+            const merged = { ...current, name: current.name || next.nome, whatsapp: current.whatsapp || phone };
+            void persistLead(merged, "whatsapp_handoff");
+            return merged;
+          });
+        }
+      }
+
       if (name === "meeting_scheduled") {
         const nextTime = String(args.bestTime || args.best_time || args.period || "");
         setLead((current) => {
@@ -230,7 +286,7 @@ export function EvaCallWidget() {
         });
       }
     });
-  }, [persistLead]);
+  }, [analytics, persistLead]);
 
   const ensureVapi = useCallback(async () => {
     if (vapiRef.current) return vapiRef.current;
@@ -281,8 +337,8 @@ export function EvaCallWidget() {
 
     client.on("error", (error: unknown) => {
       stopRingtone();
-      const message = error instanceof Error ? error.message : "Não foi possível conectar a chamada.";
-      setErrorMessage(message);
+      if (process.env.NODE_ENV !== "production") console.warn("[Eva] call error:", error);
+      setErrorMessage("Não foi possível conectar a chamada agora. Tente de novo ou continue por texto.");
       setCallState("error");
     });
 
@@ -300,6 +356,11 @@ export function EvaCallWidget() {
   const beginCall = useCallback(async (source: WidgetOrigin) => {
     setOrigin(source);
     setOpen(true);
+    if (!window.isSecureContext || !navigator.mediaDevices?.getUserMedia) {
+      // No microphone API here: just open the text conversation.
+      setVoiceSupported(false);
+      return;
+    }
     setErrorMessage("");
     setShowTranscript(false);
     setMuted(false);
@@ -311,13 +372,6 @@ export function EvaCallWidget() {
     analytics("call_started", { origin: source });
     ringtoneStopRef.current?.();
     ringtoneStopRef.current = createRingtone();
-
-    if (!navigator.mediaDevices?.getUserMedia) {
-      setErrorMessage("Seu navegador não disponibilizou acesso ao microfone.");
-      if (config.textFallback) switchToText();
-      else setCallState("error");
-      return;
-    }
 
     try {
       const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
@@ -342,10 +396,17 @@ export function EvaCallWidget() {
           return;
         }
       }
-      setErrorMessage(error instanceof Error ? error.message : "Não foi possível iniciar a chamada.");
+      if (process.env.NODE_ENV !== "production") console.warn("[Eva] call start error:", error);
+      setErrorMessage("Não foi possível iniciar a chamada agora. Tente de novo ou continue por texto.");
       setCallState("error");
     }
   }, [analytics, config.agentName, config.assistantId, config.tenantId, config.textFallback, ensureVapi, stopRingtone, switchToText]);
+
+  // Opens the panel on the text conversation; voice starts only from "Ligar".
+  const openPanel = useCallback((source: WidgetOrigin) => {
+    setOrigin(source);
+    setOpen(true);
+  }, []);
 
   useEffect(() => {
     if (callState !== "connected") return;
@@ -361,7 +422,7 @@ export function EvaCallWidget() {
     const previous = target.DrTasksWidget || {};
     target.DrTasksWidget = {
       ...previous,
-      open: (source: WidgetOrigin = "external") => void beginCall(source),
+      open: (source: WidgetOrigin = "external") => openPanel(source),
       close: () => setOpen(false),
     };
 
@@ -370,16 +431,22 @@ export function EvaCallWidget() {
       if (!element) return;
       event.preventDefault();
       const source = (element.dataset.evaTrigger as WidgetOrigin | undefined) || "external";
-      void beginCall(source);
+      openPanel(source);
     };
     document.addEventListener("click", clickHandler);
     return () => document.removeEventListener("click", clickHandler);
-  }, [beginCall]);
+  }, [openPanel]);
 
   useEffect(() => () => {
     stopRingtone();
     vapiRef.current?.stop();
   }, [stopRingtone]);
+
+  // Keep the latest message in view.
+  useEffect(() => {
+    const thread = threadRef.current;
+    if (thread) thread.scrollTop = thread.scrollHeight;
+  }, [transcript, chatBusy, errorMessage, callState]);
 
   const toggleMute = () => {
     const next = !muted;
@@ -415,6 +482,7 @@ export function EvaCallWidget() {
 
   const submitLead = async (event: FormEvent) => {
     event.preventDefault();
+    setLeadStep("sent");
     await persistLead(lead, "visitor_form");
     vapiRef.current?.stop();
     setCallState("ended");
@@ -426,6 +494,12 @@ export function EvaCallWidget() {
     const text = chatInput.trim();
     if (!text || chatBusy) return;
     setChatInput("");
+    await sendText(text);
+  };
+
+  const sendText = async (text: string) => {
+    if (!text || chatBusy) return;
+    setErrorMessage("");
     setTranscript((current) => [...current, { id: nowId("user"), role: "user", text }]);
     setChatBusy(true);
     try {
@@ -437,17 +511,31 @@ export function EvaCallWidget() {
       const data = await response.json();
       if (!response.ok) throw new Error(data?.error || "A Eva não conseguiu responder agora.");
       if (data.chatId) setChatId(data.chatId);
+      if (data.handoff) setHandoff({ nome: String(data.handoff.nome || ""), motivo: String(data.handoff.motivo || text) });
       const answer = String(data.response || "Posso continuar te ajudando por aqui.");
       setCaption(answer);
       setTranscript((current) => [...current, { id: nowId("assistant"), role: "assistant", text: answer }]);
     } catch (error) {
-      setErrorMessage(error instanceof Error ? error.message : "Falha no chat por texto.");
+      // Provider errors (billing, quotas, network) are not for visitors:
+      // answer from the site's own copy instead.
+      if (process.env.NODE_ENV !== "production") console.warn("[Eva] chat error:", error);
+      const wantsHuman = HANDOFF_PATTERN.test(text);
+      const answer = wantsHuman
+        ? (WHATSAPP_NUMBER ? "Claro! Toque no botão abaixo para continuar com nossa equipe pelo WhatsApp." : "Claro! Toque no botão abaixo para agendar um horário com nossa equipe.")
+        : fallbackAnswer(text);
+      if (wantsHuman) {
+        setHandoff({ nome: lead.name, motivo: text });
+        analytics("whatsapp_handoff", { origin: "text_fallback" });
+      }
+      setTranscript((current) => [...current, { id: nowId("assistant"), role: "assistant", text: answer }]);
     } finally {
       setChatBusy(false);
     }
   };
 
-  const needsLeadForm = callState === "ended" && !leadSaved && (!lead.name || !lead.whatsapp);
+  const inCall = callState === "permission" || callState === "calling" || callState === "connected";
+  const needsLeadForm = callState === "ended" && leadStep === "open" && !leadSaved && (!lead.name || !lead.whatsapp);
+  const callEnded = callState === "ended" || callState === "error";
   const status = callState === "permission"
     ? "Permita o microfone"
     : callState === "calling"
@@ -496,151 +584,171 @@ export function EvaCallWidget() {
         type="button"
         className={`${styles.launcher} ${config.position === "left" ? styles.launcherLeft : ""} ${callState === "connected" ? styles.launcherLive : ""}`}
         style={{ "--eva-accent": config.primaryColor } as React.CSSProperties}
-        onClick={() => void beginCall("float")}
-        aria-label={`${launcherPrimary}. Iniciar chamada com ${config.agentName}`}
+        onClick={() => openPanel("float")}
+        aria-label={`${launcherPrimary}. Conversar com ${config.agentName}`}
       >
-        <span className={styles.launcherAvatar} aria-hidden="true">
-          <img src="/eva-voice-mark-v3.png" alt="" draggable={false} />
+        <span className={styles.launcherIcon} aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+            <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z" />
+          </svg>
         </span>
         <span className={styles.launcherCopy}>
           <strong>{launcherPrimary}</strong>
-          <small>{launcherSecondary}</small>
+          <small>
+            {callState === "idle" || callState === "ended" ? <i className={styles.launcherDot} /> : null}
+            {launcherSecondary}
+          </small>
         </span>
-        <span className={styles.launcherArrow} aria-hidden="true">↗</span>
+        <span className={styles.launcherArrow} aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+        </span>
       </button>
 
       {open && (
         <div className={styles.layer} role="presentation">
           <button className={styles.backdrop} type="button" aria-label="Fechar chamada" onClick={closeWidget} />
           <section
-            className={styles.widget}
+            className={`${styles.widget} ${styles.panel}`}
             role="dialog"
             aria-modal="true"
             aria-labelledby="eva-widget-title"
             style={{ "--eva-accent": config.primaryColor } as React.CSSProperties}
           >
-            <header className={styles.topbar}>
-              <div className={styles.brandLockup}>
-                <span className={styles.brandMark} aria-hidden="true">DT</span>
+            <header className={styles.panelHead}>
+              <div className={styles.headIdentity}>
+                <span className={styles.headAvatar} aria-hidden="true">{config.agentName.charAt(0)}<i /></span>
                 <div>
                   <strong id="eva-widget-title">{config.agentName}</strong>
-                  <span>Especialista Dr.Tasks</span>
+                  <span>Especialista Dr.Tasks · online</span>
                 </div>
               </div>
-              <div className={styles.topActions}>
-                <span className={styles.liveBadge}><i aria-hidden="true" />IA ao vivo</span>
-                <button type="button" className={styles.close} onClick={closeWidget} aria-label="Fechar">×</button>
-              </div>
+              <button type="button" className={styles.panelClose} onClick={closeWidget} aria-label="Fechar">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M6 6l12 12M18 6 6 18" /></svg>
+              </button>
             </header>
 
-            {needsLeadForm ? (
-              <div className={styles.followupStage}>
-                <div className={styles.followupIntro}>
-                  <span className={styles.followupIcon} aria-hidden="true">✓</span>
-                  <span className={styles.eyebrow}>CONVERSA REGISTRADA</span>
-                  <h3>Deixe a Eva encaminhar o próximo passo.</h3>
-                  <p>Confirme seus dados para um especialista continuar exatamente de onde a conversa parou.</p>
-                </div>
-                <form className={styles.leadForm} onSubmit={submitLead}>
-                  <div className={styles.leadGrid}>
-                    <label><span>Nome</span><input required value={lead.name} onChange={(e) => setLead({ ...lead, name: e.target.value })} placeholder="Seu nome" /></label>
-                    <label><span>WhatsApp</span><input required value={lead.whatsapp} onChange={(e) => setLead({ ...lead, whatsapp: e.target.value })} inputMode="tel" placeholder="(00) 00000-0000" /></label>
-                    <label><span>Segmento</span><input value={lead.segment} onChange={(e) => setLead({ ...lead, segment: e.target.value })} placeholder="Construtora, serviços…" /></label>
-                    <label><span>Melhor horário</span><input value={lead.bestTime} onChange={(e) => setLead({ ...lead, bestTime: e.target.value })} placeholder="Ex.: amanhã às 10h" /></label>
-                  </div>
-                  <button type="submit" className={styles.saveLead}>Continuar com um especialista <span aria-hidden="true">→</span></button>
-                  <button type="button" className={styles.secondaryAction} onClick={() => void beginCall(origin)}>Ligar novamente para a Eva</button>
-                </form>
+            {voiceSupported && <div className={`${styles.callBar} ${inCall ? styles.callBarLive : ""}`}>
+              <span className={styles.callGlyph} aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z" />
+                </svg>
+              </span>
+              <div className={styles.callText}>
+                <strong>{inCall ? status : callState === "ended" ? "Ligação encerrada" : "Prefere falar por voz?"}</strong>
+                <small>
+                  {callState === "connected"
+                    ? (evaSpeaking ? `${config.agentName} está falando` : "Pode falar, estou ouvindo")
+                    : inCall ? "Conectando pelo navegador" : callState === "ended" ? `Duração ${secondsLabel(elapsed)}` : "Ligação pelo navegador, sem custo"}
+                </small>
               </div>
-            ) : (
-              <>
-                <div className={styles.callStage}>
-                  <div className={`${styles.avatarWrap} ${evaSpeaking ? styles.speaking : ""} ${callState === "calling" || callState === "permission" ? styles.ringing : ""}`}>
-                    <i className={styles.ringA} aria-hidden="true" />
-                    <i className={styles.ringB} aria-hidden="true" />
-                    <i className={styles.ringC} aria-hidden="true" />
-                    <div className={styles.avatar} aria-hidden="true"><img src="/eva-voice-mark-v3.png" alt="" draggable={false} /></div>
-                    <div className={styles.waveform} aria-hidden="true">
-                      <i /><i /><i /><i /><i />
-                    </div>
-                  </div>
-
-                  <div className={styles.identity}>
-                    <span className={styles.statusLine}><i aria-hidden="true" />{status}</span>
-                    <h2>{stageTitle}</h2>
-                  </div>
-
-                  <div className={styles.caption} aria-live="polite">
-                    <span className={styles.quoteMark} aria-hidden="true">“</span>
-                    <p>{callState === "permission" ? "Permita o acesso ao microfone no navegador. Assim que você confirmar, a Eva entra na chamada." : caption}</p>
-                  </div>
-
-                  {callState === "permission" && (
-                    <div className={styles.permissionHint}>
-                      <span aria-hidden="true">●</span>
-                      O pedido de microfone pode aparecer no topo do navegador.
-                    </div>
-                  )}
+              {callState === "connected" && (
+                <span className={`${styles.callWave} ${evaSpeaking ? styles.callWaveTalking : ""}`} aria-hidden="true"><i /><i /><i /><i /></span>
+              )}
+              {inCall ? (
+                <div className={styles.callActions}>
+                  <button type="button" className={`${styles.roundButton} ${muted ? styles.roundButtonOn : ""}`} onClick={toggleMute} disabled={callState !== "connected"} aria-label={muted ? "Ativar microfone" : "Silenciar microfone"} aria-pressed={muted}>
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                      <rect x="9" y="3" width="6" height="11" rx="3" /><path d="M5 11a7 7 0 0 0 14 0M12 18v3" />{muted ? <path d="M4 4l16 16" /> : null}
+                    </svg>
+                  </button>
+                  <button type="button" className={`${styles.roundButton} ${styles.hangButton}`} onClick={requestEnd} aria-label="Encerrar chamada">
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ transform: "rotate(135deg)" }}>
+                      <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z" />
+                    </svg>
+                  </button>
                 </div>
+              ) : (
+                <button type="button" className={`${styles.callButton} ${callEnded ? styles.callButtonGhost : ""}`} onClick={() => { setLeadStep("open"); void beginCall(origin); }}>
+                  {callState === "ended" || callState === "error" ? "Ligar de novo" : "Ligar"}
+                </button>
+              )}
+            </div>}
 
-                {errorMessage && <div className={styles.error} role="alert">{errorMessage}</div>}
-
-                {(showTranscript || callState === "chat") && (
-                  <div className={styles.transcriptPanel}>
-                    <div className={styles.transcriptHeader}>
-                      <div><span>{callState === "chat" ? "Conversa com a Eva" : "Transcrição"}</span><small>Ao vivo</small></div>
-                      <button type="button" onClick={() => setShowTranscript(false)} aria-label="Fechar transcrição">×</button>
-                    </div>
-                    <div className={styles.messages} aria-live="polite">
-                      {transcript.length === 0 && <p className={styles.empty}>A conversa aparece aqui conforme vocês falam.</p>}
-                      {transcript.map((line) => (
-                        <div key={line.id} className={`${styles.message} ${line.role === "user" ? styles.messageUser : styles.messageEva}`}>
-                          <span>{line.role === "user" ? "Você" : config.agentName}</span>
-                          <p>{line.text}</p>
-                        </div>
+            <div ref={threadRef} className={styles.thread} aria-live="polite">
+                  <div className={styles.evaRow}>
+                    <span className={styles.miniAvatar} aria-hidden="true">{config.agentName.charAt(0)}</span>
+                    <p className={styles.evaBubble}>Olá! Sou a {config.agentName}, especialista da Dr.Tasks. Me conta como funciona sua operação que eu te mostro como podemos ajudar.</p>
+                  </div>
+                  {!transcript.some((line) => line.role === "user") && (
+                    <div className={styles.suggestions}>
+                      {["Como funciona o DR TASKS?", "Atende construtoras?", "Quanto custa?"].map((question) => (
+                        <button key={question} type="button" onClick={() => void sendText(question)} disabled={chatBusy}>{question}</button>
                       ))}
                     </div>
-                    {callState === "chat" && (
-                      <form className={styles.chatComposer} onSubmit={sendChat}>
-                        <input value={chatInput} onChange={(event) => setChatInput(event.target.value)} placeholder={`Escreva para a ${config.agentName}…`} aria-label={`Mensagem para ${config.agentName}`} />
-                        <button type="submit" disabled={chatBusy || !chatInput.trim()}>{chatBusy ? "…" : "Enviar"}</button>
-                      </form>
-                    )}
-                  </div>
-                )}
+                  )}
+                  {callState === "permission" && <p className={styles.note}>Permita o microfone no navegador para a {config.agentName} entrar na chamada.</p>}
+                  {transcript.map((line) => line.role === "user" ? (
+                    <p key={line.id} className={styles.userBubble}>{line.text}</p>
+                  ) : (
+                    <div key={line.id} className={styles.evaRow}>
+                      <span className={styles.miniAvatar} aria-hidden="true">{config.agentName.charAt(0)}</span>
+                      <p className={styles.evaBubble}>{linkify(line.text)}</p>
+                    </div>
+                  ))}
+                  {chatBusy && (
+                    <div className={styles.evaRow}>
+                      <span className={styles.miniAvatar} aria-hidden="true">{config.agentName.charAt(0)}</span>
+                      <p className={`${styles.evaBubble} ${styles.typing}`} aria-label={`${config.agentName} está digitando`}><i /><i /><i /></p>
+                    </div>
+                  )}
+                  {handoff && (
+                    <div className={styles.handoffCard}>
+                      <strong>Falar com a equipe</strong>
+                      <p>{WHATSAPP_NUMBER ? "Continue o atendimento com uma pessoa da equipe DR TASKS." : "Agende um horário com uma pessoa da equipe DR TASKS."}</p>
+                      <a
+                        className={`${styles.handoffButton} ${WHATSAPP_NUMBER ? "" : styles.handoffButtonDemo}`}
+                        href={WHATSAPP_NUMBER ? whatsappUrl(handoff) : "/demo"}
+                        target={WHATSAPP_NUMBER ? "_blank" : undefined}
+                        rel={WHATSAPP_NUMBER ? "noopener noreferrer" : undefined}
+                        onClick={() => analytics("whatsapp_handoff_click")}
+                      >
+                        {WHATSAPP_NUMBER ? "Continuar no WhatsApp" : "Agendar com a equipe"}
+                      </a>
+                    </div>
+                  )}
+                  {leadStep === "sent" && (
+                    <div className={styles.evaRow}>
+                      <span className={styles.miniAvatar} aria-hidden="true">{config.agentName.charAt(0)}</span>
+                      <p className={styles.evaBubble}>Obrigada{lead.name ? `, ${lead.name.split(" ")[0]}` : ""}! Um especialista vai te chamar{lead.whatsapp ? ` no WhatsApp ${lead.whatsapp}` : ""} para continuar.</p>
+                    </div>
+                  )}
+                  {needsLeadForm && (
+                    <form className={styles.leadCard} onSubmit={submitLead}>
+                      <div className={styles.leadHead}>
+                        <span className={styles.leadIcon} aria-hidden="true">
+                          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
+                        </span>
+                        <div>
+                          <strong>Quer continuar com um especialista?</strong>
+                          <p>Deixe seu contato e retomamos de onde a conversa parou.</p>
+                        </div>
+                      </div>
+                      <label><span>Nome</span><input required autoComplete="name" value={lead.name} onChange={(e) => setLead({ ...lead, name: e.target.value })} placeholder="Seu nome" /></label>
+                      <label><span>WhatsApp</span><input required type="tel" autoComplete="tel" value={lead.whatsapp} onChange={(e) => setLead({ ...lead, whatsapp: e.target.value })} inputMode="tel" placeholder="(00) 00000-0000" /></label>
+                      <div className={styles.leadRow}>
+                        <label><span>Segmento <em>opcional</em></span><input value={lead.segment} onChange={(e) => setLead({ ...lead, segment: e.target.value })} placeholder="Construtora…" /></label>
+                        <label><span>Melhor horário <em>opcional</em></span><input value={lead.bestTime} onChange={(e) => setLead({ ...lead, bestTime: e.target.value })} placeholder="Amanhã, 10h" /></label>
+                      </div>
+                      <button type="submit" className={styles.leadSubmit}>Quero ser contatado</button>
+                      <button type="button" className={styles.leadSkip} onClick={() => setLeadStep("skipped")}>Agora não</button>
+                    </form>
+                  )}
+                  {errorMessage && <p className={styles.note} role="status">{errorMessage}</p>}
 
-                {callState !== "chat" && (
-                  <footer className={styles.controls}>
-                    <button type="button" onClick={toggleMute} disabled={callState !== "connected"} className={muted ? styles.controlActive : ""}>
-                      <span className={styles.controlIcon} aria-hidden="true">{muted ? "M" : "◉"}</span>
-                      <small>{muted ? "Ativar áudio" : "Mudo"}</small>
-                    </button>
-                    <button type="button" onClick={() => setShowTranscript((value) => !value)} className={showTranscript ? styles.controlActive : ""}>
-                      <span className={styles.controlIcon} aria-hidden="true">≡</span>
-                      <small>Transcrição</small>
-                    </button>
-                    <button type="button" onClick={requestEnd} className={styles.hangup} disabled={!['calling', 'connected', 'permission'].includes(callState)}>
-                      <span className={styles.controlIcon} aria-hidden="true">↘</span>
-                      <small>Encerrar</small>
-                    </button>
-                  </footer>
-                )}
+            </div>
 
-                {callState === "ended" && (
-                  <div className={styles.afterCall}>
-                    <button type="button" onClick={() => void beginCall(origin)}>Ligar novamente</button>
-                    {config.textFallback && <button type="button" onClick={switchToText}>Continuar por texto</button>}
-                  </div>
-                )}
-
-                {callState === "error" && config.textFallback && (
-                  <div className={styles.afterCall}>
-                    <button type="button" onClick={switchToText}>Continuar por texto</button>
-                    <button type="button" onClick={() => void beginCall(origin)}>Tentar novamente</button>
-                  </div>
-                )}
-              </>
-            )}
+            <footer className={styles.panelFoot}>
+              <form className={styles.composer} onSubmit={sendChat}>
+                <input value={chatInput} onChange={(event) => setChatInput(event.target.value)} placeholder={`Escreva para a ${config.agentName}…`} aria-label={`Mensagem para ${config.agentName}`} />
+                <button type="submit" disabled={chatBusy || !chatInput.trim()} aria-label="Enviar">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 19V5M6 11l6-6 6 6" /></svg>
+                </button>
+              </form>
+              <div className={styles.footMeta}>
+                <a href="/demo">Agendar demonstração →</a>
+                <small>Ao continuar, você aceita a <a href="/privacidade">Política de Privacidade</a>.</small>
+              </div>
+            </footer>
           </section>
         </div>
       )}
