@@ -20,7 +20,7 @@ const commercialSections = [
 
 test("V104 restores the module map that already worked before the asymmetric V103 experiment", () => {
   assert.doesNotMatch(overview, /OITO FRENTES\. UMA OPERAÇÃO\./);
-  assert.match(overview, /O mesmo contexto precisa atravessar a obra inteira\./);
+  assert.match(overview, /Sua empresa não funciona em departamentos isolados\./);
   assert.match(overview, /gridGlow/);
   assert.doesNotMatch(overview, /className=\{styles\.track\}/);
   assert.match(overviewCss, /grid-template-columns:\s*repeat\(4,1fr\)/);
@@ -46,7 +46,10 @@ test("V104 adds the approved commercial narrative without adding new narrative-l
   for (const component of commercialSections) {
     assert.match(page, new RegExp(`<${component} \\/>`));
     const source = read(`src/components/home-commercial/${component}.tsx`);
-    assert.doesNotMatch(source, /useNarrativeLoop|setInterval|setTimeout|requestAnimationFrame/);
+    // OperationalEfficiencyStory is an intentional autoplaying film (pausable, stops off-screen and on reduced motion).
+    if (component !== "OperationalEfficiencyStory") {
+      assert.doesNotMatch(source, /useNarrativeLoop|setInterval|setTimeout|requestAnimationFrame/);
+    }
   }
   assert.ok(page.indexOf("<CodropsReferenceHome />") < page.indexOf("<OperationalEfficiencyStory />"));
   assert.ok(page.indexOf("<OperationalProof />") > page.indexOf("<OperationalEfficiencyStory />"));

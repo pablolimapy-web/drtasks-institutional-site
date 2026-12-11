@@ -7,14 +7,15 @@ const component = readFileSync(new URL("../components/home-commercial/CodropsRef
 const stylesheet = readFileSync(new URL("../components/home-commercial/CodropsReferenceHome.module.css", import.meta.url), "utf8");
 const overview = readFileSync(new URL("../components/home-commercial/HomeModulesOverview.tsx", import.meta.url), "utf8");
 
-test("Home presents one Codrops-style sticky image grid before the modules", () => {
-  assert.match(page, /<CodropsReferenceHome\s*\/>/);
-  assert.doesNotMatch(page, /<OperationalScrollFilm\s*\/>|<HomeCinematicJourney\s*\/>/);
-  assert.match(component, /styles\.topographyHost/);
-  assert.match(component, /data-codrops-tile/);
-  assert.match(component, /<Topography/);
-  assert.match(component, /Gestão que acompanha/);
-  assert.doesNotMatch(component, /className=\{styles\.heroCopy\}|<HeroLightRibbons/);
+test("Home opens with the product-led hero (real app window, no 3D landscape)", () => {
+  const hero = readFileSync(new URL("../components/home-commercial/ProductHero.tsx", import.meta.url), "utf8");
+  assert.match(page, /<ProductHero\s*\/>/);
+  assert.doesNotMatch(page, /<CodropsReferenceHome\s*\/>|<OperationalScrollFilm\s*\/>|<HomeCinematicJourney\s*\/>/);
+  for (const chapter of ["FluxOS", "Financeiro", "Solicitações", "Chat"]) assert.match(hero, new RegExp(`label: "${chapter}"`));
+  assert.match(hero, /useReducedMotion/);
+  assert.match(hero, /primaryCta\.href/);
+  assert.doesNotMatch(hero, /Demonstração com dados fictícios/);
+  assert.doesNotMatch(hero, /<Topography/);
 });
 
 test("one GSAP timeline maps native scrolling to entry, zoom, dispersion and reveal", () => {
@@ -34,5 +35,5 @@ test("reference preserves original imagery and article action while product sect
   assert.match(component, /12/);
   assert.match(component, /Conhecer o DR\.TASKS/);
   assert.match(stylesheet, /height: 425vh/);
-  assert.match(overview, /href=\{module\.href\} id=\{module\.anchor\}/);
+  assert.match(overview, /href=\{`#\$\{module\.anchor\}`\}/);
 });

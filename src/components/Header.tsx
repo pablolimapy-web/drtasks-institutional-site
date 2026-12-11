@@ -3,6 +3,8 @@
 import Image from "next/image";
 import Link from "next/link";
 import { primaryCta } from "@/lib/commercial";
+import { navLogin } from "@/lib/siteNav";
+import { SiteNav } from "./SiteNav";
 import { StaggeredMegaMenu } from "./StaggeredMegaMenu";
 import styles from "./Header.module.css";
 
@@ -21,13 +23,18 @@ export function Header() {
           />
         </Link>
 
+        <SiteNav />
+
         <div className={styles.actions}>
+          <Link className={styles.login} href={navLogin.href}>{navLogin.label}</Link>
           {/* Eva is always one click away in the floating button; the header
               carries the other primary action. */}
           <Link className={`button button-primary button-small ${styles.demoButton}`} href={primaryCta.href}>
             {primaryCta.label}
           </Link>
-          <StaggeredMegaMenu />
+          <span className={styles.mobileMenu}>
+            <StaggeredMegaMenu />
+          </span>
         </div>
       </div>
     </header>

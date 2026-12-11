@@ -1,9 +1,9 @@
-import Image from "next/image";
 import Link from "next/link";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { ArrowRightIcon } from "@/components/Icons";
 import { FluxosPortfolioDemo } from "@/components/product/FluxosPortfolioDemo";
+import { ProductPreview } from "@/components/home-commercial/ProductHero";
 import styles from "./FluxosPage.module.css";
 import { createPageMetadata } from "@/lib/seo";
 
@@ -25,10 +25,9 @@ export default function FluxosProductPage() {
     <>
       <Header />
       <main className={styles.page}>
-        <section className={styles.hero}>
+        <section className={styles.hero} data-header-tone="dark">
           <div className={`container ${styles.heroGrid}`}>
             <div className={styles.heroCopy}>
-              <span className="eyebrow">FluxOS · visão operacional</span>
               <h1>Veja a carteira inteira. Abra a OS certa. Saia sabendo o próximo passo.</h1>
               <p>
                 O FluxOS organiza a carteira por estágios e mantém o contexto de execução visível: responsável,
@@ -43,21 +42,8 @@ export default function FluxosProductPage() {
                 </Link>
               </div>
             </div>
-
             <div className={styles.heroVisual}>
-              <div className={styles.heroFrame}>
-                <Image
-                  src="/hero/fluxos-overview.png"
-                  alt="Tela real do FluxOS com carteira operacional por estágios"
-                  width={1844}
-                  height={760}
-                  priority
-                />
-              </div>
-              <div className={styles.heroNote}>
-                <span>Uma OS, sem ruído</span>
-                <strong>A linha sai do quadro e vira contexto: prazo, estágio, valor e responsável.</strong>
-              </div>
+              <ProductPreview only="fluxos" />
             </div>
           </div>
         </section>

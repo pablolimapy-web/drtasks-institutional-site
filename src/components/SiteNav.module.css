@@ -1,0 +1,49 @@
+/* Desktop header navigation. Colours come from the tokens in globals.css. */
+.nav{margin-left:auto}
+.list{display:flex;align-items:center;gap:4px;margin:0;padding:0;list-style:none}
+.item{position:relative}
+
+.top{display:inline-flex;align-items:center;gap:5px;height:40px;padding:0 13px;border:0;border-radius:11px;background:transparent;color:var(--text);font:inherit;font-size:15px;font-weight:600;letter-spacing:-.01em;text-decoration:none;cursor:pointer;transition:background .15s ease,color .15s ease}
+.top:hover,.topOpen{background:rgba(28,85,201,.07);color:var(--brand)}
+.top:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.chevron{color:var(--muted-2);transition:transform .2s cubic-bezier(.22,1,.36,1),color .15s ease}
+.top:hover .chevron,.topOpen .chevron{color:var(--brand)}
+.topOpen .chevron{transform:rotate(180deg)}
+
+/* The panel sits 10px below its trigger; the ::before bridges the gap so the
+   pointer can travel into it without closing the menu. */
+.panel{position:absolute;top:calc(100% + 10px);left:50%;z-index:60;display:flex;gap:8px;width:max-content;min-width:340px;max-width:min(760px,calc(100vw - 48px));padding:10px;border-radius:18px;background:var(--bg);box-shadow:var(--shadow),0 0 0 1px var(--line);transform:translate(-50%,6px);opacity:0;transition:opacity .16s ease,transform .2s cubic-bezier(.22,1,.36,1)}
+.panel::before{content:"";position:absolute;left:0;right:0;top:-12px;height:12px}
+.panelOpen{opacity:1;transform:translate(-50%,0)}
+.panel[hidden]{display:none}
+.panelWide{min-width:560px}
+
+.columns{display:flex;gap:4px}
+.column{display:grid;align-content:start;gap:4px;min-width:280px}
+.column ul{display:grid;gap:2px;margin:0;padding:0;list-style:none}
+.columnTitle{margin:6px 12px 4px;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted-2)}
+
+.link{display:flex;align-items:flex-start;gap:12px;padding:10px 12px;border-radius:12px;color:var(--text);text-decoration:none;transition:background .15s ease}
+.link:hover{background:var(--bg-soft)}
+.link:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.icon{flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:var(--brand-soft);color:var(--brand);transition:background .15s ease,color .15s ease}
+.link:hover .icon{background:var(--brand);color:#fff}
+.linkText{display:grid;gap:2px;min-width:0}
+.linkText strong{font-size:14px;font-weight:650;letter-spacing:-.01em}
+.linkText small{font-size:12.5px;line-height:1.4;color:var(--muted);max-width:30ch}
+
+.feature{display:grid;align-content:end;gap:6px;width:220px;padding:18px;border-radius:14px;background:radial-gradient(circle at 80% 0%,#2f67e0 0%,var(--brand) 45%,var(--brand-dark) 100%);color:#fff;text-decoration:none;transition:transform .2s cubic-bezier(.22,1,.36,1),box-shadow .2s ease}
+.feature:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(28,85,201,.28)}
+.feature strong{font-size:16px;line-height:1.2;letter-spacing:-.015em}
+.feature p{margin:0;font-size:13px;line-height:1.45;color:rgba(255,255,255,.82)}
+.feature span{margin-top:8px;font-size:13px;font-weight:700}
+
+@media (max-width:1080px){
+  .top{padding:0 10px;font-size:14px}
+}
+@media (max-width:960px){
+  .nav{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  .panel,.chevron,.feature{transition:none}
+}

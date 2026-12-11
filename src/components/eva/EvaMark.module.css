@@ -1,0 +1,56 @@
+/* All sizes are in em: the component sets font-size to the mark's diameter. */
+.mark { position: relative; display: inline-grid; place-items: center; width: 1em; height: 1em; flex: none; isolation: isolate; }
+
+/* slow rotating aurora around the sphere */
+.aura, .core, .gloss { display: block; }
+.aura {
+  position: absolute; inset: -.1em; border-radius: 50%; z-index: -1;
+  background: conic-gradient(from 0deg, #5b8cff, #8b6cff, #38c6ff, #2f6bff, #5b8cff);
+  filter: blur(.09em); opacity: .75;
+  animation: evaSpin 7s linear infinite;
+}
+
+/* the sphere */
+.core {
+  position: absolute; inset: 0; border-radius: 50%;
+  background:
+    radial-gradient(circle at 32% 26%, rgba(255, 255, 255, .55), rgba(255, 255, 255, 0) 34%),
+    radial-gradient(circle at 70% 85%, rgba(56, 198, 255, .55), rgba(56, 198, 255, 0) 45%),
+    radial-gradient(circle at 50% 50%, #3d74ff 0%, #1c4fd0 48%, #0c2470 100%);
+  box-shadow: inset 0 -.06em .12em rgba(4, 12, 40, .55), inset 0 .03em .06em rgba(255, 255, 255, .35), 0 .06em .2em rgba(28, 85, 201, .45);
+}
+
+/* soft reflection on top */
+.gloss {
+  position: absolute; left: 18%; right: 18%; top: 7%; height: 32%; border-radius: 50%;
+  background: linear-gradient(rgba(255, 255, 255, .35), rgba(255, 255, 255, 0));
+  pointer-events: none;
+}
+
+/* voice bars */
+.bars { position: relative; z-index: 1; display: flex; align-items: center; gap: .055em; height: .5em; }
+.bars > span {
+  width: .065em; height: 100%; border-radius: .05em;
+  background: linear-gradient(#fff, rgba(226, 236, 255, .85));
+  box-shadow: 0 0 .06em rgba(255, 255, 255, .6);
+  transform: scaleY(var(--h)); transform-origin: center;
+  animation: evaBreathe 2.6s ease-in-out var(--d) infinite;
+}
+.mark[data-state="talking"] .bars > span { animation: evaTalk .52s ease-in-out var(--d) infinite alternate; }
+.mark[data-state="talking"] .aura { animation-duration: 2.4s; opacity: 1; }
+.mark[data-state="ringing"] .aura { animation: evaSpin 2s linear infinite, evaRing 1s ease-in-out infinite; }
+
+.mark[data-compact] .bars { gap: .07em; height: .46em; }
+.mark[data-compact] .bars > span { width: .085em; box-shadow: none; animation: none; }
+.mark[data-compact] .bars > span:nth-child(1), .mark[data-compact] .bars > span:nth-child(5) { display: none; }
+.mark[data-compact] .core { box-shadow: inset 0 -.06em .12em rgba(4, 12, 40, .5); }
+
+@keyframes evaSpin { to { transform: rotate(1turn); } }
+@keyframes evaBreathe { 0%, 100% { transform: scaleY(var(--h)); } 50% { transform: scaleY(calc(var(--h) * .72)); } }
+@keyframes evaTalk { from { transform: scaleY(calc(var(--h) * .35)); } to { transform: scaleY(1); } }
+@keyframes evaRing { 50% { opacity: .35; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .aura, .bars > span { animation: none !important; }
+}
+.mark[data-compact][data-state="talking"] .bars > span { animation: evaTalk .52s ease-in-out var(--d) infinite alternate; }

@@ -6,7 +6,7 @@ const pageSource = fs.readFileSync("src/app/page.tsx", "utf8");
 const narrative = fs.readFileSync("src/lib/homeCommercialNarrative.ts", "utf8");
 
 test("home is a short commercial composition instead of the legacy chapter stack", () => {
-  for (const component of ["CodropsReferenceHome", "HomeModulesOverview", "OperationalEfficiencyStory", "OriginStory", "FinalCTA"]) {
+  for (const component of ["ProductHero", "HomeModulesOverview", "OperationalEfficiencyStory", "OriginStory", "FinalCTA"]) {
     assert.match(pageSource, new RegExp(`<${component}\\s*\\/>`));
   }
   for (const retired of ["TechnologyLogoLoop", "ModuleShowcase", "HomeNarrativeHero", "HomeCommercialJourney", "HomeModuleJourney", "HowItWorks", "Segments", "SocialProof", "FAQ"]) {

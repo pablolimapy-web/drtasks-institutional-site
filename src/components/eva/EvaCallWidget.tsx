@@ -1,8 +1,16 @@
 "use client";
 
 import { FormEvent, useCallback, useEffect, useMemo, useRef, useState } from "react";
+import dynamic from "next/dynamic";
 import Vapi from "@vapi-ai/web";
+import { homeCommercialModules, type HomeCommercialModuleId } from "@/lib/homeCommercialNarrative";
+import { homeModuleDetails } from "@/lib/homeModuleDetails";
+import { moduleFromIntent, resolveModule } from "@/lib/evaModuleIntent";
+import { EvaMark } from "./EvaMark";
 import styles from "./EvaCallWidget.module.css";
+
+// The module demos are heavy: load them only when Eva actually shows one.
+const EvaModuleStage = dynamic(() => import("./EvaModuleStage").then((mod) => mod.EvaModuleStage), { ssr: false });
 
 type WidgetOrigin = "float" | "hero" | "header" | "final" | "external";
 type WidgetMode = "call" | "chat";
@@ -65,6 +73,12 @@ function linkify(text: string) {
       ? <a key={i} href={part.replace(/[.,;!?]+$/, "")} target="_blank" rel="noopener noreferrer">{part}</a>
       : part,
   );
+}
+
+type ModuleId = HomeCommercialModuleId;
+
+function moduleLabel(id: ModuleId) {
+  return homeCommercialModules.find((item) => item.id === id)?.label ?? "FluxOS";
 }
 
 function whatsappUrl(handoff: Handoff) {
@@ -169,6 +183,8 @@ function fallbackAnswer(text: string) {
 
 export function EvaCallWidget() {
   const [open, setOpen] = useState(false);
+  // "mini" is the small card above the launcher; "full" is the side panel.
+  const [view, setView] = useState<"mini" | "full">("mini");
   const [callState, setCallState] = useState<CallState>("idle");
   const [origin, setOrigin] = useState<WidgetOrigin>("float");
   const [muted, setMuted] = useState(false);
@@ -185,6 +201,7 @@ export function EvaCallWidget() {
   const [chatId, setChatId] = useState<string | undefined>();
   const threadRef = useRef<HTMLDivElement>(null);
   const [handoff, setHandoff] = useState<Handoff | null>(null);
+  const [demoModule, setDemoModule] = useState<ModuleId | null>(null);
   // Visitor answered (or skipped) the post-call form; independent of CRM success.
   const [leadStep, setLeadStep] = useState<"open" | "sent" | "skipped">("open");
   // Voice needs getUserMedia, which browsers only expose on HTTPS/localhost.
@@ -244,12 +261,24 @@ export function EvaCallWidget() {
     }
   }, [analytics, config.tenantId, elapsed, origin, transcript]);
 
+  const showModule = useCallback((id: ModuleId, source: string) => {
+    setDemoModule(id);
+    setView("full");
+    setOpen(true);
+    analytics("eva_module_demo", { module: id, source });
+  }, [analytics]);
+
   const handleToolCalls = useCallback((message: VapiMessage) => {
     const calls = message.toolCallList || message.toolCalls || [];
     calls.forEach((call) => {
       const name = call.function?.name || call.name;
       const args = safeObject(call.function?.arguments ?? call.arguments);
       if (!args || !name) return;
+
+      if (name === "mostrar_modulo") {
+        showModule(resolveModule(args.modulo ?? args.module) ?? "fluxos", "assistant_tool");
+        return;
+      }
 
       if (name === "capture_lead" || name === "lead_captured") {
         const next: LeadData = {
@@ -286,7 +315,7 @@ export function EvaCallWidget() {
         });
       }
     });
-  }, [analytics, persistLead]);
+  }, [analytics, persistLead, showModule]);
 
   const ensureVapi = useCallback(async () => {
     if (vapiRef.current) return vapiRef.current;
@@ -403,8 +432,9 @@ export function EvaCallWidget() {
   }, [analytics, config.agentName, config.assistantId, config.tenantId, config.textFallback, ensureVapi, stopRingtone, switchToText]);
 
   // Opens the panel on the text conversation; voice starts only from "Ligar".
-  const openPanel = useCallback((source: WidgetOrigin) => {
+  const openPanel = useCallback((source: WidgetOrigin, nextView: "mini" | "full" = "full") => {
     setOrigin(source);
+    setView(nextView);
     setOpen(true);
   }, []);
 
@@ -477,6 +507,7 @@ export function EvaCallWidget() {
     }
     stopRingtone();
     setOpen(false);
+    setDemoModule(null);
     setCallState("idle");
   };
 
@@ -502,6 +533,10 @@ export function EvaCallWidget() {
     setErrorMessage("");
     setTranscript((current) => [...current, { id: nowId("user"), role: "user", text }]);
     setChatBusy(true);
+    // Open the demo right away when the visitor clearly asks to see the product,
+    // instead of waiting for (or depending on) the assistant's tool call.
+    const intentModule = moduleFromIntent(text);
+    if (intentModule) showModule(intentModule, "visitor_intent");
     try {
       const response = await fetch("/api/eva/chat", {
         method: "POST",
@@ -512,7 +547,13 @@ export function EvaCallWidget() {
       if (!response.ok) throw new Error(data?.error || "A Eva não conseguiu responder agora.");
       if (data.chatId) setChatId(data.chatId);
       if (data.handoff) setHandoff({ nome: String(data.handoff.nome || ""), motivo: String(data.handoff.motivo || text) });
-      const answer = String(data.response || "Posso continuar te ajudando por aqui.");
+      const toolModule = data.show ? resolveModule(data.show.modulo) ?? "fluxos" : null;
+      if (toolModule && toolModule !== intentModule) showModule(toolModule, "assistant_tool");
+      const shown = toolModule ?? intentModule;
+      const answer = String(
+        data.response
+          || (shown ? `Claro! Abri a demonstração do módulo ${moduleLabel(shown)} funcionando. Quer que eu explique alguma parte?` : "Posso continuar te ajudando por aqui."),
+      );
       setCaption(answer);
       setTranscript((current) => [...current, { id: nowId("assistant"), role: "assistant", text: answer }]);
     } catch (error) {
@@ -522,7 +563,9 @@ export function EvaCallWidget() {
       const wantsHuman = HANDOFF_PATTERN.test(text);
       const answer = wantsHuman
         ? (WHATSAPP_NUMBER ? "Claro! Toque no botão abaixo para continuar com nossa equipe pelo WhatsApp." : "Claro! Toque no botão abaixo para agendar um horário com nossa equipe.")
-        : fallbackAnswer(text);
+        : intentModule
+          ? `Claro! Abri a demonstração do módulo ${moduleLabel(intentModule)}. ${homeModuleDetails[intentModule].what} Dá pra trocar de módulo pelas abas da demonstração.`
+          : fallbackAnswer(text);
       if (wantsHuman) {
         setHandoff({ nome: lead.name, motivo: text });
         analytics("whatsapp_handoff", { origin: "text_fallback" });
@@ -558,12 +601,6 @@ export function EvaCallWidget() {
         ? "Ligar novamente"
         : config.launcherText;
 
-  const launcherSecondary = callState === "connected"
-    ? "Chamada em andamento"
-    : callState === "calling" || callState === "permission"
-      ? "Conectando por voz"
-      : "Especialista Dr.Tasks";
-
   const stageTitle = evaSpeaking
     ? `${config.agentName} está falando`
     : callState === "permission"
@@ -578,53 +615,143 @@ export function EvaCallWidget() {
               ? "Não foi possível conectar"
               : `${config.agentName}, especialista IA`;
 
+  // Voice calls run inside the mini card; only the post-call contact form needs the panel.
+  const startMiniCall = () => {
+    setLeadStep("open");
+    void beginCall(origin);
+  };
+
+  useEffect(() => {
+    if (needsLeadForm && view === "mini") setView("full");
+  }, [needsLeadForm, view]);
+
   return (
     <>
-      <button
+      {!open && <button
         type="button"
         className={`${styles.launcher} ${config.position === "left" ? styles.launcherLeft : ""} ${callState === "connected" ? styles.launcherLive : ""}`}
         style={{ "--eva-accent": config.primaryColor } as React.CSSProperties}
-        onClick={() => openPanel("float")}
+        onClick={() => openPanel("float", "mini")}
         aria-label={`${launcherPrimary}. Conversar com ${config.agentName}`}
       >
         <span className={styles.launcherIcon} aria-hidden="true">
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-            <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z" />
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+            <path d="M12 3C6.9 3 3 6.6 3 11c0 2.2 1 4.2 2.6 5.6-.2 1.5-.9 2.9-2 3.9-.2.2-.1.5.2.5 2.2 0 4-.8 5.3-1.8 1 .3 1.9.4 2.9.4 5.1 0 9-3.6 9-8s-3.9-8-9-8Z" />
           </svg>
         </span>
-        <span className={styles.launcherCopy}>
-          <strong>{launcherPrimary}</strong>
-          <small>
-            {callState === "idle" || callState === "ended" ? <i className={styles.launcherDot} /> : null}
-            {launcherSecondary}
-          </small>
-        </span>
-        <span className={styles.launcherArrow} aria-hidden="true">
-          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
-        </span>
-      </button>
+        <span className={styles.launcherText}>{launcherPrimary}</span>
+      </button>}
 
-      {open && (
-        <div className={styles.layer} role="presentation">
+      {open && view === "mini" && (
+        <section
+          className={`${styles.mini} ${config.position === "left" ? styles.miniLeft : ""}`}
+          role="dialog"
+          aria-labelledby="eva-mini-title"
+          style={{ "--eva-accent": config.primaryColor } as React.CSSProperties}
+        >
+          <header className={styles.miniHead}>
+            <div>
+              <strong id="eva-mini-title">{config.agentName}</strong>
+              <span>especialista Dr.Tasks</span>
+            </div>
+            <div className={styles.miniTools}>
+              <button type="button" onClick={() => setView("full")} aria-label="Expandir" title="Expandir">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7" /></svg>
+              </button>
+              <button type="button" onClick={closeWidget} aria-label="Fechar" title="Fechar">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M6 6l12 12M18 6 6 18" /></svg>
+              </button>
+            </div>
+          </header>
+
+          <div className={`${styles.miniMedia} ${inCall ? styles.miniMediaLive : ""}`}>
+            {callState === "connected" && (
+              <span className={styles.miniBadge}><i />{secondsLabel(elapsed)}</span>
+            )}
+            <span className={`${styles.miniOrb} ${evaSpeaking ? styles.miniOrbTalking : ""} ${callState === "calling" || callState === "permission" ? styles.miniOrbRinging : ""}`}>
+              <EvaMark size={84} state={evaSpeaking ? "talking" : callState === "calling" || callState === "permission" ? "ringing" : "idle"} />
+            </span>
+            {inCall ? (
+              <>
+                <p className={styles.miniCaption} aria-live="polite">
+                  {callState === "connected"
+                    ? (evaSpeaking ? caption : muted ? "Microfone silenciado" : "Pode falar, estou ouvindo")
+                    : callState === "permission" ? "Permita o microfone no navegador" : `Chamando ${config.agentName}…`}
+                </p>
+                <div className={styles.miniCallControls}>
+                  <button type="button" className={`${styles.miniRound} ${muted ? styles.miniRoundOn : ""}`} onClick={toggleMute} disabled={callState !== "connected"} aria-label={muted ? "Ativar microfone" : "Silenciar microfone"} aria-pressed={muted}>
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="9" y="3" width="6" height="11" rx="3" /><path d="M5 11a7 7 0 0 0 14 0M12 18v3" />{muted ? <path d="M4 4l16 16" /> : null}</svg>
+                  </button>
+                  <button type="button" className={`${styles.miniRound} ${styles.miniHang}`} onClick={requestEnd} aria-label="Encerrar chamada">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ transform: "rotate(135deg)" }}><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z" /></svg>
+                  </button>
+                </div>
+              </>
+            ) : voiceSupported ? (
+              <button type="button" className={styles.speakNow} onClick={startMiniCall}>
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="9" y="3" width="6" height="11" rx="3" /><path d="M5 11a7 7 0 0 0 14 0M12 18v3" /></svg>
+                {callEnded ? "Ligar de novo" : "Falar agora"}
+              </button>
+            ) : null}
+          </div>
+          {callState === "ended" && !needsLeadForm && <p className={styles.miniNote}>Chamada encerrada · {secondsLabel(elapsed)}</p>}
+          {errorMessage && <p className={`${styles.miniNote} ${styles.miniNoteError}`} role="status">{errorMessage}</p>}
+
+          <div className={styles.miniActions}>
+            <a href="/demo" onClick={() => analytics("mini_demo_click")}>Agendar demonstração</a>
+            <button type="button" onClick={() => { setView("full"); void sendText("Como funciona o DR TASKS?"); }}>Como funciona o DR TASKS?</button>
+          </div>
+
+          <form className={styles.miniComposer} onSubmit={(event) => { setView("full"); void sendChat(event); }}>
+            <input value={chatInput} onChange={(event) => setChatInput(event.target.value)} placeholder={`Pergunte à ${config.agentName}`} aria-label={`Mensagem para ${config.agentName}`} />
+            {voiceSupported && (
+              <button type="button" className={styles.miniMic} onClick={startMiniCall} disabled={inCall} aria-label="Falar por voz">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="9" y="3" width="6" height="11" rx="3" /><path d="M5 11a7 7 0 0 0 14 0M12 18v3" /></svg>
+              </button>
+            )}
+            <button type="submit" className={styles.miniSend} disabled={chatBusy || !chatInput.trim()} aria-label="Enviar">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+            </button>
+          </form>
+
+          <p className={styles.miniLegal}>Esta conversa pode ser registrada para melhorar o atendimento. Veja nossa <a href="/privacidade">Política de Privacidade</a>.</p>
+        </section>
+      )}
+
+      {open && view === "full" && (
+        <div className={`${styles.layer} ${styles.sheetLayer}`} role="presentation">
           <button className={styles.backdrop} type="button" aria-label="Fechar chamada" onClick={closeWidget} />
           <section
-            className={`${styles.widget} ${styles.panel}`}
+            className={`${styles.widget} ${styles.panel} ${styles.sheet} ${demoModule ? styles.sheetWide : ""}`}
             role="dialog"
             aria-modal="true"
             aria-labelledby="eva-widget-title"
             style={{ "--eva-accent": config.primaryColor } as React.CSSProperties}
           >
+            {demoModule && (
+              <EvaModuleStage
+                moduleId={demoModule}
+                onSelect={(id) => showModule(id, "stage_tab")}
+                onClose={() => setDemoModule(null)}
+              />
+            )}
+            <div className={styles.chatCol}>
             <header className={styles.panelHead}>
               <div className={styles.headIdentity}>
-                <span className={styles.headAvatar} aria-hidden="true">{config.agentName.charAt(0)}<i /></span>
+                <span className={styles.headAvatar} aria-hidden="true"><EvaMark size={40} compact state={evaSpeaking ? "talking" : "idle"} /><i /></span>
                 <div>
                   <strong id="eva-widget-title">{config.agentName}</strong>
                   <span>Especialista Dr.Tasks · online</span>
                 </div>
               </div>
-              <button type="button" className={styles.panelClose} onClick={closeWidget} aria-label="Fechar">
+              <div className={styles.panelTools}>
+              <button type="button" className={styles.panelClose} onClick={() => setView("mini")} aria-label="Reduzir" title="Reduzir">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M4 14h6v6M20 10h-6V4M14 10l7-7M3 21l7-7" /></svg>
+              </button>
+              <button type="button" className={styles.panelClose} onClick={closeWidget} aria-label="Fechar" title="Fechar">
                 <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M6 6l12 12M18 6 6 18" /></svg>
               </button>
+              </div>
             </header>
 
             {voiceSupported && <div className={`${styles.callBar} ${inCall ? styles.callBarLive : ""}`}>
@@ -666,12 +793,12 @@ export function EvaCallWidget() {
 
             <div ref={threadRef} className={styles.thread} aria-live="polite">
                   <div className={styles.evaRow}>
-                    <span className={styles.miniAvatar} aria-hidden="true">{config.agentName.charAt(0)}</span>
+                    <span className={styles.miniAvatar} aria-hidden="true"><EvaMark size={28} compact /></span>
                     <p className={styles.evaBubble}>Olá! Sou a {config.agentName}, especialista da Dr.Tasks. Me conta como funciona sua operação que eu te mostro como podemos ajudar.</p>
                   </div>
                   {!transcript.some((line) => line.role === "user") && (
                     <div className={styles.suggestions}>
-                      {["Como funciona o DR TASKS?", "Atende construtoras?", "Quanto custa?"].map((question) => (
+                      {["Me mostra o sistema", "Como funciona o DR TASKS?", "Atende construtoras?", "Quanto custa?"].map((question) => (
                         <button key={question} type="button" onClick={() => void sendText(question)} disabled={chatBusy}>{question}</button>
                       ))}
                     </div>
@@ -681,13 +808,13 @@ export function EvaCallWidget() {
                     <p key={line.id} className={styles.userBubble}>{line.text}</p>
                   ) : (
                     <div key={line.id} className={styles.evaRow}>
-                      <span className={styles.miniAvatar} aria-hidden="true">{config.agentName.charAt(0)}</span>
+                      <span className={styles.miniAvatar} aria-hidden="true"><EvaMark size={28} compact /></span>
                       <p className={styles.evaBubble}>{linkify(line.text)}</p>
                     </div>
                   ))}
                   {chatBusy && (
                     <div className={styles.evaRow}>
-                      <span className={styles.miniAvatar} aria-hidden="true">{config.agentName.charAt(0)}</span>
+                      <span className={styles.miniAvatar} aria-hidden="true"><EvaMark size={28} compact /></span>
                       <p className={`${styles.evaBubble} ${styles.typing}`} aria-label={`${config.agentName} está digitando`}><i /><i /><i /></p>
                     </div>
                   )}
@@ -708,7 +835,7 @@ export function EvaCallWidget() {
                   )}
                   {leadStep === "sent" && (
                     <div className={styles.evaRow}>
-                      <span className={styles.miniAvatar} aria-hidden="true">{config.agentName.charAt(0)}</span>
+                      <span className={styles.miniAvatar} aria-hidden="true"><EvaMark size={28} compact /></span>
                       <p className={styles.evaBubble}>Obrigada{lead.name ? `, ${lead.name.split(" ")[0]}` : ""}! Um especialista vai te chamar{lead.whatsapp ? ` no WhatsApp ${lead.whatsapp}` : ""} para continuar.</p>
                     </div>
                   )}
@@ -749,6 +876,7 @@ export function EvaCallWidget() {
                 <small>Ao continuar, você aceita a <a href="/privacidade">Política de Privacidade</a>.</small>
               </div>
             </footer>
+            </div>
           </section>
         </div>
       )}

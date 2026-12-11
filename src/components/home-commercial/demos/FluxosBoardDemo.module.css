@@ -1,0 +1,88 @@
+/* Frameless board on the dark module section: light cards over faint lanes. */
+.root {
+  --brand: #1c55c9;
+  --ink: #16181d;
+  --muted: #646b76;
+  --muted-2: #8a909a;
+  --line: #e7e9ee;
+  --danger: #ef5a62;
+  position: relative;
+  isolation: isolate;
+}
+
+.head { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 0 2px 16px; }
+.head strong { color: #eef4ff; font-size: 17px; font-weight: 600; letter-spacing: -.01em; }
+.caption { position: relative; display: flex; justify-content: flex-end; min-width: 0; overflow: hidden; }
+.caption > span { display: block; padding: 6px 12px; border-radius: 999px; background: rgba(140, 194, 255, .1); color: #cfe2ff; font-size: 14px; font-weight: 500; white-space: nowrap; }
+.caption > span[data-alert="true"] { background: rgba(239, 90, 98, .16); color: #ffc9cc; }
+
+.board { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.lane {
+  min-width: 0;
+  padding: 12px 10px 10px;
+  border-radius: 16px;
+  border: 1px solid rgba(150, 181, 220, .12);
+  background: rgba(255, 255, 255, .03);
+  transition: border-color .3s ease, background-color .3s ease;
+}
+.lane[data-target="true"] { border-color: rgba(140, 194, 255, .55); background: rgba(140, 194, 255, .08); }
+.laneHead { display: flex; align-items: center; justify-content: space-between; padding: 0 4px 12px; color: #c4d3e8; font-size: 14px; font-weight: 600; }
+.laneHead b { display: inline-grid; place-items: center; min-width: 22px; height: 22px; padding: 0 6px; border-radius: 999px; background: rgba(255, 255, 255, .07); color: #a9bcd6; font-size: 12.5px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.cards { display: grid; gap: 10px; min-height: 250px; align-content: start; }
+
+.card {
+  position: relative;
+  display: grid;
+  gap: 8px;
+  padding: 13px 13px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--ink);
+  box-shadow: 0 8px 22px -12px rgba(0, 0, 0, .55);
+  transition: border-color .35s ease, background-color .35s ease, box-shadow .35s ease;
+}
+.card[data-lifted="true"] { z-index: 3; box-shadow: 0 26px 44px -14px rgba(0, 0, 0, .75), 0 0 0 2px #5b9bff; }
+.card[data-late="true"] { border-color: var(--danger); background: #fff1f1; }
+.card[data-focus="true"] { box-shadow: 0 0 0 3px rgba(239, 90, 98, .55), 0 18px 34px -14px rgba(239, 90, 98, .7); }
+.cardTop { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+.osId { white-space: nowrap; color: var(--brand); font: 600 12px/1 ui-monospace, SFMono-Regular, Menlo, monospace; }
+.due { color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+.badge { padding: 3px 8px; border-radius: 999px; background: var(--danger); color: #fff; font-size: 11px; font-weight: 650; white-space: nowrap; }
+.title { font-size: 14px; font-weight: 600; line-height: 1.3; letter-spacing: -.005em; }
+.who { display: flex; align-items: center; gap: 7px; color: var(--muted); font-size: 12.5px; }
+.who i { display: grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: #edf3ff; color: var(--brand); font-size: 10.5px; font-style: normal; font-weight: 700; }
+
+.alert {
+  display: flex; align-items: center; gap: 10px;
+  margin-top: 14px;
+  padding: 11px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(239, 90, 98, .28);
+  background: rgba(239, 90, 98, .1);
+  color: #ffc9cc;
+  font-size: 14px;
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity .45s ease, transform .45s ease;
+}
+.alert[data-on="true"] { opacity: 1; transform: none; }
+.alert b { color: #fff; font-weight: 600; }
+.alertDot { flex: none; width: 7px; height: 7px; border-radius: 50%; background: var(--danger); }
+
+/* the cursor's hotspot sits on the motion x/y point */
+.cursor { position: absolute; left: 0; top: 0; z-index: 10; width: 0; height: 0; pointer-events: none; }
+.cursor svg { position: absolute; left: -5px; top: -3px; width: 30px; height: 30px; overflow: visible; filter: drop-shadow(0 4px 8px rgba(0, 0, 0, .45)); transform-origin: 5px 3px; }
+.cursor path { fill: #fff; stroke: #0b1424; stroke-width: 1.3; stroke-linejoin: round; }
+.ring { position: absolute; left: -17px; top: -17px; width: 34px; height: 34px; border-radius: 50%; border: 2px solid #8cc2ff; }
+
+@media (max-width: 620px) {
+  .board { overflow-x: auto; grid-template-columns: repeat(4, 180px); }
+  .caption > span { font-size: 12.5px; }
+}
+
+/* roomier board on the taller module section */
+@media (min-width: 961px) {
+  .board { gap: 18px; }
+  .lane { min-height: 440px; padding: 16px 12px 12px; }
+}

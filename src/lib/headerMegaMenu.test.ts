@@ -9,11 +9,11 @@ test("header uses the DR TASKS wordmark instead of the legacy D + Dr. Tasks logo
   assert.doesNotMatch(header, /<Logo\s*\/>/);
 });
 
-test("header keeps navigation inside the mega menu instead of duplicating desktop links", () => {
-  assert.doesNotMatch(header, /desktop-nav/);
+test("header shows the dropdown nav on desktop and keeps the mega menu for small screens", () => {
   assert.doesNotMatch(header, /homeNavItems/);
-  assert.doesNotMatch(header, />\s*Entrar\s*</);
-  assert.match(header, /<StaggeredMegaMenu\s*\/>/);
+  assert.match(header, /<SiteNav\s*\/>/);
+  assert.match(header, /navLogin\.href/);
+  assert.match(header, /styles\.mobileMenu[\s\S]*<StaggeredMegaMenu\s*\/>/);
 });
 
 test("header keeps the demo CTA beside the mega-menu trigger", () => {

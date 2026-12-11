@@ -15,16 +15,14 @@ test("original V10 animation helpers remain available for future DR.TASKS adapta
   assert.deepEqual([0, 1, 2, 3].map(gridRowDirection), [-1, -1, 1, 1]);
 });
 
-test("V19 retains the reference grid choreography with DR.TASKS branding", () => {
-  assert.match(page, /<CodropsReferenceHome\s*\/>/);
-  assert.match(component, /Gestão que acompanha/);
+test("Home hero tells the product story with the demo CTA and v5 numbers", () => {
+  const hero = readFileSync(new URL("../components/home-commercial/ProductHero.tsx", import.meta.url), "utf8");
+  assert.match(page, /<ProductHero\s*\/>/);
   assert.match(page, /<Header \/>/);
-  assert.match(component, /dr-tasks-wordmark\.svg" alt="DR TASKS"/);
-  assert.match(component, /\/home-grid\/dashboard\.webp/);
-  assert.match(component, /<GalleryIconTile/);
-  assert.match(component, /galleryImages/);
-  assert.match(component, /Conhecer o DR\.TASKS/);
-  assert.doesNotMatch(component, /product\/overview|drtasks-ribbons-optimized/);
+  assert.match(hero, /Feito por quem constrói/);
+  assert.match(hero, /2\.000\+/);
+  assert.match(hero, /300\+/);
+  assert.doesNotMatch(hero, /14 dias|sem cartão|teste grátis/i);
 });
 
 test("V11 uses the original sticky dimensions and staggered columns", () => {
