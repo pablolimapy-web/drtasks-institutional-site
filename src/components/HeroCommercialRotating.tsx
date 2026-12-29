@@ -4,7 +4,8 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useRef, useState } from "react";
-import { useInView, useReducedMotion } from "motion/react";
+import { useInView } from "motion/react";
+import { useReducedMotion } from "@/lib/useReducedMotion";
 import { ArrowRightIcon } from "./Icons";
 import { ProductPreview } from "./ProductPreview";
 import RotatingText from "./motion/RotatingText";

@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { useReducedMotion } from "motion/react";
+import { useReducedMotion } from "@/lib/useReducedMotion";
 import { DEMOS } from "../home-commercial/HomeModuleDetails";
 import { ProductPreview as SystemScreen } from "../home-commercial/ProductHero";
 import { TimeModuleDemo } from "../product-showcase/TimeModuleDemo";

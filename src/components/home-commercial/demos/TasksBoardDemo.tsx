@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { animate, AnimatePresence, LayoutGroup, motion, useInView, useMotionValue, useReducedMotion } from "motion/react";
+import { animate, AnimatePresence, LayoutGroup, motion, useInView, useMotionValue } from "motion/react";
+import { useReducedMotion } from "@/lib/useReducedMotion";
 import styles from "./TasksBoardDemo.module.css";
 
 /*

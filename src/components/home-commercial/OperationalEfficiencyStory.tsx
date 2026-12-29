@@ -1,7 +1,8 @@
 "use client";
 
 import { Fragment, useEffect, useRef, useState } from "react";
-import { AnimatePresence, motion, useInView, useMotionValue, useReducedMotion, useSpring, useTransform } from "motion/react";
+import { AnimatePresence, motion, useInView, useMotionValue, useSpring, useTransform } from "motion/react";
+import { useReducedMotion } from "@/lib/useReducedMotion";
 import type { MotionValue } from "motion/react";
 import { operationalEfficiencyStories } from "@/lib/homeCommercialNarrative";
 import styles from "./OperationalEfficiencyStory.module.css";

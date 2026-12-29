@@ -1,6 +1,7 @@
 "use client";
 
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
+import { useReducedMotion } from "@/lib/useReducedMotion";
 import { Fragment, useEffect, useRef, useState } from "react";
 import { ProductPreview } from "@/components/ProductPreview";
 import { getModuleShowcaseModule } from "@/lib/moduleShowcase";

@@ -1,6 +1,7 @@
 "use client";
 
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
+import { useReducedMotion } from "@/lib/useReducedMotion";
 import { type CSSProperties, type FormEvent, useEffect, useMemo, useState } from "react";
 import { getFluxosHeroScene, nextFluxosHeroScene } from "@/lib/fluxosHeroSequence";
 import type { HeroMotionQuality } from "@/lib/heroMotionQuality";

@@ -1,6 +1,7 @@
 "use client";
 
-import { motion, useReducedMotion } from "motion/react";
+import { motion } from "motion/react";
+import { useReducedMotion } from "@/lib/useReducedMotion";
 import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import { getModuleShowcaseModule } from "@/lib/moduleShowcase";
 import { ModuleChapterLink } from "./ModuleChapterLink";

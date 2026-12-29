@@ -1,6 +1,7 @@
 "use client";
 
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
+import { useReducedMotion } from "@/lib/useReducedMotion";
 import { useEffect, useMemo, useState } from "react";
 import { ArrowRightIcon } from "./Icons";
 import { fluxDemoStages, nextFluxStep } from "@/lib/fluxCycle";

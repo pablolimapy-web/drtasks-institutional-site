@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
-import { animate, AnimatePresence, motion, useInView, useMotionValue, useReducedMotion, useTransform } from "motion/react";
+import { animate, AnimatePresence, motion, useInView, useMotionValue, useTransform } from "motion/react";
+import { useReducedMotion } from "@/lib/useReducedMotion";
 import styles from "./FluxosStoryDemo.module.css";
 
 /*

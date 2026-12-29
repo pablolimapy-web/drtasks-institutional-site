@@ -1,7 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { AnimatePresence, motion, useInView, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion, useInView } from "motion/react";
+import { useReducedMotion } from "@/lib/useReducedMotion";
 import { useEffect, useRef, useState } from "react";
 import CardSwap, { Card, type CardSwapHandle } from "./react-bits/CardSwap";
 import { ProductPreview } from "./ProductPreview";

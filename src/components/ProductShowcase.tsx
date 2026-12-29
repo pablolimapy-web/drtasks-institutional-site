@@ -2,7 +2,8 @@
 "use client";
 
 import Image from "next/image";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
+import { useReducedMotion } from "@/lib/useReducedMotion";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { ArrowRightIcon } from "./Icons";
 import InfiniteMenu from "./motion/InfiniteMenu";

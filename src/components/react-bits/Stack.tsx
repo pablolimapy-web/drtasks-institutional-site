@@ -1,6 +1,7 @@
 "use client";
 
-import { motion, useMotionValue, useReducedMotion, useTransform, type PanInfo } from "motion/react";
+import { motion, useMotionValue, useTransform, type PanInfo } from "motion/react";
+import { useReducedMotion } from "@/lib/useReducedMotion";
 import { useEffect, useState, type ReactNode } from "react";
 import styles from "./Stack.module.css";
 

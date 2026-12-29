@@ -1,7 +1,8 @@
 'use client';
 
 import { forwardRef, useCallback, useEffect, useImperativeHandle, useMemo, useState } from 'react';
-import { motion, AnimatePresence, useReducedMotion } from 'motion/react';
+import { motion, AnimatePresence } from 'motion/react';
+import { useReducedMotion } from '@/lib/useReducedMotion';
 import { getRotatingStaggerDelay, splitRotatingText } from '@/lib/rotatingText';
 import './RotatingText.css';
 

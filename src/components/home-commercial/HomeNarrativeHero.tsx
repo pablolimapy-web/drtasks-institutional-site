@@ -2,7 +2,8 @@
 
 import Link from "next/link";
 import { useRef, useState } from "react";
-import { useInView, useReducedMotion } from "motion/react";
+import { useInView } from "motion/react";
+import { useReducedMotion } from "@/lib/useReducedMotion";
 import { primaryCta } from "@/lib/commercial";
 import { homeHeroNarrative } from "@/lib/homeCommercialNarrative";
 import { useHeroMotionQuality } from "@/lib/heroMotionQuality";
