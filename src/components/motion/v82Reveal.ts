@@ -40,8 +40,8 @@ export function attachV82Reveal(root: HTMLElement) {
       if (heading.getBoundingClientRect().bottom < 0 || heading.closest(revealSelector)) return;
       const hero = heading.tagName === "H1";
       const split = SplitText.create(heading, {
-        type: "lines,words", mask: "lines", autoSplit: true,
-        onSplit: self => gsap.from(self.words, {yPercent: 110, duration: hero ? 1.3 : 1.2,
+        type: "lines,words", mask: "lines", linesClass: "v82-line", autoSplit: true,
+        onSplit: self => gsap.from(self.words, {yPercent: 125, duration: hero ? 1.3 : 1.2,
           ease: "expo.out", stagger: hero ? .06 : .04,
           ...(hero ? {} : {scrollTrigger: {trigger: heading, start: "top 85%", once: true}})}),
       });

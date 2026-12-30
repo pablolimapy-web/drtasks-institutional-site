@@ -9,3 +9,5 @@ html.lenis { scroll-behavior: auto !important; }
   .v82-header { transition: none !important; transform: none !important; }
   html.lenis { scroll-behavior: auto !important; }
 }
+/* Folga na máscara das linhas para não cortar g, j, p e q; a margem negativa preserva o espaçamento. */
+.v82-line-mask.v82-line-mask { padding-bottom: .2em; margin-bottom: -.2em; }
