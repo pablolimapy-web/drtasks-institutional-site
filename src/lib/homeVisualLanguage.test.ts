@@ -17,15 +17,11 @@ function indexInOrder(source: string, tokens: string[]) {
   }
 }
 
-test("home uses the approved compact dark commercial composition", () => {
-  indexInOrder(page, [
-    "<ProductHero />",
-    "<HomeModulesOverview />",
-    "<OperationalEfficiencyStory />",
-    "<OriginStory />",
-    "<FinalCTA />",
-  ]);
-  assert.doesNotMatch(page, /TechnologyLogoLoop|ModuleShowcase|HomeModuleJourney|HowItWorks|Segments|SocialProof|FAQ/);
+test("SITE02 uses the approved v82 sequence of sections", () => {
+  assert.match(page, /<HomeV82Content/);
+  const content = read("../components/home-v82/HomeV82Content.tsx");
+  indexInOrder(content, ["h82-hero", 'id="video"', "h82-proof", 'id="dinheiro"', 'id="ia"', 'id="modulos"', 'id="como-funciona"', 'id="origem"', 'id="para-quem"', 'id="faq"', 'id="agendar"']);
+  assert.doesNotMatch(page, /<ProductHero|<HomeModuleJourney|<HomeModuleDetails/);
 });
 
 test("new commercial journey is the mounted eight-story wrapper", () => {

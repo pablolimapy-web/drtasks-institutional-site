@@ -4,7 +4,7 @@ import fs from "node:fs";
 
 const read = (path: string) => fs.readFileSync(path, "utf8");
 const header = read("src/components/Header.tsx");
-const headerCss = read("src/components/Header.module.css");
+const headerCss = read("src/app/site-v82.css");
 const hero = read("src/components/home-commercial/HomeNarrativeHero.tsx");
 const heroCss = read("src/components/home-commercial/HomeNarrativeHero.module.css");
 const overview = read("src/components/home-commercial/HomeModulesOverview.tsx");
@@ -12,10 +12,10 @@ const overviewCss = read("src/components/home-commercial/HomeModulesOverview.mod
 const editorial = read("src/components/home-commercial/HomeEditorialSystem.module.css");
 const shell = read("src/components/home-commercial/ModuleStoryShell.module.css");
 
-test("V127 keeps the header transparent over the hero even after scrolling", () => {
-  assert.match(header, /styles\.transparentHeader/);
-  assert.match(headerCss, /\.transparentHeader\s*\{[\s\S]*background:\s*transparent\s*!important/);
-  assert.match(headerCss, /\.transparentHeader:global\(\.is-scrolled\)[\s\S]*background:\s*transparent\s*!important/);
+test("SITE01 replaces the floating header with the v82 full-width shell", () => {
+  assert.match(header, /v82-header/);
+  assert.match(headerCss, /\.v82-header\{position:fixed;inset:0 0 auto/);
+  assert.match(headerCss, /\.v82-header\.is-scrolled,\.v82-header\.menu-open/);
 });
 
 test("V127 removes the extra hero chrome and keeps only the interactive product surface", () => {

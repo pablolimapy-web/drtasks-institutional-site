@@ -1,0 +1,414 @@
+{
+  "key": "func-financeiro",
+  "path": "/funcionalidades/financeiro",
+  "title": "Financeiro da construtora: fluxo de caixa e conciliação bancária",
+  "description": "Financeiro no Dr. Tasks: fluxo de caixa dia a dia, saldo projetado, conciliação bancária com sugestão e notas fiscais recebidas.",
+  "night": false,
+  "sections": [
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "fh",
+      "id": null,
+      "html": "<div class=\"wrap\">\n <p class=\"crumb\"><a href=\"/#modulos\">Funcionalidades</a> / Financeiro <span class=\"tg\">Financeiro</span></p>\n <div class=\"fh-top\"><div><h1>Saiba hoje se o caixa do mês que vem fecha.</h1><p class=\"lead\">Fluxo de caixa dia a dia, conciliação bancária e notas recebidas, num lugar só.</p><p class=\"fh-pv\">Feito dentro de uma construtora com mais de mil obras executadas.</p></div>\n <div class=\"ctas\"><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a><a class=\"lk\" href=\"/planos\">Ver preço <svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a></div></div>\n <div aria-label=\"Animação interativa: Financeiro\" class=\"dp paused hv\" id=\"dp\">\n  <div class=\"dp-tabs tx-h\"><div aria-label=\"Passos da animação\" class=\"dp-tl\" role=\"tablist\"><button aria-selected=\"true\" class=\"dp-tab\" role=\"tab\" type=\"button\">Caixa<i></i></button><button aria-selected=\"false\" class=\"dp-tab\" role=\"tab\" type=\"button\">Dia a dia<i></i></button><button aria-selected=\"false\" class=\"dp-tab\" role=\"tab\" type=\"button\">Conciliação<i></i></button><button aria-selected=\"false\" class=\"dp-tab\" role=\"tab\" type=\"button\">Notas recebidas<i></i></button></div>\n   <button aria-label=\"Continuar a animação\" class=\"dp-pp\" type=\"button\"><svg aria-hidden=\"true\" class=\"ic-pause\" fill=\"currentColor\" viewBox=\"0 0 24 24\"><rect height=\"16\" rx=\"1.5\" width=\"5\" x=\"5\" y=\"4\"></rect><rect height=\"16\" rx=\"1.5\" width=\"5\" x=\"14\" y=\"4\"></rect></svg><svg aria-hidden=\"true\" class=\"ic-play\" fill=\"currentColor\" viewBox=\"0 0 24 24\"><path d=\"M7 4.5v15l12-7.5z\"></path></svg><span>Continuar</span></button></div>\n  <div class=\"dp-win\"><div class=\"dp-bar\"><i></i><i></i><i></i><span>Dr. Tasks · Financeiro</span></div>\n   <div class=\"dp-view\" style=\"aspect-ratio:1440/900\"><div class=\"dp-cam\"><img alt=\"Tela real de Financeiro no Dr. Tasks\" class=\"on\" decoding=\"async\" height=\"1800\" src=\"/v82/img/fin-p-fluxo.webp\" width=\"2880\"><img alt=\"\" aria-hidden=\"true\" data-src=\"/v82/img/fin-p-b1.webp\" decoding=\"async\" height=\"1800\" width=\"2880\"><img alt=\"\" aria-hidden=\"true\" data-src=\"/v82/img/fin-p-b2.webp\" decoding=\"async\" height=\"1800\" width=\"2880\"><img alt=\"\" aria-hidden=\"true\" data-src=\"/v82/img/fin-p-nfs.webp\" decoding=\"async\" height=\"1800\" width=\"2880\"><span aria-hidden=\"true\" class=\"dp-hl\"></span><span aria-hidden=\"true\" class=\"dp-note\"><span><b></b></span></span><span aria-hidden=\"true\" class=\"dp-cur dp-cur1\"><span><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M4 2.5l15.5 8.2-6.6 1.9-2.6 6.6z\" fill=\"#2563EB\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-width=\"1.6\"></path></svg><b>Juliana</b><em></em></span></span><span aria-hidden=\"true\" class=\"dp-cur dp-cur2\"><span><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M4 2.5l15.5 8.2-6.6 1.9-2.6 6.6z\" fill=\"#2563EB\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-width=\"1.6\"></path></svg><b>Marcos</b><em></em></span></span></div>\n    <div aria-hidden=\"true\" class=\"dp-hook\"><p>O caixa do mês que vem<br><em>fecha ou não fecha?</em></p></div>\n    <div class=\"dp-end\"><div><span class=\"lg2\">Dr.<span>Tasks</span></span><p>Feito por quem constrói, <em>para quem constrói.</em></p><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a></div></div></div></div>\n  <div aria-live=\"polite\" class=\"dp-cap\"><b></b><span></span><small>Tela real do sistema · dados de exemplo</small></div>\n <details class=\"site13-narration\"><summary>Ouvir a explicação e ler a transcrição</summary><p class=\"site13-audio-label\">Demonstração do sistema</p><audio aria-label=\"Narração da demonstração de telas\" controls=\"controls\" data-site13-audio=\"desktop\" data-site13-durations=\"[9.55,5.63,7.4,5.63,5.29]\" preload=\"none\" src=\"/v82-1222/vid/financeiro-voz-ap.mp3\"></audio><p class=\"site13-transcript\">O caixa do mês que vem fecha ou não fecha? O saldo de hoje e o do fim do mês. Entradas, saídas e o caixa projetado. O que entra e o que sai, dia por dia. E qual será o dia mais apertado. O sistema acha o par. Você confirma. Extrato do banco contra as contas do sistema. As notas contra a sua empresa, já na lista. Várias com o lançamento sugerido. Dr. Tasks. Feito por quem constrói, para quem constrói.</p></details></div>\n \n \n</div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "pn vb",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>O dinheiro que você só enxerga tarde</h2></div>\n <div class=\"pnx\"><div aria-hidden=\"true\" class=\"pnx-hd\"><span class=\"h\">Hoje</span><span></span><span class=\"c\">Com o Dr. Tasks</span></div><ol class=\"pnx-l\"><li><div class=\"pnx-a\"><i class=\"pnx-x\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M7 7l10 10M17 7L7 17\"></path></svg></i><div><small>Hoje</small><p>Você descobre que faltou dinheiro no dia de pagar.</p></div></div><i class=\"pnx-ar\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12h13M13 6l6 6-6 6\"></path></svg></i><div class=\"pnx-b\"><i class=\"pnx-v\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg></i><div><small>Com o Dr. Tasks</small><b>O dia mais apertado do mês</b><p>O fluxo de caixa mostra o saldo dia a dia e aponta o dia mais apertado do mês.</p></div></div></li><li><div class=\"pnx-a\"><i class=\"pnx-x\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M7 7l10 10M17 7L7 17\"></path></svg></i><div><small>Hoje</small><p>Conferir o extrato com as contas toma horas toda semana.</p></div></div><i class=\"pnx-ar\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12h13M13 6l6 6-6 6\"></path></svg></i><div class=\"pnx-b\"><i class=\"pnx-v\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg></i><div><small>Com o Dr. Tasks</small><b>Conciliação por sugestão</b><p>O sistema sugere o par de cada lançamento do banco. Você só confirma.</p></div></div></li><li><div class=\"pnx-a\"><i class=\"pnx-x\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M7 7l10 10M17 7L7 17\"></path></svg></i><div><small>Hoje</small><p>A nota chega contra o seu CNPJ e ninguém lança.</p></div></div><i class=\"pnx-ar\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12h13M13 6l6 6-6 6\"></path></svg></i><div class=\"pnx-b\"><i class=\"pnx-v\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg></i><div><small>Com o Dr. Tasks</small><b>Nota recebida na mesma tela</b><p>As notas recebidas entram numa lista, várias já com o lançamento sugerido.</p></div></div></li></ol></div>\n <div class=\"vq\"><h3>Para quem serve</h3><div class=\"vq-g\"><div><b>Dono</b><span>sabe hoje se o caixa do mês que vem fecha.</span></div><div><b>Financeiro</b><span>concilia o banco confirmando sugestões.</span></div><div><b>Contador</b><span>recebe lançamento e nota já ligados.</span></div></div></div>\n <div class=\"c1\"><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a><span>Ao vivo, com quem usa o sistema numa construtora.</span></div></div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "vc",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>Quanto custa, hoje, conciliar o banco à mão?</h2><p>Faça a conta com os números da sua empresa.</p></div>\n <div class=\"vc-b\" data-t=\"l\" id=\"vc\">\n  <div class=\"vc-i\"><p class=\"ex\">Números de exemplo. Troque pelos seus.</p><label class=\"f\"><span>Lançamentos no extrato por mês</span><input id=\"vc0\" inputmode=\"decimal\" min=\"0\" step=\"10\" type=\"number\" value=\"600\"></label><label class=\"f\"><span>Minutos para conferir cada um</span><input id=\"vc1\" inputmode=\"decimal\" min=\"0\" step=\"0.5\" type=\"number\" value=\"2\"></label><label class=\"f\"><span>Custo da hora (R$)</span><input id=\"vc2\" inputmode=\"decimal\" min=\"0\" step=\"1\" type=\"number\" value=\"35\"></label><p class=\"nt\">Conta: lançamentos por mês × minutos de cada um ÷ 60 × custo da hora. É uma estimativa com os números informados, não uma promessa de resultado.</p></div>\n  <div aria-live=\"polite\" class=\"vc-r\">\n   <div><small>Por mês</small><b><i>R$</i><span id=\"vcA\">0,00</span></b></div><hr>\n   <div class=\"tot\"><small>Por ano</small><b><i>R$</i><span id=\"vcB\">0,00</span></b></div>\n   <p>Na demonstração você vê quanto dessa rotina o Dr. Tasks tira.</p><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a>\n  </div>\n </div></div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "kp",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>O que o Financeiro faz por você</h2><p>O caixa de hoje, o que entra, o que sai e o saldo projetado ficam no topo.</p></div>\n <div class=\"win\"><img alt=\"Indicadores reais do fluxo de caixa: caixa hoje, entradas, saídas, saldo projetado, caixa mínimo e a receber atrasado\" decoding=\"async\" height=\"182\" loading=\"lazy\" src=\"/v82/img/fin-b-kpi.webp\" width=\"2400\"></div>\n <div class=\"bl\"><article class=\"bk\"><div class=\"bk-t\"><h3>Fluxo de caixa num calendário</h3><p>Cada dia mostra o que entra, o que sai e o saldo que sobra. O caixa projetado aparece para 30, 60 e 90 dias.</p><ul><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Entradas em verde, saídas em vermelho</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Menor saldo do mês em destaque</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Visão por mês ou por semana</span></li></ul></div>\n   <div class=\"win\"><img alt=\"Tela real do fluxo de caixa em calendário\" decoding=\"async\" height=\"743\" loading=\"lazy\" src=\"/v82/img/fin-b-fluxo.webp\" width=\"1900\"></div></article><article class=\"bk\"><div class=\"bk-t\"><h3>Conciliação bancária com sugestão</h3><p>Você importa o extrato e escolhe o dia. Para cada lançamento do banco o sistema procura a conta que bate e mostra o grau de certeza.</p><ul><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Um clique para confirmar o par</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Dias concluídos e pendentes no calendário</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Nada é gravado até você salvar</span></li></ul></div>\n   <div class=\"win\"><img alt=\"Tela real da conciliação bancária com um par sugerido\" decoding=\"async\" height=\"537\" loading=\"lazy\" src=\"/v82/img/fin-b-conc.webp\" width=\"1900\"></div></article><article class=\"bk\"><div class=\"bk-t\"><h3>Notas fiscais recebidas na mesma tela</h3><p>As notas emitidas contra a empresa aparecem numa lista com fornecedor, valor e situação. As que têm sugestão pronta são aceitas com um clique.</p><ul><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Pendências, sugestões e despesas sem nota</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Retenções a recolher</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Filtro por mês e por empresa</span></li></ul></div>\n   <div class=\"win\"><img alt=\"Tela real das notas fiscais recebidas\" decoding=\"async\" height=\"771\" loading=\"lazy\" src=\"/v82/img/fin-b-nfs.webp\" width=\"1900\"></div></article></div>\n <div class=\"vp\"><div><small>Em qual plano entra</small><p>No plano Gestão. Quem contrata o Essencial pode incluir o Financeiro como módulo extra. O valor desse plano é apresentado na demonstração.</p></div><div class=\"vp-a\"><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a><a class=\"lk\" href=\"/planos\">Ver preços <svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a></div></div>\n</div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "lg-s",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>Ligado ao resto da obra</h2><p>O Financeiro recebe o que acontece nas obras e nas compras.</p></div><div class=\"lg-g\"><a href=\"/funcionalidades/fluxos\"><b><span class=\"fxn\">FluxOs</span><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></b><span>Estágios de todas as obras até a nota recebida.</span></a><a href=\"/funcionalidades/compras\"><b>Compras<svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></b><span>O que comprar, cotações e pedidos por obra.</span></a><a href=\"/funcionalidades/medicoes\"><b>Medições<svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></b><span>Boletins de medição e saldo do contrato.</span></a></div></div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "fq",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>Perguntas frequentes</h2></div><div class=\"fq-l\"><details><summary>Como o sistema sabe o saldo dos próximos dias?</summary><p>Ele parte do caixa de hoje e considera as entradas e as saídas previstas. O saldo projetado aparece para 30, 60 e 90 dias.</p></details><details><summary>Preciso digitar o extrato do banco?</summary><p>Não. Você importa o extrato e o sistema compara cada lançamento com as contas a pagar e a receber.</p></details><details><summary>O que é a porcentagem ao lado da sugestão?</summary><p>É o grau de certeza do par que o sistema encontrou. Você confere e confirma; nada é gravado até salvar.</p></details><details><summary>Em qual plano vem o Financeiro?</summary><p>No plano Gestão. Quem contrata o Essencial pode incluir o Financeiro como módulo extra. Os planos estão na <a href=\"/planos\">página de preços</a>.</p></details><details><summary>Preciso trocar tudo de uma vez?</summary><p>Não. Depois da contratação, alguém da equipe do Dr. Tasks entra em contato para ajudar na implantação, na integração e no treinamento. Dá para começar pelas obras ativas e pela rotina que mais pesa.</p></details><details><summary>Como é a demonstração?</summary><p>É ao vivo, guiada por quem usa o sistema numa construtora. Você vê a tela funcionando e tira as dúvidas da sua operação.</p></details></div></div>"
+    },
+    {
+      "kind": "demo",
+      "html": "\n<span class=\"pill\"><b>Dr.</b><span>Tasks</span></span>\n<h2>Veja funcionando na sua operação.</h2>\n<ul><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Demonstração guiada, ao vivo</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Com quem usa o sistema numa construtora</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Tire as dúvidas da sua operação</span></li></ul>\n\n<p class=\"pv\">Feito dentro de uma construtora com mais de mil obras executadas.</p>\n"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "vn",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>Conheça a próxima ferramenta</h2><p>Cada uma tem a sua página, com as telas reais do sistema.</p></div>\n <div class=\"fl-g\"><a href=\"/funcionalidades/diario-de-obra\"><b>Diário de obra (RDO)</b><small>Relato, clima e fotos direto do canteiro.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/tarefas\"><b>Tarefas</b><small>Quem faz o quê, e até quando.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/arquivos\"><b>Arquivos</b><small>Documentos da obra organizados.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/chat\"><b>Chat</b><small>A conversa de cada obra, com aprovação e tarefa.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/agenda\"><b>Agenda</b><small>Reuniões, visitas e prazos, com o plano do dia.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/email\"><b>E-mail</b><small>A caixa de entrada ligada ao cliente e à obra.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a></div>\n <p class=\"vn-t\"><a class=\"lk\" href=\"/#modulos\">Ver todas as funcionalidades <svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a></p></div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "end",
+      "id": null,
+      "html": "<div class=\"wrap\"><h2>Feito por quem constrói, <em>para quem constrói.</em></h2></div>"
+    }
+  ],
+  "dpData": [
+    {
+      "cap": "O saldo de hoje e o do fim do mês.",
+      "sub": "Entradas, saídas e o caixa projetado.",
+      "dur": 7.4,
+      "beats": [
+        {
+          "t": 0,
+          "img": 0,
+          "cam": [
+            0,
+            0,
+            1440
+          ],
+          "cur": [
+            1200,
+            520
+          ]
+        },
+        {
+          "t": 0,
+          "hook": 1
+        },
+        {
+          "t": 2.4,
+          "hook": 0
+        },
+        {
+          "t": 3.3,
+          "cam": [
+            56,
+            60,
+            860
+          ],
+          "cur": [
+            760,
+            250
+          ]
+        },
+        {
+          "t": 4.6,
+          "hl": [
+            657,
+            112,
+            186,
+            90
+          ],
+          "cam": [
+            56,
+            60,
+            860
+          ],
+          "fm": [
+            750.0,
+            157.0
+          ]
+        },
+        {
+          "t": 5.0,
+          "note": [
+            662,
+            108,
+            "Saldo projetado até o fim do mês"
+          ]
+        }
+      ]
+    },
+    {
+      "cap": "O que entra e o que sai, dia por dia.",
+      "sub": "E qual será o dia mais apertado.",
+      "dur": 4.8,
+      "beats": [
+        {
+          "t": 0,
+          "img": 0,
+          "cam": [
+            420,
+            330,
+            900
+          ],
+          "cur": [
+            900,
+            560
+          ]
+        },
+        {
+          "t": 1.4,
+          "cur": [
+            1150,
+            430
+          ]
+        },
+        {
+          "t": 2.0,
+          "hl": [
+            1066,
+            386,
+            190,
+            26
+          ],
+          "cam": [
+            420,
+            330,
+            900
+          ],
+          "fm": [
+            1161.0,
+            399.0
+          ]
+        },
+        {
+          "t": 2.4,
+          "note": [
+            1250,
+            382,
+            "O dia mais apertado do mês",
+            "l"
+          ]
+        }
+      ]
+    },
+    {
+      "cap": "O sistema acha o par. Você confirma.",
+      "sub": "Extrato do banco contra as contas do sistema.",
+      "dur": 7.4,
+      "beats": [
+        {
+          "t": 0,
+          "img": 0,
+          "cam": [
+            18,
+            -118,
+            640
+          ],
+          "cur": [
+            338,
+            82
+          ],
+          "f": [
+            338,
+            82
+          ]
+        },
+        {
+          "t": 1.1,
+          "click": 1,
+          "img": 1,
+          "cam": [
+            18,
+            -118,
+            640
+          ],
+          "f": [
+            338,
+            82
+          ]
+        },
+        {
+          "t": 1.8,
+          "cam": [
+            520,
+            300,
+            900
+          ],
+          "cur": [
+            1000,
+            480
+          ]
+        },
+        {
+          "t": 3.0,
+          "hl": [
+            858,
+            606,
+            392,
+            50
+          ]
+        },
+        {
+          "t": 3.3,
+          "note": [
+            864,
+            602,
+            "97% de certeza: é este pagamento"
+          ],
+          "cur": [
+            1310,
+            631
+          ],
+          "cam": [
+            860,
+            350,
+            900
+          ],
+          "f": [
+            1310,
+            631
+          ]
+        },
+        {
+          "t": 4.7,
+          "click": 1,
+          "img": 2,
+          "hl": null,
+          "note": null,
+          "cam": [
+            860,
+            350,
+            900
+          ],
+          "f": [
+            1310,
+            631
+          ]
+        },
+        {
+          "t": 5.3,
+          "hl": [
+            600,
+            597,
+            816,
+            68
+          ],
+          "cam": [
+            558,
+            350,
+            900
+          ],
+          "f": [
+            1008.0,
+            631.0
+          ]
+        },
+        {
+          "t": 5.6,
+          "note": [
+            1100,
+            593,
+            "Conciliado. Falta só salvar.",
+            "l"
+          ],
+          "cam": [
+            558,
+            350,
+            900
+          ],
+          "fm": [
+            1210,
+            593
+          ],
+          "f": [
+            1008.0,
+            631.0
+          ]
+        }
+      ]
+    },
+    {
+      "cap": "As notas contra o seu CNPJ, já na lista.",
+      "sub": "Várias com o lançamento sugerido.",
+      "dur": 5.6,
+      "beats": [
+        {
+          "t": 0,
+          "img": 2,
+          "cam": [
+            487,
+            -137,
+            700
+          ],
+          "cur": [
+            837,
+            82
+          ],
+          "f": [
+            837,
+            82
+          ]
+        },
+        {
+          "t": 1.1,
+          "click": 1,
+          "img": 3,
+          "cam": [
+            487,
+            -137,
+            700
+          ],
+          "f": [
+            837,
+            82
+          ]
+        },
+        {
+          "t": 1.8,
+          "cam": [
+            56,
+            90,
+            900
+          ],
+          "cur": [
+            560,
+            320
+          ]
+        },
+        {
+          "t": 3.0,
+          "hl": [
+            463,
+            148,
+            184,
+            112
+          ],
+          "cam": [
+            56,
+            90,
+            900
+          ],
+          "fm": [
+            555.0,
+            204.0
+          ]
+        },
+        {
+          "t": 3.4,
+          "note": [
+            468,
+            144,
+            "7 notas com sugestão pronta"
+          ]
+        }
+      ]
+    },
+    {
+      "cap": "Feito por quem constrói, para quem constrói.",
+      "sub": "Veja funcionando numa demonstração.",
+      "dur": 3.4,
+      "beats": [
+        {
+          "t": 0,
+          "end": 1
+        }
+      ]
+    }
+  ]
+}

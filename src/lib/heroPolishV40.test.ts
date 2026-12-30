@@ -5,14 +5,12 @@ import { readFileSync } from "node:fs";
 const read = (path: string) => readFileSync(new URL(path, import.meta.url), "utf8");
 
 const home = read("../app/home.css");
-const header = read("../components/Header.module.css");
-const megaMenu = read("../components/StaggeredMegaMenu.module.css");
+const header = read("../app/site-v82.css");
 const preview = read("../components/ProductPreview.module.css");
 
 test("hero controls use the softer rounded geometry approved for the first fold", () => {
   assert.match(home, /\/\* v40 — hero controls \*\/[\s\S]*?\.hero-commercial \.hero-actions \.button\s*\{[\s\S]*?border-radius:\s*18px\s*!important/);
-  assert.match(header, /\.demoButton\s*\{[\s\S]*?border-radius:\s*16px/);
-  assert.match(megaMenu, /\.trigger\s*\{[\s\S]*?border-radius:\s*16px/);
+  assert.match(header, /\.v82-cta\{[^}]*border-radius:999px/);
 });
 
 test("FluxOS drawer keeps blur on the background layer and the drawer itself crisp", () => {

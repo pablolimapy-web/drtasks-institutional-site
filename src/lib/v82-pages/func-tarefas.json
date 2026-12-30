@@ -1,0 +1,907 @@
+{
+  "key": "func-tarefas",
+  "path": "/funcionalidades/tarefas",
+  "title": "Tarefas da obra com responsável e prazo",
+  "description": "Tarefas no Dr. Tasks: quadro por situação, responsável e prazo de cada tarefa, avanço físico, custo e dependências.",
+  "night": false,
+  "sections": [
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "fh",
+      "id": null,
+      "html": "<div class=\"wrap\">\n <p class=\"crumb\"><a href=\"/#modulos\">Funcionalidades</a> / Tarefas <span class=\"tg\">Obras</span></p>\n <div class=\"fh-top\"><div><h1>Cada tarefa com dono e prazo. Sem cobrar no WhatsApp.</h1><p class=\"lead\">Quadro por situação e ficha da tarefa com avanço, custo e dependências, ligados ao cronograma.</p><p class=\"fh-pv\">Feito dentro de uma construtora com mais de mil obras executadas.</p></div>\n <div class=\"ctas\"><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a><a class=\"lk\" href=\"/planos\">Ver preço <svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a></div></div>\n <div aria-label=\"Animação interativa: Tarefas\" class=\"dp paused hv\" id=\"dp\">\n  <div class=\"dp-tabs tx-h\"><div aria-label=\"Passos da animação\" class=\"dp-tl\" role=\"tablist\"><button aria-selected=\"true\" class=\"dp-tab\" role=\"tab\" type=\"button\">Quadro<i></i></button><button aria-selected=\"false\" class=\"dp-tab\" role=\"tab\" type=\"button\">Atrasadas<i></i></button><button aria-selected=\"false\" class=\"dp-tab\" role=\"tab\" type=\"button\">A tarefa<i></i></button><button aria-selected=\"false\" class=\"dp-tab\" role=\"tab\" type=\"button\">Lista<i></i></button></div>\n   <button aria-label=\"Continuar a animação\" class=\"dp-pp\" type=\"button\"><svg aria-hidden=\"true\" class=\"ic-pause\" fill=\"currentColor\" viewBox=\"0 0 24 24\"><rect height=\"16\" rx=\"1.5\" width=\"5\" x=\"5\" y=\"4\"></rect><rect height=\"16\" rx=\"1.5\" width=\"5\" x=\"14\" y=\"4\"></rect></svg><svg aria-hidden=\"true\" class=\"ic-play\" fill=\"currentColor\" viewBox=\"0 0 24 24\"><path d=\"M7 4.5v15l12-7.5z\"></path></svg><span>Continuar</span></button></div>\n  <div class=\"dp-win\"><div class=\"dp-bar\"><i></i><i></i><i></i><span>Dr. Tasks · Tarefas</span></div>\n   <div class=\"dp-view\" style=\"aspect-ratio:1440/900\"><div class=\"dp-cam\"><img alt=\"Tela real de Tarefas no Dr. Tasks\" class=\"on\" decoding=\"async\" height=\"1800\" src=\"/v82/img/tar-p-kan.webp\" width=\"2880\"><img alt=\"\" aria-hidden=\"true\" data-src=\"/v82/img/tar-p-card.webp\" decoding=\"async\" height=\"1800\" width=\"2880\"><img alt=\"\" aria-hidden=\"true\" data-src=\"/v82/img/tar-p-tab.webp\" decoding=\"async\" height=\"1800\" width=\"2880\"><span aria-hidden=\"true\" class=\"dp-hl\"></span><span aria-hidden=\"true\" class=\"dp-note\"><span><b></b></span></span><span aria-hidden=\"true\" class=\"dp-cur dp-cur1\"><span><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M4 2.5l15.5 8.2-6.6 1.9-2.6 6.6z\" fill=\"#2563EB\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-width=\"1.6\"></path></svg><b>Ana Beatriz</b><em></em></span></span><span aria-hidden=\"true\" class=\"dp-cur dp-cur2\"><span><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M4 2.5l15.5 8.2-6.6 1.9-2.6 6.6z\" fill=\"#2563EB\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-width=\"1.6\"></path></svg><b>João</b><em></em></span></span></div>\n    <div aria-hidden=\"true\" class=\"dp-hook\"><p>Quem ficou de fazer?<br><em>E até quando?</em></p></div>\n    <div class=\"dp-end\"><div><span class=\"lg2\">Dr.<span>Tasks</span></span><p>Feito por quem constrói, <em>para quem constrói.</em></p><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a></div></div></div></div>\n  <div aria-live=\"polite\" class=\"dp-cap\"><b></b><span></span><small>Tela real do sistema · dados de exemplo</small></div>\n <details class=\"site13-narration\"><summary>Ouvir a explicação e ler a transcrição</summary><p class=\"site13-audio-label\">Demonstração do sistema</p><audio aria-label=\"Narração da demonstração de telas\" controls=\"controls\" data-site13-audio=\"desktop\" data-site13-durations=\"[10.07,5.71,7.6,6.03,5.29]\" preload=\"none\" src=\"/v82-1222/vid/tarefas-voz-ap.mp3\"></audio><p class=\"site13-transcript\">Quem ficou de fazer? E até quando? Cada tarefa na coluna da sua situação. Solicitada, a fazer, em execução, em aprovação. O que atrasou aparece no topo. Com nome e prazo, sem precisar perguntar. Avanço, custo e dependências na ficha. E o histórico de quem mexeu. A mesma obra, em lista. Estado, prazo, responsável e horas. Dr. Tasks. Feito por quem constrói, para quem constrói.</p></details></div>\n \n \n</div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "kbx",
+      "id": "mover",
+      "html": "<div class=\"wrap\">\n <div class=\"sec-h\"><h2>Mova uma tarefa de coluna. O quadro responde.</h2><p>Este é o quadro de tarefas de uma obra de exemplo, com as regras do sistema. Arraste um cartão para outra coluna, ou toque no cartão e depois na coluna.</p></div>\n <div class=\"kbx-box\" data-kbx=\"\">\n  <div class=\"kbx-scroll\"><div class=\"kbx-stage\">\n   <img alt=\"Quadro de tarefas da obra de exemplo, com as colunas A fazer, Em execução e Concluída\" class=\"kbx-img\" decoding=\"async\" height=\"1140\" loading=\"lazy\" src=\"/v82/img/kb-1100.webp\" width=\"1458\">\n   <div class=\"kbx-layer\"></div>\n   <span aria-hidden=\"true\" class=\"kbx-veil\"></span><span aria-hidden=\"true\" class=\"kbx-ghost\"></span>\n   <span aria-hidden=\"true\" class=\"kbx-cur\"><svg height=\"26\" viewBox=\"0 0 24 24\" width=\"26\"><path d=\"M5 3l14 8-6 1.6L10 19z\" fill=\"#0B1F3A\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-width=\"1.6\"></path></svg></span>\n  </div></div>\n  <p aria-live=\"polite\" class=\"kbx-msg\" role=\"status\"><b>Experimente</b><span>Conclua “Alvenaria do muro lateral” e depois inicie “Base e trilho do portão”. A segunda depende da primeira.</span></p>\n  <div class=\"kbx-bar\"><button class=\"kbx-reset\" type=\"button\">Recomeçar</button><span>Capturas da tela real do sistema, com dados de exemplo.</span></div>\n </div>\n</div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "pn vb",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>O combinado que ninguém cumpre</h2></div>\n <div class=\"pnx\"><div aria-hidden=\"true\" class=\"pnx-hd\"><span class=\"h\">Hoje</span><span></span><span class=\"c\">Com o Dr. Tasks</span></div><ol class=\"pnx-l\"><li><div class=\"pnx-a\"><i class=\"pnx-x\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M7 7l10 10M17 7L7 17\"></path></svg></i><div><small>Hoje</small><p>Combinado na reunião, esquecido na semana seguinte.</p></div></div><i class=\"pnx-ar\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12h13M13 6l6 6-6 6\"></path></svg></i><div class=\"pnx-b\"><i class=\"pnx-v\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg></i><div><small>Com o Dr. Tasks</small><b>Dono e prazo em cada tarefa</b><p>Cada tarefa tem responsável, prazo e situação num quadro que todos veem.</p></div></div></li><li><div class=\"pnx-a\"><i class=\"pnx-x\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M7 7l10 10M17 7L7 17\"></path></svg></i><div><small>Hoje</small><p>Você só descobre o atraso quando pergunta.</p></div></div><i class=\"pnx-ar\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12h13M13 6l6 6-6 6\"></path></svg></i><div class=\"pnx-b\"><i class=\"pnx-v\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg></i><div><small>Com o Dr. Tasks</small><b>O atraso em vermelho</b><p>As tarefas atrasadas aparecem em vermelho e no indicador do topo.</p></div></div></li><li><div class=\"pnx-a\"><i class=\"pnx-x\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M7 7l10 10M17 7L7 17\"></path></svg></i><div><small>Hoje</small><p>Ninguém sabe o que está travando o quê.</p></div></div><i class=\"pnx-ar\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12h13M13 6l6 6-6 6\"></path></svg></i><div class=\"pnx-b\"><i class=\"pnx-v\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg></i><div><small>Com o Dr. Tasks</small><b>O que trava o quê</b><p>A ficha mostra do que a tarefa depende e o que ela libera.</p></div></div></li></ol></div>\n <div class=\"vq\"><h3>Para quem serve</h3><div class=\"vq-g\"><div><b>Gestor</b><span>para de cobrar andamento por mensagem.</span></div><div><b>Engenheiro</b><span>vê o que depende de quê.</span></div><div><b>Equipe</b><span>sabe o que é seu e para quando.</span></div></div></div>\n <div class=\"c1\"><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a><span>Ao vivo, com quem usa o sistema numa construtora.</span></div></div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "vc",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>Quanto custa, hoje, a tarefa que atrasa sem ninguém ver?</h2><p>Faça a conta com os números da sua empresa.</p></div>\n <div class=\"vc-b\" data-t=\"q\" id=\"vc\">\n  <div class=\"vc-i\"><p class=\"ex\">Números de exemplo. Troque pelos seus.</p><label class=\"f\"><span>Tarefas que atrasam por mês</span><input id=\"vc0\" inputmode=\"decimal\" min=\"0\" step=\"1\" type=\"number\" value=\"12\"></label><label class=\"f\"><span>Custo de cada atraso, com retrabalho e visita repetida (R$)</span><input id=\"vc1\" inputmode=\"decimal\" min=\"0\" step=\"10\" type=\"number\" value=\"200\"></label><p class=\"nt\">Conta: tarefas atrasadas por mês × custo de cada atraso. É uma estimativa com os números informados, não uma promessa de resultado.</p></div>\n  <div aria-live=\"polite\" class=\"vc-r\">\n   <div><small>Por mês</small><b><i>R$</i><span id=\"vcA\">0,00</span></b></div><hr>\n   <div class=\"tot\"><small>Por ano</small><b><i>R$</i><span id=\"vcB\">0,00</span></b></div>\n   <p>Na demonstração você vê como o Dr. Tasks trata esse ponto.</p><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a>\n  </div>\n </div></div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "kp",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>O que as Tarefas fazem por você</h2><p>Abertas, em execução, atrasadas e aguardando aprovação ficam no topo.</p></div>\n <div class=\"win\"><img alt=\"Indicadores reais das tarefas: abertas, em execução, atrasadas, vencem hoje, aguardando aprovação e concluídas\" decoding=\"async\" height=\"126\" loading=\"lazy\" src=\"/v82/img/tar-b-kpi.webp\" width=\"2400\"></div>\n <div class=\"bl\"><article class=\"bk\"><div class=\"bk-t\"><h3>Quadro por situação</h3><p>As tarefas da obra ficam em colunas: solicitada, a fazer, em execução, aguardando material, impedida e em aprovação.</p><ul><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Filtro por pessoa, prioridade e estado</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Atrasadas, vencem hoje e desta semana</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Botão Minhas tarefas</span></li></ul></div>\n   <div class=\"win\"><img alt=\"Tela real do quadro de tarefas por situação\" decoding=\"async\" height=\"629\" loading=\"lazy\" src=\"/v82/img/tar-b-kan.webp\" width=\"1900\"></div></article><article class=\"bk\"><div class=\"bk-t\"><h3>A ficha completa da tarefa</h3><p>Descrição, checklist, subtarefas, avanço físico, prazo, custo e dependências. O histórico mostra quem fez o quê.</p><ul><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Responsável e participantes</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Orçado, pago e saldo da tarefa</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Cronômetro para apontar o tempo</span></li></ul></div>\n   <div class=\"win\"><img alt=\"Tela real da ficha de uma tarefa com avanço, custo e dependências\" decoding=\"async\" height=\"1098\" loading=\"lazy\" src=\"/v82/img/tar-b-card.webp\" width=\"1700\"></div></article><article class=\"bk\"><div class=\"bk-t\"><h3>Tudo em lista quando precisar</h3><p>A visão em tabela mostra todas as tarefas com estado, prazo, responsável, prioridade e horas.</p><ul><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Ordenar por prazo</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Ver no cronograma ou no calendário</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Mesmos filtros do quadro</span></li></ul></div>\n   <div class=\"win\"><img alt=\"Tela real da lista de tarefas em tabela\" decoding=\"async\" height=\"629\" loading=\"lazy\" src=\"/v82/img/tar-b-tab.webp\" width=\"1900\"></div></article></div>\n <div class=\"vp\"><div><small>Em qual plano entra</small><p>No plano Essencial, o de entrada. O Essencial custa R$ 399 por mês no plano anual, com 12 usuários e obras ilimitadas.</p></div><div class=\"vp-a\"><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a><a class=\"lk\" href=\"/planos\">Ver preços <svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a></div></div>\n</div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "lg-s",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>Ligado ao resto da obra</h2><p>A tarefa nasce da obra e conversa com o cronograma.</p></div><div class=\"lg-g\"><a href=\"/funcionalidades/cronograma\"><b>Cronograma<svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></b><span>A tarefa pode nascer de uma atividade do cronograma.</span></a><a href=\"/funcionalidades/obras\"><b>Obras<svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></b><span>Cada obra com etapa, prazo, custo e saúde.</span></a><a href=\"/funcionalidades/diario-de-obra\"><b>Diário de obra (RDO)<svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></b><span>Relato, clima e fotos direto do canteiro.</span></a></div></div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "fq",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>Perguntas frequentes</h2></div><div class=\"fq-l\"><details><summary>As tarefas têm ligação com o cronograma?</summary><p>Sim. A tarefa pode nascer de uma atividade do cronograma e mostra a etapa a que pertence.</p></details><details><summary>Dá para ver só as minhas tarefas?</summary><p>Sim. O botão Minhas tarefas filtra o quadro para o que está com você.</p></details><details><summary>Posso acompanhar o tempo gasto?</summary><p>Sim. A ficha tem a aba Tempo e o botão Ligar cronômetro.</p></details><details><summary>Em qual plano vêm as Tarefas?</summary><p>No plano Essencial, o de entrada. Os planos estão na <a href=\"/planos\">página de preços</a>.</p></details><details><summary>Preciso trocar tudo de uma vez?</summary><p>Não. Depois da contratação, alguém da equipe do Dr. Tasks entra em contato para ajudar na implantação, na integração e no treinamento. Dá para começar pelas obras ativas e pela rotina que mais pesa.</p></details><details><summary>Como é a demonstração?</summary><p>É ao vivo, guiada por quem usa o sistema numa construtora. Você vê a tela funcionando e tira as dúvidas da sua operação.</p></details></div></div>"
+    },
+    {
+      "kind": "demo",
+      "html": "\n<span class=\"pill\"><b>Dr.</b><span>Tasks</span></span>\n<h2>Veja funcionando na sua operação.</h2>\n<ul><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Demonstração guiada, ao vivo</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Com quem usa o sistema numa construtora</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Tire as dúvidas da sua operação</span></li></ul>\n\n<p class=\"pv\">Feito dentro de uma construtora com mais de mil obras executadas.</p>\n"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "vn",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>Conheça a próxima ferramenta</h2><p>Cada uma tem a sua página, com as telas reais do sistema.</p></div>\n <div class=\"fl-g\"><a href=\"/funcionalidades/arquivos\"><b>Arquivos</b><small>Documentos da obra organizados.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/chat\"><b>Chat</b><small>A conversa de cada obra, com aprovação e tarefa.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/agenda\"><b>Agenda</b><small>Reuniões, visitas e prazos, com o plano do dia.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/email\"><b>E-mail</b><small>A caixa de entrada ligada ao cliente e à obra.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/help-desk\"><b>Help Desk</b><small>Chamados com prazo de contrato e portal do cliente.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/prancheta\"><b>Prancheta</b><small>Croqui e marcação sobre planta e foto.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a></div>\n <p class=\"vn-t\"><a class=\"lk\" href=\"/#modulos\">Ver todas as funcionalidades <svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a></p></div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "end",
+      "id": null,
+      "html": "<div class=\"wrap\"><h2>Feito por quem constrói, <em>para quem constrói.</em></h2></div>"
+    }
+  ],
+  "dpData": [
+    {
+      "cap": "Cada tarefa na coluna da sua situação.",
+      "sub": "Solicitada, a fazer, em execução, em aprovação.",
+      "dur": 7.4,
+      "beats": [
+        {
+          "t": 0,
+          "img": 0,
+          "cam": [
+            0,
+            0,
+            1440
+          ],
+          "cur": [
+            1150,
+            620
+          ]
+        },
+        {
+          "t": 0,
+          "hook": 1
+        },
+        {
+          "t": 2.4,
+          "hook": 0
+        },
+        {
+          "t": 3.3,
+          "cam": [
+            96,
+            420,
+            920
+          ],
+          "cur": [
+            700,
+            600
+          ]
+        },
+        {
+          "t": 4.7,
+          "hl": [
+            588,
+            462,
+            222,
+            40
+          ],
+          "cam": [
+            96,
+            420,
+            920
+          ],
+          "fm": [
+            699.0,
+            482.0
+          ]
+        },
+        {
+          "t": 5.1,
+          "note": [
+            594,
+            458,
+            "O que está sendo feito agora"
+          ]
+        }
+      ]
+    },
+    {
+      "cap": "O que atrasou aparece no topo.",
+      "sub": "Com nome e prazo, sem precisar perguntar.",
+      "dur": 4.4,
+      "beats": [
+        {
+          "t": 0,
+          "img": 0,
+          "cam": [
+            96,
+            150,
+            820
+          ],
+          "cur": [
+            640,
+            330
+          ]
+        },
+        {
+          "t": 1.2,
+          "hl": [
+            545,
+            196,
+            208,
+            60
+          ],
+          "cam": [
+            96,
+            150,
+            820
+          ],
+          "fm": [
+            649.0,
+            226.0
+          ]
+        },
+        {
+          "t": 1.6,
+          "note": [
+            552,
+            192,
+            "1 tarefa com prazo vencido"
+          ]
+        }
+      ]
+    },
+    {
+      "cap": "Avanço, custo e dependências na ficha.",
+      "sub": "E o histórico de quem mexeu.",
+      "dur": 7.6,
+      "beats": [
+        {
+          "t": 0,
+          "img": 0,
+          "cam": [
+            350,
+            375,
+            700
+          ],
+          "cur": [
+            700,
+            594
+          ],
+          "f": [
+            700,
+            594
+          ]
+        },
+        {
+          "t": 1.2,
+          "click": 1,
+          "img": 1,
+          "cam": [
+            350,
+            375,
+            700
+          ],
+          "f": [
+            700,
+            594
+          ]
+        },
+        {
+          "t": 1.8,
+          "cam": [
+            356,
+            0,
+            1084
+          ],
+          "cur": [
+            820,
+            300
+          ]
+        },
+        {
+          "t": 2.4,
+          "cur2": [
+            1150,
+            256
+          ]
+        },
+        {
+          "t": 3.4,
+          "cam": [
+            356,
+            440,
+            760
+          ],
+          "cur": [
+            900,
+            622
+          ],
+          "cur2": null
+        },
+        {
+          "t": 4.2,
+          "hl": [
+            372,
+            596,
+            648,
+            46
+          ]
+        },
+        {
+          "t": 4.5,
+          "note": [
+            380,
+            592,
+            "80% feito"
+          ],
+          "cam": [
+            356,
+            440,
+            760
+          ],
+          "fm": [
+            490,
+            592
+          ]
+        },
+        {
+          "t": 5.8,
+          "cam": [
+            940,
+            560,
+            500
+          ],
+          "cur": [
+            1230,
+            760
+          ],
+          "hl": [
+            1038,
+            712,
+            384,
+            102
+          ],
+          "note": [
+            1416,
+            708,
+            "Do que depende e o que libera",
+            "l"
+          ]
+        }
+      ]
+    },
+    {
+      "cap": "A mesma obra, em lista.",
+      "sub": "Estado, prazo, responsável e horas.",
+      "dur": 4.6,
+      "beats": [
+        {
+          "t": 0,
+          "img": 0,
+          "cam": [
+            40,
+            117,
+            640
+          ],
+          "cur": [
+            360,
+            317
+          ],
+          "f": [
+            360,
+            317
+          ]
+        },
+        {
+          "t": 1.1,
+          "click": 1,
+          "img": 2,
+          "cam": [
+            40,
+            117,
+            640
+          ],
+          "f": [
+            360,
+            317
+          ]
+        },
+        {
+          "t": 1.8,
+          "cam": [
+            96,
+            300,
+            1100
+          ],
+          "cur": [
+            640,
+            560
+          ]
+        },
+        {
+          "t": 2.8,
+          "note": [
+            140,
+            462,
+            "Todas as tarefas da obra, com prazo e dono"
+          ]
+        }
+      ]
+    },
+    {
+      "cap": "Feito por quem constrói, para quem constrói.",
+      "sub": "Veja funcionando numa demonstração.",
+      "dur": 3.4,
+      "beats": [
+        {
+          "t": 0,
+          "end": 1
+        }
+      ]
+    }
+  ],
+  "kanban": {
+    "positions": {
+      "1100": {
+        "14": [
+          "k3",
+          320,
+          108,
+          220,
+          106
+        ],
+        "16": [
+          "k3",
+          320,
+          221,
+          220,
+          106
+        ],
+        "24": [
+          "k2",
+          74,
+          78,
+          220,
+          98
+        ],
+        "19": [
+          "k2",
+          74,
+          182,
+          220,
+          98
+        ]
+      },
+      "1200": {
+        "14": [
+          "k3",
+          320,
+          108,
+          220,
+          106
+        ],
+        "16": [
+          "k7",
+          734,
+          430,
+          220,
+          98
+        ],
+        "24": [
+          "k2",
+          74,
+          78,
+          220,
+          98
+        ],
+        "19": [
+          "k2",
+          74,
+          182,
+          220,
+          98
+        ]
+      },
+      "1201": {
+        "14": [
+          "k3",
+          320,
+          108,
+          220,
+          106
+        ],
+        "16": [
+          "k7",
+          734,
+          430,
+          220,
+          98
+        ],
+        "24": [
+          "k2",
+          74,
+          78,
+          220,
+          98
+        ],
+        "19": [
+          "k3",
+          320,
+          221,
+          220,
+          98
+        ]
+      },
+      "1202": {
+        "14": [
+          "k3",
+          320,
+          108,
+          220,
+          106
+        ],
+        "16": [
+          "k7",
+          734,
+          430,
+          220,
+          98
+        ],
+        "24": [
+          "k2",
+          74,
+          78,
+          220,
+          98
+        ],
+        "19": [
+          "k7",
+          734,
+          534,
+          220,
+          98
+        ]
+      },
+      "2100": {
+        "14": [
+          "k7",
+          734,
+          430,
+          220,
+          98
+        ],
+        "16": [
+          "k3",
+          320,
+          108,
+          220,
+          106
+        ],
+        "24": [
+          "k2",
+          74,
+          78,
+          220,
+          98
+        ],
+        "19": [
+          "k2",
+          74,
+          182,
+          220,
+          98
+        ]
+      },
+      "2110": {
+        "14": [
+          "k7",
+          734,
+          430,
+          220,
+          98
+        ],
+        "16": [
+          "k3",
+          320,
+          108,
+          220,
+          106
+        ],
+        "24": [
+          "k3",
+          320,
+          221,
+          220,
+          98
+        ],
+        "19": [
+          "k2",
+          74,
+          78,
+          220,
+          98
+        ]
+      },
+      "2120": {
+        "14": [
+          "k7",
+          734,
+          430,
+          220,
+          98
+        ],
+        "16": [
+          "k3",
+          320,
+          108,
+          220,
+          106
+        ],
+        "24": [
+          "k7",
+          734,
+          534,
+          220,
+          98
+        ],
+        "19": [
+          "k2",
+          74,
+          78,
+          220,
+          98
+        ]
+      },
+      "2200": {
+        "14": [
+          "k7",
+          734,
+          430,
+          220,
+          98
+        ],
+        "16": [
+          "k7",
+          734,
+          534,
+          220,
+          98
+        ],
+        "24": [
+          "k2",
+          74,
+          78,
+          220,
+          98
+        ],
+        "19": [
+          "k2",
+          74,
+          182,
+          220,
+          98
+        ]
+      },
+      "2201": {
+        "14": [
+          "k7",
+          734,
+          430,
+          220,
+          98
+        ],
+        "16": [
+          "k7",
+          734,
+          534,
+          220,
+          98
+        ],
+        "24": [
+          "k2",
+          74,
+          78,
+          220,
+          98
+        ],
+        "19": [
+          "k3",
+          320,
+          108,
+          220,
+          98
+        ]
+      },
+      "2202": {
+        "14": [
+          "k7",
+          734,
+          430,
+          220,
+          98
+        ],
+        "16": [
+          "k7",
+          734,
+          534,
+          220,
+          98
+        ],
+        "24": [
+          "k2",
+          74,
+          78,
+          220,
+          98
+        ],
+        "19": [
+          "k7",
+          734,
+          639,
+          220,
+          98
+        ]
+      },
+      "2210": {
+        "14": [
+          "k7",
+          734,
+          430,
+          220,
+          98
+        ],
+        "16": [
+          "k7",
+          734,
+          534,
+          220,
+          98
+        ],
+        "24": [
+          "k3",
+          320,
+          108,
+          220,
+          98
+        ],
+        "19": [
+          "k2",
+          74,
+          78,
+          220,
+          98
+        ]
+      },
+      "2211": {
+        "14": [
+          "k7",
+          734,
+          430,
+          220,
+          98
+        ],
+        "16": [
+          "k7",
+          734,
+          534,
+          220,
+          98
+        ],
+        "24": [
+          "k3",
+          320,
+          108,
+          220,
+          98
+        ],
+        "19": [
+          "k3",
+          320,
+          213,
+          220,
+          98
+        ]
+      },
+      "2212": {
+        "14": [
+          "k7",
+          734,
+          430,
+          220,
+          98
+        ],
+        "16": [
+          "k7",
+          734,
+          534,
+          220,
+          98
+        ],
+        "24": [
+          "k3",
+          320,
+          108,
+          220,
+          98
+        ],
+        "19": [
+          "k7",
+          734,
+          639,
+          220,
+          98
+        ]
+      },
+      "2220": {
+        "14": [
+          "k7",
+          734,
+          430,
+          220,
+          98
+        ],
+        "16": [
+          "k7",
+          734,
+          534,
+          220,
+          98
+        ],
+        "24": [
+          "k7",
+          734,
+          639,
+          220,
+          98
+        ],
+        "19": [
+          "k2",
+          74,
+          78,
+          220,
+          98
+        ]
+      },
+      "2221": {
+        "14": [
+          "k7",
+          734,
+          430,
+          220,
+          98
+        ],
+        "16": [
+          "k7",
+          734,
+          534,
+          220,
+          98
+        ],
+        "24": [
+          "k7",
+          734,
+          639,
+          220,
+          98
+        ],
+        "19": [
+          "k3",
+          320,
+          108,
+          220,
+          98
+        ]
+      },
+      "2222": {
+        "14": [
+          "k7",
+          734,
+          430,
+          220,
+          98
+        ],
+        "16": [
+          "k7",
+          734,
+          534,
+          220,
+          98
+        ],
+        "24": [
+          "k7",
+          734,
+          639,
+          220,
+          98
+        ],
+        "19": [
+          "k7",
+          734,
+          744,
+          220,
+          14
+        ]
+      }
+    },
+    "columns": {
+      "k1": [
+        10,
+        10,
+        46,
+        744
+      ],
+      "k2": [
+        66,
+        10,
+        236,
+        744
+      ],
+      "k3": [
+        312,
+        10,
+        236,
+        744
+      ],
+      "k4": [
+        558,
+        10,
+        46,
+        744
+      ],
+      "k5": [
+        614,
+        10,
+        46,
+        744
+      ],
+      "k6": [
+        670,
+        10,
+        46,
+        744
+      ],
+      "k7": [
+        726,
+        10,
+        236,
+        744
+      ]
+    }
+  }
+}

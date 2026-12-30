@@ -1,0 +1,8 @@
+{
+  "key": "obrigado",
+  "path": "/obrigado",
+  "title": "Obrigado pelo interesse",
+  "description": "Conheça os próximos passos para uma demonstração do Dr. Tasks.",
+  "html": "\n<section class=\"ob\"><div class=\"wrap\"><div class=\"ob-c\">\n<span aria-hidden=\"true\" class=\"ob-i\" hidden=\"\"><svg fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.4\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg></span>\n<h1 id=\"obH\" tabindex=\"-1\">Obrigado pelo interesse.</h1>\n<p class=\"lead\" id=\"obP\">Agende uma demonstração para conversar com a equipe do Dr. Tasks.</p>\n<ol aria-label=\"O que acontece agora\" class=\"ob-s\" hidden=\"\" id=\"obS\"><li><b>A gente chama você</b><span>Depois de você entrar em contato, a equipe poderá combinar o dia e a hora.</span></li><li><b>Demonstração ao vivo</b><span>Com quem usa o sistema numa construtora.</span></li><li><b>Você decide</b><span>Se fizer sentido para a sua empresa, a contratação é o passo seguinte.</span></li></ol>\n<div class=\"ctas\"><a class=\"btn btn-p\" href=\"/demo\" id=\"obA\">Agendar demonstração</a><a class=\"btn btn-g\" href=\"/\">Voltar ao início</a></div>\n\n</div></div></section>\n<section class=\"end\"><div class=\"wrap\"><h2>Feito por quem constrói, <em>para quem constrói.</em></h2></div></section>\n",
+  "draft": true
+}

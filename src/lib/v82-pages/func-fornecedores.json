@@ -1,0 +1,515 @@
+{
+  "key": "func-fornecedores",
+  "path": "/funcionalidades/fornecedores",
+  "title": "Gestão de Contratos e Fornecedores com Assinatura Eletrônica",
+  "description": "Envie o contrato do empreiteiro para assinar por link, acompanhe até a assinatura e controle saldo, certidões e vencimentos — gestão de fornecedores já dentro do Dr. Tasks. Agende uma demonstração.",
+  "night": false,
+  "sections": [
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "fh",
+      "id": null,
+      "html": "<div class=\"wrap\">\n <p class=\"crumb\"><a href=\"/#modulos\">Funcionalidades</a> / Gestão de fornecedores <span class=\"tg\">Gestão de contratos e fornecedores</span></p>\n <div class=\"fh-top\"><div><h1>Envie o contrato do empreiteiro para assinar e acompanhe até a assinatura.</h1><p class=\"lead\">Gestão de fornecedores e de terceiros com cadastro e certidões, contratos com saldo do que já foi pago e do que falta, e assinatura eletrônica por link — já dentro do Dr. Tasks, sem pagar um sistema só para assinar.</p><p class=\"fh-pv\">Feito dentro de uma construtora com mais de mil obras executadas.</p></div>\n <div class=\"ctas\"><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a><a class=\"lk\" href=\"/planos\">Ver preço <svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a></div></div>\n <div aria-label=\"Animação interativa: Gestão de fornecedores\" class=\"dp paused hv\" id=\"dp\">\n  <div class=\"dp-tabs tx-h\"><div aria-label=\"Passos da animação\" class=\"dp-tl\" role=\"tablist\"><button aria-selected=\"true\" class=\"dp-tab\" role=\"tab\" type=\"button\">Contratos<i></i></button><button aria-selected=\"false\" class=\"dp-tab\" role=\"tab\" type=\"button\">Enviar<i></i></button><button aria-selected=\"false\" class=\"dp-tab\" role=\"tab\" type=\"button\">Acompanhar<i></i></button><button aria-selected=\"false\" class=\"dp-tab\" role=\"tab\" type=\"button\">Avisos<i></i></button></div>\n   <button aria-label=\"Continuar a animação\" class=\"dp-pp\" type=\"button\"><svg aria-hidden=\"true\" class=\"ic-pause\" fill=\"currentColor\" viewBox=\"0 0 24 24\"><rect height=\"16\" rx=\"1.5\" width=\"5\" x=\"5\" y=\"4\"></rect><rect height=\"16\" rx=\"1.5\" width=\"5\" x=\"14\" y=\"4\"></rect></svg><svg aria-hidden=\"true\" class=\"ic-play\" fill=\"currentColor\" viewBox=\"0 0 24 24\"><path d=\"M7 4.5v15l12-7.5z\"></path></svg><span>Continuar</span></button></div>\n  <div class=\"dp-win\"><div class=\"dp-bar\"><i></i><i></i><i></i><span>Dr. Tasks · Gestão de fornecedores</span></div>\n   <div class=\"dp-view\" style=\"aspect-ratio:1440/900\"><div class=\"dp-cam\"><img alt=\"Tela real de Gestão de fornecedores no Dr. Tasks\" class=\"on\" decoding=\"async\" height=\"1800\" src=\"/v82/img/for-p-ctr.webp\" width=\"2880\"><img alt=\"\" aria-hidden=\"true\" data-src=\"/v82/img/for-p-det.webp\" decoding=\"async\" height=\"1800\" width=\"2880\"><img alt=\"\" aria-hidden=\"true\" data-src=\"/v82/img/for-p-ass.webp\" decoding=\"async\" height=\"1800\" width=\"2880\"><img alt=\"\" aria-hidden=\"true\" data-src=\"/v82/img/for-p-ok.webp\" decoding=\"async\" height=\"1800\" width=\"2880\"><img alt=\"\" aria-hidden=\"true\" data-src=\"/v82/img/for-p-alt.webp\" decoding=\"async\" height=\"1800\" width=\"2880\"><span aria-hidden=\"true\" class=\"dp-hl\"></span><span aria-hidden=\"true\" class=\"dp-note\"><span><b></b></span></span><span aria-hidden=\"true\" class=\"dp-cur dp-cur1\"><span><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M4 2.5l15.5 8.2-6.6 1.9-2.6 6.6z\" fill=\"#2563EB\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-width=\"1.6\"></path></svg><b>Marcos</b><em></em></span></span><span aria-hidden=\"true\" class=\"dp-cur dp-cur2\"><span><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M4 2.5l15.5 8.2-6.6 1.9-2.6 6.6z\" fill=\"#2563EB\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-width=\"1.6\"></path></svg><b>Carlos</b><em></em></span></span></div>\n    <div aria-hidden=\"true\" class=\"dp-hook\"><p>O contrato do empreiteiro<br><em>já voltou assinado?</em></p></div>\n    <div class=\"dp-end\"><div><span class=\"lg2\">Dr.<span>Tasks</span></span><p>Feito por quem constrói, <em>para quem constrói.</em></p><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a></div></div></div></div>\n  <div aria-live=\"polite\" class=\"dp-cap\"><b></b><span></span><small>Tela real do sistema · dados de exemplo</small></div>\n <details class=\"site13-narration\"><summary>Ouvir a explicação e ler a transcrição</summary><p class=\"site13-audio-label\">Demonstração do sistema</p><audio aria-label=\"Narração da demonstração de telas\" controls=\"controls\" data-site13-audio=\"desktop\" data-site13-durations=\"[8.26,9.0,7.6,6.8,5.29]\" preload=\"none\" src=\"/v82-1222/vid/fornecedores-voz-ap.mp3\"></audio><p class=\"site13-transcript\">O contrato do empreiteiro já voltou assinado? Todos os contratos, com a situação de cada um. Do rascunho ao encerramento. O link de assinatura vai por e-mail ou WhatsApp. Signatários, autenticação e envio. Você vê quando foi enviado, visto e assinado. E o registro da assinatura fica guardado. O sistema avisa o que vence. Vigência, certidão, reajuste e assinatura. Dr. Tasks. Feito por quem constrói, para quem constrói.</p></details></div>\n \n \n</div>"
+    },
+    {
+      "kind": "content",
+      "tag": "div",
+      "className": "wrap",
+      "id": null,
+      "html": "<p class=\"hdx-leg\">Tela de demonstração com dados fictícios.</p>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "hdx",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h hdx-h\"><h2>Assinatura de contrato é sistema que se compra à parte. Aqui, já vem dentro.</h2><p>Quem contrata empreiteiro e prestador normalmente paga uma plataforma só para coletar assinatura — e outra para gerir os contratos. No Dr. Tasks, o contrato nasce ligado ao fornecedor, à obra e ao financeiro: você envia para assinar por link, acompanha até a assinatura e continua enxergando saldo, vencimento, certidão e reajuste na mesma tela.</p></div><div class=\"hdx-3\"><article class=\"rv\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.9\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><p><b>Sem plataforma separada:</b> assinatura eletrônica dentro do sistema que já toca a obra.</p></article><article class=\"rv\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.9\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><p><b>Sem contrato solto em pasta:</b> cada contrato com fornecedor, valor, saldo e prazo à vista.</p></article><article class=\"rv\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.9\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><p><b>Sem vencimento esquecido:</b> avisos de vigência, certidão, caução, reajuste anual e assinatura pendente, por e-mail e WhatsApp.</p></article></div></div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "hdx",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"hdx-2\"><article class=\"rv\"><h2>Quanto já pagou de cada contrato. E quanto ainda falta.</h2><p>Contrato assinado não é contrato controlado. No Dr. Tasks, cada contrato de fornecedor mostra o valor total, o que já foi pago, o saldo que falta, retenções e caução — ligado ao financeiro e à obra. Você sabe, sem abrir planilha, se o empreiteiro já recebeu mais do que executou e quanto ainda tem de compromisso pela frente.</p></article><article class=\"rv\"><h2>Certidão vencida do terceiro é risco da sua empresa.</h2><p>A lei torna a sua empresa corresponsável pelas obrigações do prestador. Por isso o cadastro do fornecedor guarda as certidões com data de vencimento, e a tela de avisos coloca o que já venceu primeiro: certidão, vigência do contrato, caução, reajuste anual e assinatura aguardando. O aviso chega para o gestor do contrato e para o financeiro, por e-mail e WhatsApp, antes de virar problema.</p></article></div></div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "hdx",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>O ciclo do contrato, em passos</h2></div><ol class=\"hdx-fl\"><li class=\"rv\"><b>1</b><p><strong>O fornecedor se cadastra</strong> pelo autocadastro, com os dados e documentos da empresa.</p></li><li class=\"rv\"><b>2</b><p><strong>As certidões são conferidas</strong> e ficam vigiadas por data de vencimento.</p></li><li class=\"rv\"><b>3</b><p><strong>O contrato é gerado</strong> a partir do modelo, já ligado ao fornecedor e à obra.</p></li><li class=\"rv\"><b>4</b><p><strong>Você envia para assinar por link</strong> — o empreiteiro assina pelo celular, sem instalar nada.</p></li><li class=\"rv\"><b>5</b><p><strong>Você acompanha até a assinatura</strong>, com aviso de quem ainda não assinou.</p></li><li class=\"rv\"><b>6</b><p><strong>O contrato continua vigiado:</strong> saldo do que pagou e do que falta, reajuste, caução e vencimentos, até o encerramento.</p></li></ol></div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "pn vb",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>O contrato que ficou sem assinatura</h2></div>\n <div class=\"pnx\"><div aria-hidden=\"true\" class=\"pnx-hd\"><span class=\"h\">Hoje</span><span></span><span class=\"c\">Com o Dr. Tasks</span></div><ol class=\"pnx-l\"><li><div class=\"pnx-a\"><i class=\"pnx-x\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M7 7l10 10M17 7L7 17\"></path></svg></i><div><small>Hoje</small><p>O contrato vai impresso, volta escaneado e leva dias.</p></div></div><i class=\"pnx-ar\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12h13M13 6l6 6-6 6\"></path></svg></i><div class=\"pnx-b\"><i class=\"pnx-v\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg></i><div><small>Com o Dr. Tasks</small><b>Contrato assinado pelo celular</b><p>O empreiteiro assina pelo link, no celular, sem login e sem instalar aplicativo.</p></div></div></li><li><div class=\"pnx-a\"><i class=\"pnx-x\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M7 7l10 10M17 7L7 17\"></path></svg></i><div><small>Hoje</small><p>Ninguém sabe se o contrato foi assinado.</p></div></div><i class=\"pnx-ar\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12h13M13 6l6 6-6 6\"></path></svg></i><div class=\"pnx-b\"><i class=\"pnx-v\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg></i><div><small>Com o Dr. Tasks</small><b>Cada passo registrado</b><p>A tela mostra quando ele foi gerado, enviado, visualizado e assinado.</p></div></div></li><li><div class=\"pnx-a\"><i class=\"pnx-x\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M7 7l10 10M17 7L7 17\"></path></svg></i><div><small>Hoje</small><p>A certidão do fornecedor vence e você descobre na hora de pagar.</p></div></div><i class=\"pnx-ar\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12h13M13 6l6 6-6 6\"></path></svg></i><div class=\"pnx-b\"><i class=\"pnx-v\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg></i><div><small>Com o Dr. Tasks</small><b>Certidão antes de vencer</b><p>O sistema avisa o que está vencendo e o que já venceu.</p></div></div></li></ol></div>\n <div class=\"vq\"><h3>Para quem serve</h3><div class=\"vq-g\"><div><b>Dono</b><span>não começa serviço sem contrato assinado.</span></div><div><b>Compras</b><span>acompanha contrato, saldo e certidão de cada fornecedor.</span></div><div><b>Financeiro</b><span>paga sabendo o saldo do contrato.</span></div></div></div>\n <div class=\"c1\"><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a><span>Ao vivo, com quem usa o sistema numa construtora.</span></div></div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "vc",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>Quanto você paga, hoje, por uma plataforma separada de contratos e assinatura?</h2><p>Faça a conta com os números da sua empresa.</p></div>\n <div class=\"vc-b\" data-t=\"s\" id=\"vc\">\n  <div class=\"vc-i\"><p class=\"ex\">Números de exemplo. Troque pelos seus.</p><label class=\"f\"><span>Mensalidade da plataforma que você usa hoje (R$)</span><input id=\"vc0\" inputmode=\"decimal\" min=\"0\" step=\"10\" type=\"number\" value=\"300\"></label><label class=\"f\"><span>Documentos enviados para assinar por mês</span><input id=\"vc1\" inputmode=\"decimal\" min=\"0\" step=\"1\" type=\"number\" value=\"40\"></label><label class=\"f\"><span>Custo por documento além do pacote (R$)</span><input id=\"vc2\" inputmode=\"decimal\" min=\"0\" step=\"0.5\" type=\"number\" value=\"4\"></label><p class=\"nt\">Conta: mensalidade + documentos por mês × custo por documento. É uma estimativa com os números informados, não uma promessa de resultado.</p></div>\n  <div aria-live=\"polite\" class=\"vc-r\">\n   <div><small>Por mês</small><b><i>R$</i><span id=\"vcA\">0,00</span></b></div><hr>\n   <div class=\"tot\"><small>Por ano</small><b><i>R$</i><span id=\"vcB\">0,00</span></b></div>\n   <p>Na demonstração você vê o que disso o Dr. Tasks já inclui.</p><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a>\n  </div>\n </div></div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "kp",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>O que a Gestão de fornecedores faz por você</h2><p>Quantos fornecedores, quantos estão ativos, o valor contratado, o que já foi pago e o que está previsto.</p></div>\n <div class=\"win\"><img alt=\"Indicadores reais dos fornecedores: total, ativos, contratado, pago e previsto a pagar\" decoding=\"async\" height=\"164\" loading=\"lazy\" src=\"/v82/img/for-b-kpi.webp\" width=\"2712\"></div>\n <div class=\"bl\"><article class=\"bk\"><div class=\"bk-t\"><h3>A assinatura por link</h3><p>Na aba de assinatura do contrato, você define quem assina e envia. O link segue por e-mail ou WhatsApp, e a tela mostra quem ainda falta assinar.</p><ul><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Link por e-mail ou WhatsApp</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>QR code para assinar pelo celular</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Quem ainda falta assinar</span></li></ul></div>\n   <div class=\"win\"><img alt=\"Tela real da aba de assinatura de um contrato, com o link e o andamento\" decoding=\"async\" height=\"1040\" loading=\"lazy\" src=\"/v82/img/for-b-ass.webp\" width=\"1720\"></div></article><article class=\"bk\"><div class=\"bk-t\"><h3>O log da assinatura</h3><p>Depois de assinado, o contrato guarda o log da assinatura, com o número do documento, a data e a hora.</p><ul><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Número do documento</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Data e hora da assinatura</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Imprimir ou abrir em tela cheia</span></li></ul></div>\n   <div class=\"win\"><img alt=\"Tela real do log de assinatura de um contrato\" decoding=\"async\" height=\"940\" loading=\"lazy\" src=\"/v82/img/for-b-log.webp\" width=\"1720\"></div></article><article class=\"bk\"><div class=\"bk-t\"><h3>O cadastro com as certidões à vista</h3><p>Cada fornecedor mostra os contratos, o contratado, o pago, o previsto e o saldo, com as certidões logo abaixo.</p><ul><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Certidões federal, municipal, trabalhista e FGTS</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Contratado, pago e saldo</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Autocadastro por link</span></li></ul></div>\n   <div class=\"win\"><img alt=\"Tela real do cadastro de fornecedores com valores e certidões\" decoding=\"async\" height=\"860\" loading=\"lazy\" src=\"/v82/img/for-b-cad.webp\" width=\"2712\"></div></article><article class=\"bk\"><div class=\"bk-t\"><h3>O painel dos contratos</h3><p>O painel reúne os contratos em vigor, os que vencem em 60 dias e as certidões que vencem em 30.</p><ul><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Contratos vencendo</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Certidões a vencer</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Valor dos contratos em vigor</span></li></ul></div>\n   <div class=\"win\"><img alt=\"Tela real do painel de fornecedores e contratos\" decoding=\"async\" height=\"1120\" loading=\"lazy\" src=\"/v82/img/for-b-dash.webp\" width=\"2712\"></div></article></div>\n <div class=\"vp\"><div><small>Em qual plano entra</small><p>No plano Gestão, com os contratos e a assinatura eletrônica. O valor desse plano é apresentado na demonstração.</p></div><div class=\"vp-a\"><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a><a class=\"lk\" href=\"/planos\">Ver preços <svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a></div></div>\n</div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "lg-s",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>Ligado ao resto da obra</h2><p>O fornecedor aparece nas compras, nas medições e no financeiro.</p></div><div class=\"lg-g\"><a href=\"/funcionalidades/compras\"><b>Compras<svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></b><span>A cotação e a ordem de compra do fornecedor.</span></a><a href=\"/funcionalidades/medicoes\"><b>Medições<svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></b><span>O boletim de medição do empreiteiro.</span></a><a href=\"/funcionalidades/solicitacoes-e-aprovacoes\"><b>Solicitações e aprovações<svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></b><span>O pagamento do contrato, aprovado por alçada.</span></a></div></div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "fq",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>Perguntas frequentes</h2></div><div class=\"fq-l\"><details><summary>O empreiteiro precisa instalar alguma coisa para assinar?</summary><p>Não. Ele recebe o link, abre no celular e assina. Você acompanha o andamento até a assinatura ser concluída.</p></details><details><summary>Como sei quanto já paguei de cada contrato?</summary><p>Cada contrato mostra valor total, quanto já foi pago e o saldo que falta, ligado ao financeiro. Sem planilha paralela e sem perguntar para o financeiro.</p></details><details><summary>O sistema avisa quando a certidão do fornecedor vence?</summary><p>Sim. A tela de avisos mostra o que já venceu primeiro — certidão, vigência, caução, reajuste e assinatura pendente — e o aviso chega por e-mail e WhatsApp para o gestor do contrato e para o financeiro.</p></details><details><summary>Preciso de um sistema separado de assinatura e de gestão de contratos?</summary><p>Não. Assinatura eletrônica, gestão de contratos, controle de certidões e saldo do fornecedor já vêm dentro do Dr. Tasks, ligados à obra e ao financeiro. É um sistema a menos para pagar — e o contrato não fica isolado do resto da operação.</p></details><details><summary>Em qual plano vem a Gestão de fornecedores?</summary><p>No plano Gestão, com os contratos e a assinatura eletrônica. Os planos estão na <a href=\"/planos\">página de preços</a>.</p></details><details><summary>Preciso trocar tudo de uma vez?</summary><p>Não. Depois da contratação, alguém da equipe do Dr. Tasks entra em contato para ajudar na implantação, na integração e no treinamento. Dá para começar pelas obras ativas e pela rotina que mais pesa.</p></details><details><summary>Como é a demonstração?</summary><p>É ao vivo, guiada por quem usa o sistema numa construtora. Você vê a tela funcionando e tira as dúvidas da sua operação.</p></details></div></div>"
+    },
+    {
+      "kind": "demo",
+      "html": "\n<span class=\"pill\"><b>Dr.</b><span>Tasks</span></span>\n<h2>Veja funcionando na sua operação.</h2>\n<ul><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Demonstração guiada, ao vivo</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Com quem usa o sistema numa construtora</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Tire as dúvidas da sua operação</span></li></ul>\n\n<p class=\"pv\">Feito dentro de uma construtora com mais de mil obras executadas.</p>\n"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "vn",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>Conheça a próxima ferramenta</h2><p>Cada uma tem a sua página, com as telas reais do sistema.</p></div>\n <div class=\"fl-g\"><a href=\"/funcionalidades/receitas\"><b>Receitas</b><small>O que foi emitido, recebido e o que falta receber.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/despesas\"><b>Despesas</b><small>Cada gasto ligado à obra ou ao escritório.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/fluxo-de-caixa\"><b>Fluxo de caixa</b><small>O caixa de hoje e o projetado em 90 dias.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/resultado-por-obra\"><b>Resultado por obra</b><small>Receita, custo e margem de cada obra.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/overhead\"><b>Custos do escritório</b><small>O overhead, o percentual e o teto do ano.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/notas-fiscais\"><b>Notas fiscais recebidas</b><small>As notas emitidas contra o seu CNPJ.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a></div>\n <p class=\"vn-t\"><a class=\"lk\" href=\"/#modulos\">Ver todas as funcionalidades <svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a></p></div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "end",
+      "id": null,
+      "html": "<div class=\"wrap\"><h2>Feito por quem constrói, <em>para quem constrói.</em></h2></div>"
+    }
+  ],
+  "dpData": [
+    {
+      "cap": "Todos os contratos, com a situação de cada um.",
+      "sub": "Do rascunho ao encerramento.",
+      "dur": 8.0,
+      "beats": [
+        {
+          "t": 0,
+          "img": 0,
+          "cam": [
+            0,
+            0,
+            1440
+          ],
+          "cur": [
+            1000,
+            640
+          ]
+        },
+        {
+          "t": 0,
+          "hook": 1
+        },
+        {
+          "t": 2.4,
+          "hook": 0
+        },
+        {
+          "t": 3.3,
+          "cam": [
+            600,
+            180,
+            760
+          ],
+          "cur": [
+            920,
+            460
+          ]
+        },
+        {
+          "t": 4.6,
+          "hl": [
+            748,
+            281,
+            339,
+            358
+          ]
+        },
+        {
+          "t": 5.0,
+          "note": [
+            756,
+            277,
+            "Este ainda aguarda assinatura"
+          ],
+          "cam": [
+            600,
+            180,
+            760
+          ],
+          "fm": [
+            866,
+            277
+          ]
+        }
+      ]
+    },
+    {
+      "cap": "O link de assinatura vai por e-mail ou WhatsApp.",
+      "sub": "Signatários, autenticação e envio.",
+      "dur": 9.0,
+      "beats": [
+        {
+          "t": 0,
+          "img": 0,
+          "cam": [
+            600,
+            180,
+            760
+          ],
+          "cur": [
+            900,
+            420
+          ]
+        },
+        {
+          "t": 0.9,
+          "cur": [
+            1040,
+            572
+          ],
+          "cam": [
+            660,
+            334,
+            760
+          ],
+          "f": [
+            1040,
+            572
+          ]
+        },
+        {
+          "t": 1.7,
+          "click": 1,
+          "img": 1,
+          "cam": [
+            660,
+            334,
+            760
+          ],
+          "f": [
+            1040,
+            572
+          ]
+        },
+        {
+          "t": 2.3,
+          "cam": [
+            726,
+            -179,
+            900
+          ],
+          "cur": [
+            1176,
+            102
+          ],
+          "f": [
+            1176,
+            102
+          ]
+        },
+        {
+          "t": 3.3,
+          "click": 1,
+          "img": 2,
+          "cam": [
+            726,
+            -179,
+            900
+          ],
+          "f": [
+            1176,
+            102
+          ]
+        },
+        {
+          "t": 3.9,
+          "cam": [
+            540,
+            300,
+            900
+          ],
+          "cur": [
+            1100,
+            700
+          ]
+        },
+        {
+          "t": 4.8,
+          "hl": [
+            574,
+            383,
+            842,
+            48
+          ],
+          "cam": [
+            540,
+            300,
+            900
+          ],
+          "fm": [
+            995.0,
+            407.0
+          ]
+        },
+        {
+          "t": 5.1,
+          "note": [
+            582,
+            379,
+            "Signatários, autenticação e envio"
+          ],
+          "cam": [
+            540,
+            300,
+            900
+          ],
+          "fm": [
+            692,
+            379
+          ]
+        },
+        {
+          "t": 6.8,
+          "hl": [
+            574,
+            530,
+            842,
+            104
+          ],
+          "note": [
+            582,
+            526,
+            "O link vai por e-mail ou WhatsApp"
+          ],
+          "cur": [
+            773,
+            607
+          ],
+          "cam": [
+            540,
+            300,
+            900
+          ],
+          "fm": [
+            995.0,
+            582.0
+          ]
+        }
+      ]
+    },
+    {
+      "cap": "Você vê quando foi enviado, visto e assinado.",
+      "sub": "E o log da assinatura fica guardado.",
+      "dur": 7.6,
+      "beats": [
+        {
+          "t": 0,
+          "img": 2,
+          "cam": [
+            540,
+            300,
+            900
+          ],
+          "cur": [
+            1100,
+            700
+          ]
+        },
+        {
+          "t": 1.0,
+          "hl": [
+            574,
+            447,
+            842,
+            64
+          ]
+        },
+        {
+          "t": 1.3,
+          "note": [
+            582,
+            443,
+            "Gerado, enviado, visualizado e assinado"
+          ],
+          "cam": [
+            540,
+            300,
+            900
+          ],
+          "fm": [
+            692,
+            443
+          ]
+        },
+        {
+          "t": 3.6,
+          "hl": null,
+          "note": null,
+          "img": 3
+        },
+        {
+          "t": 4.2,
+          "cam": [
+            540,
+            330,
+            900
+          ]
+        },
+        {
+          "t": 5.0,
+          "hl": [
+            574,
+            398,
+            842,
+            56
+          ],
+          "cam": [
+            540,
+            330,
+            900
+          ],
+          "fm": [
+            995.0,
+            426.0
+          ]
+        },
+        {
+          "t": 5.3,
+          "note": [
+            582,
+            394,
+            "O log da assinatura fica guardado"
+          ],
+          "cam": [
+            540,
+            330,
+            900
+          ],
+          "fm": [
+            692,
+            394
+          ]
+        }
+      ]
+    },
+    {
+      "cap": "O sistema avisa o que vence.",
+      "sub": "Vigência, certidão, reajuste e assinatura.",
+      "dur": 6.8,
+      "beats": [
+        {
+          "t": 0,
+          "img": 4,
+          "cam": [
+            0,
+            0,
+            1440
+          ],
+          "cur": [
+            1000,
+            640
+          ]
+        },
+        {
+          "t": 1.0,
+          "cam": [
+            60,
+            60,
+            1000
+          ],
+          "cur": [
+            560,
+            300
+          ]
+        },
+        {
+          "t": 2.2,
+          "hl": [
+            76,
+            106,
+            984,
+            40
+          ],
+          "cam": [
+            60,
+            60,
+            1000
+          ],
+          "fm": [
+            568.0,
+            126.0
+          ]
+        },
+        {
+          "t": 2.5,
+          "note": [
+            84,
+            102,
+            "Avisos por e-mail e WhatsApp"
+          ],
+          "cam": [
+            60,
+            60,
+            1000
+          ],
+          "fm": [
+            194,
+            102
+          ]
+        },
+        {
+          "t": 4.4,
+          "hl": [
+            76,
+            236,
+            984,
+            250
+          ],
+          "note": [
+            84,
+            232,
+            "O que já venceu aparece primeiro"
+          ],
+          "cam": [
+            60,
+            60,
+            1000
+          ],
+          "fm": [
+            568.0,
+            361.0
+          ]
+        }
+      ]
+    },
+    {
+      "cap": "Feito por quem constrói, para quem constrói.",
+      "sub": "Veja funcionando numa demonstração.",
+      "dur": 3.4,
+      "beats": [
+        {
+          "t": 0,
+          "end": 1
+        }
+      ]
+    }
+  ]
+}

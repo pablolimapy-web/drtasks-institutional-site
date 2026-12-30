@@ -9,9 +9,9 @@ const shell = read("src/components/home-commercial/ModuleStoryShell.module.css")
 const overview = read("src/components/home-commercial/HomeModulesOverview.module.css");
 const finalCta = read("src/components/FinalCTA.module.css");
 
-test("home keeps the editorial wrapper but V126 restores Dr Tasks navy and stronger typography", () => {
-  assert.match(page, /HomeEditorialSystem\.module\.css/);
-  assert.match(page, /className=\{editorial\.home\}/);
+test("SITE02 isolates the v82 stylesheet while retaining the V126 editorial stylesheet", () => {
+  assert.match(page, /home-v82\/home-v82\.css/);
+  assert.match(page, /HomeV82Experience/);
   assert.match(editorial, /--home-canvas:\s*#06111f/i);
   assert.match(editorial, /--home-ink:\s*#f5f8ff/i);
   assert.match(editorial, /--home-muted:\s*#9baec9/i);

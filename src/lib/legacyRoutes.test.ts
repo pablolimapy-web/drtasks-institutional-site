@@ -6,9 +6,10 @@ const read = (path: string) => fs.readFileSync(path, "utf8");
 
 test("legacy commercial routes redirect to demo in next config", () => {
   const config = read("next.config.mjs");
-  for (const source of ["/teste-gratis", "/cadastro", "/planos"]) {
+  for (const source of ["/teste-gratis", "/cadastro"]) {
     assert.match(config, new RegExp(`source:\\s*[\"']${source}[\"']`), source);
   }
+  assert.doesNotMatch(config, /source:\s*["']\/planos["']/);
   assert.match(config, /destination:\s*["']\/demo["']/);
 });
 

@@ -4,7 +4,8 @@ import fs from "node:fs";
 
 const home = fs.readFileSync("src/app/page.tsx", "utf8");
 
-test("Home places a single cinematic story before the eight-module overview", () => {
-  assert.match(home, /<ProductHero \/>[\s\S]*?<HomeModulesOverview \/>[\s\S]*?<OperationalEfficiencyStory \/>[\s\S]*?<OriginStory \/>/);
-  assert.doesNotMatch(home, /<HomeModuleJourney|<HowItWorks/);
+test("SITE02 places the presentation video and FluxOS before IA and modules", () => {
+  assert.match(home, /<HomeV82Content/);
+  const content = fs.readFileSync("src/components/home-v82/HomeV82Content.tsx", "utf8");
+  assert.match(content, /h82-hero[\s\S]*<PresentationVideo[\s\S]*id="dinheiro"[\s\S]*id="ia"[\s\S]*id="modulos"[\s\S]*id="origem"/);
 });

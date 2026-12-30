@@ -1,0 +1,970 @@
+{
+  "key": "func-chat",
+  "path": "/funcionalidades/chat",
+  "title": "Chat da obra: conversas por obra, aprovação e tarefas",
+  "description": "Chat do Dr. Tasks: o canal de mensagens da empresa para falar com a equipe, o empreiteiro, o fornecedor e o cliente. Convite por link, combinado com aceite por código e conversa exportada como prova.",
+  "night": false,
+  "sections": [
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "fh",
+      "id": null,
+      "html": "<div class=\"wrap\">\n <p class=\"crumb\"><a href=\"/#modulos\">Funcionalidades</a> / Chat <span class=\"tg\">Comunicação</span></p>\n \n <div aria-label=\"Animação: O chat da empresa em quatro passos.\" class=\"dp ph ph-hero paused\" id=\"ph\"><img alt=\"\" aria-hidden=\"true\" class=\"ph-bg\" decoding=\"async\" height=\"1600\" src=\"/v82/img/ph-obra-fundo.webp\" width=\"900\">\n  <div class=\"ph-g\"><div class=\"ph-dev\"><div class=\"ph-scr\"><img alt=\"Tela real do aplicativo de conversas no celular da pessoa de fora\" class=\"on\" decoding=\"async\" height=\"1688\" src=\"/v82-1222/img/chx-inv1.webp\" width=\"780\"><img alt=\"Aplicativo de conversas, passo 1: Entrar pelo link\" data-src=\"/v82-1222/img/chx-inv2.webp\" decoding=\"async\" height=\"1688\" width=\"780\"><img alt=\"Aplicativo de conversas, passo 1: Entrar pelo link\" data-src=\"/v82-1222/img/site13/b408dfa9de8cec315a79.webp\" decoding=\"async\" height=\"1688\" width=\"780\"><img alt=\"Aplicativo de conversas, passo 1: Entrar pelo link\" data-src=\"/v82-1222/img/site13/e606d994887fa235f728.webp\" decoding=\"async\" height=\"1688\" width=\"780\"><img alt=\"Aplicativo de conversas, passo 1: Entrar pelo link\" data-src=\"/v82-1222/img/site13/0a961d8be1dd88cc324d.webp\" decoding=\"async\" height=\"1688\" width=\"780\"><img alt=\"Aplicativo de conversas, passo 1: Entrar pelo link\" data-src=\"/v82-1222/img/site13/1a75c54b96f2c01a7a29.webp\" decoding=\"async\" height=\"1688\" width=\"780\"><img alt=\"Aplicativo de conversas, passo 2: Conversar\" data-src=\"/v82-1222/img/chx-lst.webp\" decoding=\"async\" height=\"1688\" width=\"780\"><img alt=\"Aplicativo de conversas, passo 2: Conversar\" data-src=\"/v82-1222/img/chx-conv0.webp\" decoding=\"async\" height=\"1688\" width=\"780\"><img alt=\"Aplicativo de conversas, passo 3: Aceitar o combinado\" data-src=\"/v82-1222/img/chx-comb1.webp\" decoding=\"async\" height=\"1688\" width=\"780\"><img alt=\"Aplicativo de conversas, passo 3: Aceitar o combinado\" data-src=\"/v82-1222/img/chx-comb2.webp\" decoding=\"async\" height=\"1688\" width=\"780\"><img alt=\"Aplicativo de conversas, passo 3: Aceitar o combinado\" data-src=\"/v82-1222/img/chx-comb3.webp\" decoding=\"async\" height=\"1688\" width=\"780\"><img alt=\"Aplicativo de conversas, passo 4: Pedidos\" data-src=\"/v82-1222/img/chx-lst2.webp\" decoding=\"async\" height=\"1688\" width=\"780\"><img alt=\"Aplicativo de conversas, passo 4: Pedidos\" data-src=\"/v82-1222/img/site13/400c71dbc59e13e37da8.webp\" decoding=\"async\" height=\"1688\" width=\"780\"><span aria-hidden=\"true\" class=\"ph-tap\"></span></div></div>\n   <div class=\"ph-side\"><p class=\"ph-k\">No celular de quem é de fora</p><h1 class=\"ph-h1\">A conversa da obra fica com a empresa, <span>não no celular de cada um.</span></h1><p class=\"ph-lead\">Um chat tão simples quanto o aplicativo de mensagens que todo mundo usa, só que da sua empresa. Empreiteiro, fornecedor e cliente entram por um link, e tudo fica registrado.</p><div class=\"ctas\"><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a><a class=\"lk\" href=\"/planos\">Ver preço <svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a></div><p class=\"fh-pv\">Feito dentro de uma construtora com mais de mil obras executadas.</p><p class=\"ph-t ph-t2\">O chat da empresa em quatro passos.</p>\n    <ol class=\"ph-steps\"><li><button type=\"button\"><i>1</i><b>Entrar pelo link</b><span>O convite chega no celular. Ele toca no link, confirma com um código e entra.</span><em></em></button></li><li><button type=\"button\"><i>2</i><b>Conversar</b><span>As conversas com a empresa num lugar só. Ele escreve, manda foto ou fala.</span><em></em></button></li><li><button type=\"button\"><i>3</i><b>Aceitar o combinado</b><span>O combinado chega com valor e prazo. Ele aceita com um código.</span><em></em></button></li><li><button type=\"button\"><i>4</i><b>Pedidos</b><span>O que a empresa pediu, como a nota fiscal, ele anexa por ali.</span><em></em></button></li></ol><p aria-live=\"polite\" class=\"ph-cap\"></p>\n    <div class=\"ph-foot\"><button aria-label=\"Continuar a animação\" class=\"ph-pp\" type=\"button\"><svg aria-hidden=\"true\" class=\"ic-pause\" fill=\"currentColor\" viewBox=\"0 0 24 24\"><rect height=\"16\" rx=\"1.5\" width=\"5\" x=\"5\" y=\"4\"></rect><rect height=\"16\" rx=\"1.5\" width=\"5\" x=\"14\" y=\"4\"></rect></svg><svg aria-hidden=\"true\" class=\"ic-play\" fill=\"currentColor\" viewBox=\"0 0 24 24\"><path d=\"M7 4.5v15l12-7.5z\"></path></svg></button><small>Tela real do aplicativo · dados de exemplo</small></div><details class=\"site13-narration\"><summary>Ouvir os passos e ler a transcrição</summary><p class=\"site13-audio-label\">Passo 1: O convite chega no celular. Ele toca no link, confirma com um código e entra.</p><audio aria-label=\"Narração do passo 1\" controls=\"controls\" data-site13-audio=\"phone\" data-site13-step=\"0\" preload=\"none\" src=\"/v82-1222/vid/ph-chat-0.mp3\"></audio><p class=\"site13-audio-label\">Passo 2: As conversas com a empresa num lugar só. Ele escreve, manda foto ou fala.</p><audio aria-label=\"Narração do passo 2\" controls=\"controls\" data-site13-audio=\"phone\" data-site13-step=\"1\" preload=\"none\" src=\"/v82-1222/vid/ph-chat-1.mp3\"></audio><p class=\"site13-audio-label\">Passo 3: O combinado chega com valor e prazo. Ele aceita com um código.</p><audio aria-label=\"Narração do passo 3\" controls=\"controls\" data-site13-audio=\"phone\" data-site13-step=\"2\" preload=\"none\" src=\"/v82-1222/vid/ph-chat-2.mp3\"></audio><p class=\"site13-audio-label\">Passo 4: O que a empresa pediu, como a nota fiscal, ele anexa por ali.</p><audio aria-label=\"Narração do passo 4\" controls=\"controls\" data-site13-audio=\"phone\" data-site13-step=\"3\" preload=\"none\" src=\"/v82-1222/vid/ph-chat-3.mp3\"></audio><p class=\"site13-transcript\">O convite chega no celular. Ele toca no link, confirma o número com um código, e entra. Sem senha e sem cadastro. As conversas com a empresa ficam num lugar só. Ele escreve, manda foto, ou fala, e o áudio chega com o texto escrito. O combinado chega com valor e prazo. Ele aceita com um código, e fica registrado em nome dele. E o que a empresa pediu, como a nota fiscal, ele anexa por ali mesmo. Dr. Tasks. Feito por quem constrói, para quem constrói.</p></details></div></div>\n </div>\n \n</div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "web",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>No computador de quem gerencia</h2><p>A mesma conversa aparece no chat da empresa, com o combinado, os pedidos, a nota interna e o documento de prova.</p></div><div aria-label=\"Animação interativa: Chat\" class=\"dp paused hv\" id=\"dp\">\n  <div class=\"dp-tabs tx-h\"><div aria-label=\"Passos da animação\" class=\"dp-tl\" role=\"tablist\"><button aria-selected=\"true\" class=\"dp-tab\" role=\"tab\" type=\"button\">Convidar<i></i></button><button aria-selected=\"false\" class=\"dp-tab\" role=\"tab\" type=\"button\">Conversar<i></i></button><button aria-selected=\"false\" class=\"dp-tab\" role=\"tab\" type=\"button\">No celular<i></i></button><button aria-selected=\"false\" class=\"dp-tab\" role=\"tab\" type=\"button\">Combinado<i></i></button><button aria-selected=\"false\" class=\"dp-tab\" role=\"tab\" type=\"button\">Prova<i></i></button></div>\n   <button aria-label=\"Continuar a animação\" class=\"dp-pp\" type=\"button\"><svg aria-hidden=\"true\" class=\"ic-pause\" fill=\"currentColor\" viewBox=\"0 0 24 24\"><rect height=\"16\" rx=\"1.5\" width=\"5\" x=\"5\" y=\"4\"></rect><rect height=\"16\" rx=\"1.5\" width=\"5\" x=\"14\" y=\"4\"></rect></svg><svg aria-hidden=\"true\" class=\"ic-play\" fill=\"currentColor\" viewBox=\"0 0 24 24\"><path d=\"M7 4.5v15l12-7.5z\"></path></svg><span>Continuar</span></button></div>\n  <div class=\"dp-win\"><div class=\"dp-bar\"><i></i><i></i><i></i><span>Dr. Tasks · Chat</span></div>\n   <div class=\"dp-view\" style=\"aspect-ratio:1700/900\"><div class=\"dp-cam\"><img alt=\"Tela real de Chat no Dr. Tasks\" class=\"on\" decoding=\"async\" height=\"1800\" src=\"/v82-1222/img/cht-x-a.webp\" width=\"3400\"><img alt=\"\" aria-hidden=\"true\" data-src=\"/v82-1222/img/cht-x-b.webp\" decoding=\"async\" height=\"1800\" width=\"3400\"><img alt=\"\" aria-hidden=\"true\" data-src=\"/v82-1222/img/cht-x-c.webp\" decoding=\"async\" height=\"1800\" width=\"3400\"><img alt=\"\" aria-hidden=\"true\" data-src=\"/v82-1222/img/cht-x-d.webp\" decoding=\"async\" height=\"1800\" width=\"3400\"><img alt=\"\" aria-hidden=\"true\" data-src=\"/v82-1222/img/cht-x-e.webp\" decoding=\"async\" height=\"1800\" width=\"3400\"><img alt=\"\" aria-hidden=\"true\" data-src=\"/v82-1222/img/cht-x-f.webp\" decoding=\"async\" height=\"1800\" width=\"3400\"><img alt=\"\" aria-hidden=\"true\" data-src=\"/v82-1222/img/cht-x-g.webp\" decoding=\"async\" height=\"1800\" width=\"3400\"><img alt=\"\" aria-hidden=\"true\" data-src=\"/v82-1222/img/cht-x-h.webp\" decoding=\"async\" height=\"1800\" width=\"3400\"><img alt=\"\" aria-hidden=\"true\" data-src=\"/v82-1222/img/cht-x-i.webp\" decoding=\"async\" height=\"1800\" width=\"3400\"><img alt=\"\" aria-hidden=\"true\" data-src=\"/v82-1222/img/cht-x-j.webp\" decoding=\"async\" height=\"1800\" width=\"3400\"><span aria-hidden=\"true\" class=\"dp-hl\"></span><span aria-hidden=\"true\" class=\"dp-note\"><span><b></b></span></span><span aria-hidden=\"true\" class=\"dp-cur dp-cur1\"><span><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M4 2.5l15.5 8.2-6.6 1.9-2.6 6.6z\" fill=\"#2563EB\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-width=\"1.6\"></path></svg><b>Marcos</b><em></em></span></span><span aria-hidden=\"true\" class=\"dp-cur dp-cur2\"><span><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M4 2.5l15.5 8.2-6.6 1.9-2.6 6.6z\" fill=\"#2563EB\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-width=\"1.6\"></path></svg><b>Juliana</b><em></em></span></span></div>\n    <div aria-hidden=\"true\" class=\"dp-hook\"><p>O combinado ficou<br><em>no celular de quem?</em></p></div>\n    <div class=\"dp-end\"><div><span class=\"lg2\">Dr.<span>Tasks</span></span><p>Feito por quem constrói, <em>para quem constrói.</em></p><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a></div></div></div></div>\n  <div aria-live=\"polite\" class=\"dp-cap\"><b></b><span></span><small>Tela real do sistema · dados de exemplo</small></div>\n <details class=\"site13-narration\"><summary>Ouvir a explicação e ler a transcrição</summary><p class=\"site13-audio-label\">Demonstração do sistema</p><audio aria-label=\"Narração da demonstração de telas\" controls=\"controls\" data-site13-audio=\"desktop\" data-site13-durations=\"[11.96,7.97,8.36,11.4,8.4,5.29]\" preload=\"none\" src=\"/v82-1222/vid/chat-voz-ap.mp3\"></audio><p class=\"site13-transcript\">O combinado ficou no celular de quem? Convide o empreiteiro para o chat da empresa. Ele entra por um link no celular, sem senha e sem cadastro. A partir daí, a conversa da obra fica com a empresa. Texto, foto e áudio, com transcrição automática. Do outro lado, um aplicativo simples, parecido com o que ele já usa. Ele fala ou escreve, e vê o mesmo combinado. O que foi combinado vira registro: valor e prazo, aceitos por código no celular dele. E, se precisar provar, a conversa inteira sai num documento, com data, hora e o código de cada aceite. Dr. Tasks. Feito por quem constrói, para quem constrói.</p></details></div>\n \n </div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "pn vb",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>A conversa que some junto com o celular</h2></div>\n <div class=\"pnx\"><div aria-hidden=\"true\" class=\"pnx-hd\"><span class=\"h\">Hoje</span><span></span><span class=\"c\">Com o Dr. Tasks</span></div><ol class=\"pnx-l\"><li><div class=\"pnx-a\"><i class=\"pnx-x\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M7 7l10 10M17 7L7 17\"></path></svg></i><div><small>Hoje</small><p>O empreiteiro combina preço e prazo por mensagem, no celular dele. Trocou o aparelho, a conversa sumiu.</p></div></div><i class=\"pnx-ar\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12h13M13 6l6 6-6 6\"></path></svg></i><div class=\"pnx-b\"><i class=\"pnx-v\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg></i><div><small>Com o Dr. Tasks</small><b>A decisão fica na obra</b><p>A conversa acontece no chat da empresa, e nenhuma mensagem é apagada do servidor.</p></div></div></li><li><div class=\"pnx-a\"><i class=\"pnx-x\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M7 7l10 10M17 7L7 17\"></path></svg></i><div><small>Hoje</small><p>O funcionário sai da empresa e leva no celular o histórico com cliente e fornecedor.</p></div></div><i class=\"pnx-ar\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12h13M13 6l6 6-6 6\"></path></svg></i><div class=\"pnx-b\"><i class=\"pnx-v\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg></i><div><small>Com o Dr. Tasks</small><b>Aprovação na própria conversa</b><p>O histórico é da empresa. Outra pessoa assume a conversa e lê tudo o que já foi dito.</p></div></div></li><li><div class=\"pnx-a\"><i class=\"pnx-x\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M7 7l10 10M17 7L7 17\"></path></svg></i><div><small>Hoje</small><p>Na hora de provar o que foi combinado, só existe um print de tela.</p></div></div><i class=\"pnx-ar\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12h13M13 6l6 6-6 6\"></path></svg></i><div class=\"pnx-b\"><i class=\"pnx-v\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg></i><div><small>Com o Dr. Tasks</small><b>Mensagem que vira tarefa</b><p>O combinado tem valor, prazo e aceite por código, e a conversa sai num documento de prova.</p></div></div></li></ol></div>\n <div class=\"vq\"><h3>Para quem serve</h3><div class=\"vq-g\"><div><b>Dono e gestor</b><span>aprova pagamento e acompanha a decisão sem rolar grupo.</span></div><div><b>Engenheiro</b><span>transforma o combinado em tarefa com responsável.</span></div><div><b>Equipe de obra</b><span>acha o que foi decidido na conversa da própria obra.</span></div></div></div>\n <div class=\"c1\"><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a><span>Ao vivo, com quem usa o sistema numa construtora.</span></div></div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "vc",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>Quanto custa, hoje, procurar decisão no grupo de mensagens?</h2><p>Faça a conta com os números da sua empresa.</p></div>\n <div class=\"vc-b\" data-t=\"r\" id=\"vc\">\n  <div class=\"vc-i\"><p class=\"ex\">Números de exemplo. Troque pelos seus.</p><label class=\"f\"><span>Pessoas nos grupos de mensagens</span><input id=\"vc0\" inputmode=\"decimal\" min=\"1\" step=\"1\" type=\"number\" value=\"8\"></label><label class=\"f\"><span>Minutos por dia procurando mensagem antiga</span><input id=\"vc1\" inputmode=\"decimal\" min=\"0\" step=\"1\" type=\"number\" value=\"10\"></label><label class=\"f\"><span>Custo da hora (R$)</span><input id=\"vc2\" inputmode=\"decimal\" min=\"0\" step=\"1\" type=\"number\" value=\"35\"></label><p class=\"nt\">Conta: pessoas × minutos por dia ÷ 60 × 22 dias úteis × custo da hora. É uma estimativa com os números informados, não uma promessa de resultado.</p></div>\n  <div aria-live=\"polite\" class=\"vc-r\">\n   <div><small>Por mês</small><b><i>R$</i><span id=\"vcA\">0,00</span></b></div><hr>\n   <div class=\"tot\"><small>Por ano</small><b><i>R$</i><span id=\"vcB\">0,00</span></b></div>\n   <p>Na demonstração você vê quanto dessa rotina o Dr. Tasks tira.</p><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a>\n  </div>\n </div></div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "kp",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>O que o Chat faz por você</h2><p>Do primeiro contato com o prestador até a prova do que foi combinado, na mesma conversa.</p></div>\n <div class=\"win\"><img alt=\"Cabeçalho real de uma conversa: a obra, a etapa e há quantos dias está nela\" decoding=\"async\" height=\"184\" loading=\"lazy\" src=\"/v82/img/cht-b-kpi.webp\" width=\"2000\"></div>\n <div class=\"bl\"><article class=\"bk\"><div class=\"bk-t\"><h3>O prestador entra por um link</h3><p>No primeiro contato, você convida o empreiteiro, o fornecedor, o cliente ou o fiscal. O convite chega no celular dele, e ele entra sem senha e sem cadastro. A partir dali, a comunicação da obra passa pelo canal da empresa.</p><ul><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Convite por link, com código por SMS</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Ele só fala com quem o convidou</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Não vê etapa, prazo nem valores da obra</span></li></ul></div>\n   <div class=\"win\"><img alt=\"Tela real do convite entregue e da mensagem que chega ao celular da pessoa de fora\" decoding=\"async\" height=\"1120\" loading=\"lazy\" src=\"/v82-1222/img/cht-b-zap.webp\" width=\"2600\"></div></article><article class=\"bk\"><div class=\"bk-t\"><h3>A conversa fica com a empresa</h3><p>Texto, foto e áudio com transcrição automática. A equipe pode deixar uma nota interna que a pessoa de fora não vê, pedir a nota fiscal ou o RDO, e mandar a foto direto para o diário da obra.</p><ul><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Áudio com o texto escrito junto</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Nota interna só para a equipe</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Foto enviada ao RDO ou ao Drive</span></li></ul></div>\n   <div class=\"win\"><img alt=\"Tela real de uma conversa com um empreiteiro, marcada como conversa com pessoa de fora\" decoding=\"async\" height=\"1180\" loading=\"lazy\" src=\"/v82-1222/img/cht-b-conv.webp\" width=\"1786\"></div></article><article class=\"bk\"><div class=\"bk-t\"><h3>O combinado com aceite por código</h3><p>Você registra o que foi combinado, o valor e o prazo. A pessoa aceita ou recusa no aplicativo, com um código enviado por SMS. Quem registra não aceita.</p><ul><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Valor e prazo no registro</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Aceite com data, hora e código</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Aditivo do contrato a partir do combinado</span></li></ul></div>\n   <div class=\"win\"><img alt=\"Tela real do registro de um combinado enviado para aceite\" decoding=\"async\" height=\"964\" loading=\"lazy\" src=\"/v82-1222/img/cht-b-comb.webp\" width=\"1520\"></div></article><article class=\"bk\"><div class=\"bk-t\"><h3>A prova na hora em que você precisa</h3><p>A conversa inteira sai num documento, com participantes, mensagens, combinados, pedidos e registro de eventos, fechado com um código de integridade.</p><ul><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Quem disse o quê, com data e hora</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>O código de cada aceite</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Imprimir ou salvar em PDF</span></li></ul></div>\n   <div class=\"win\"><img alt=\"Tela real do documento de prova de uma conversa\" decoding=\"async\" height=\"1316\" loading=\"lazy\" src=\"/v82-1222/img/cht-b-prova.webp\" width=\"2000\"></div></article><article class=\"bk\"><div class=\"bk-t\"><h3>O pagamento aprovado na conversa</h3><p>Dentro da equipe, a solicitação de pagamento aparece na conversa da obra, com fornecedor, valor e vencimento. O gestor aprova ou devolve ali mesmo, e o pedido segue para o Financeiro.</p><ul><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Fornecedor, valor e vencimento</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Aprovar ou devolver</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Quem pediu e quem aprovou, com a hora</span></li></ul></div>\n   <div class=\"win\"><img alt=\"Tela real de uma solicitação de pagamento aprovada dentro da conversa\" decoding=\"async\" height=\"680\" loading=\"lazy\" src=\"/v82/img/cht-b-pay.webp\" width=\"904\"></div></article><article class=\"bk\"><div class=\"bk-t\"><h3>A mensagem vira tarefa</h3><p>O botão Criar tarefa abre a tarefa já preenchida com a origem. Você confere a obra, o responsável, o prazo e a prioridade.</p><ul><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Ligada à obra e à mensagem</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Responsável e prazo</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Vale para mensagem e para e-mail vinculado</span></li></ul></div>\n   <div class=\"win\"><img alt=\"Tela real da criação de uma tarefa a partir de uma mensagem\" decoding=\"async\" height=\"880\" loading=\"lazy\" src=\"/v82/img/cht-b-task.webp\" width=\"1408\"></div></article></div>\n <div class=\"vp\"><div><small>Em qual plano entra</small><p>No plano Essencial, o de entrada. O Essencial custa R$ 399 por mês no plano anual, com 12 usuários e obras ilimitadas.</p></div><div class=\"vp-a\"><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a><a class=\"lk\" href=\"/planos\">Ver preços <svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a></div></div>\n</div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "lg-s",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>Ligado ao resto da obra</h2><p>O que se decide na conversa segue para os outros módulos.</p></div><div class=\"lg-g\"><a href=\"/funcionalidades/diario-de-obra\"><b>Diário de obra (RDO)<svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></b><span>A foto da conversa entra no diário da obra.</span></a><a href=\"/funcionalidades/tarefas\"><b>Tarefas<svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></b><span>A tarefa criada na conversa entra no quadro da obra.</span></a><a href=\"/funcionalidades/financeiro\"><b>Financeiro<svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></b><span>O pagamento aprovado segue para o Financeiro.</span></a></div></div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "fq",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>Perguntas frequentes</h2></div><div class=\"fq-l\"><details><summary>O prestador precisa instalar alguma coisa ou criar conta?</summary><p>Não precisa criar conta. Ele recebe um link no celular, confirma com um código por SMS e já entra na conversa.</p></details><details><summary>Dá para apagar uma mensagem?</summary><p>Nenhuma mensagem é apagada do servidor. Quem escreveu pode editar ou remover o texto dentro do tempo configurado, e a versão anterior fica guardada no registro.</p></details><details><summary>E se o funcionário sair da empresa?</summary><p>A conversa é da empresa, não do celular dele. O responsável pela conversa pode ser transferido, e quem assume lê todo o histórico.</p></details><details><summary>O que a pessoa de fora consegue ver?</summary><p>Só as mensagens, os combinados, os pedidos e os RDOs daquela conversa. Etapa, prazo e valores da obra não aparecem para ela.</p></details><details><summary>Como eu provo o que foi combinado?</summary><p>O combinado é aceito por código no celular da pessoa. A conversa inteira pode ser exportada num documento, com data, hora e o código de cada aceite.</p></details><details><summary>As conversas da equipe ficam separadas por obra?</summary><p>Sim. Cada obra tem a sua conversa, e a lista ainda filtra por não lidas, menções, obras e clientes.</p></details><details><summary>Dá para aprovar um pagamento pelo chat?</summary><p>Sim. A solicitação aparece na conversa com fornecedor, valor e vencimento. O gestor aprova ou devolve ali mesmo, e o pedido segue para o Financeiro.</p></details><details><summary>Em qual plano vem o Chat?</summary><p>No plano Essencial, o de entrada. Os planos estão na <a href=\"/planos\">página de preços</a>.</p></details><details><summary>Preciso trocar tudo de uma vez?</summary><p>Não. Depois da contratação, alguém da equipe do Dr. Tasks entra em contato para ajudar na implantação, na integração e no treinamento. Dá para começar pelas obras ativas e pela rotina que mais pesa.</p></details><details><summary>Como é a demonstração?</summary><p>É ao vivo, guiada por quem usa o sistema numa construtora. Você vê a tela funcionando e tira as dúvidas da sua operação.</p></details></div></div>"
+    },
+    {
+      "kind": "demo",
+      "html": "\n<span class=\"pill\"><b>Dr.</b><span>Tasks</span></span>\n<h2>Veja funcionando na sua operação.</h2>\n<ul><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Demonstração guiada, ao vivo</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Com quem usa o sistema numa construtora</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Tire as dúvidas da sua operação</span></li></ul>\n\n<p class=\"pv\">Feito dentro de uma construtora com mais de mil obras executadas.</p>\n"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "vn",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>Conheça a próxima ferramenta</h2><p>Cada uma tem a sua página, com as telas reais do sistema.</p></div>\n <div class=\"fl-g\"><a href=\"/funcionalidades/agenda\"><b>Agenda</b><small>Reuniões, visitas e prazos, com o plano do dia.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/email\"><b>E-mail</b><small>A caixa de entrada ligada ao cliente e à obra.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/help-desk\"><b>Help Desk</b><small>Chamados com prazo de contrato e portal do cliente.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/prancheta\"><b>Prancheta</b><small>Croqui e marcação sobre planta e foto.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/gestao-de-tempo\"><b>Gestão de tempo</b><small>Cronômetro e horas por obra e por pessoa.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/fornecedores\"><b>Gestão de fornecedores</b><small>Contratos, certidões e assinatura por link.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a></div>\n <p class=\"vn-t\"><a class=\"lk\" href=\"/#modulos\">Ver todas as funcionalidades <svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a></p></div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "end",
+      "id": null,
+      "html": "<div class=\"wrap\"><h2>Feito por quem constrói, <em>para quem constrói.</em></h2></div>"
+    }
+  ],
+  "dpData": [
+    {
+      "cap": "Chame quem é de fora para o chat da empresa.",
+      "sub": "Por um link no celular, sem senha e sem cadastro.",
+      "dur": 12.0,
+      "beats": [
+        {
+          "t": 0,
+          "img": 0,
+          "cam": [
+            0,
+            0,
+            1700
+          ],
+          "cur": [
+            900,
+            600
+          ]
+        },
+        {
+          "t": 0,
+          "hook": 1
+        },
+        {
+          "t": 2.4,
+          "hook": 0
+        },
+        {
+          "t": 3.3,
+          "cam": [
+            -170,
+            -28,
+            800
+          ],
+          "cur": [
+            230,
+            184
+          ],
+          "f": [
+            230,
+            184
+          ]
+        },
+        {
+          "t": 4.1,
+          "hl": [
+            103,
+            165,
+            254,
+            38
+          ]
+        },
+        {
+          "t": 4.4,
+          "note": [
+            110,
+            161,
+            "Empreiteiro, fornecedor, cliente ou fiscal"
+          ]
+        },
+        {
+          "t": 5.8,
+          "hl": null,
+          "note": null,
+          "click": 1,
+          "img": 1,
+          "cam": [
+            -170,
+            -28,
+            800
+          ],
+          "f": [
+            230,
+            184
+          ]
+        },
+        {
+          "t": 6.2,
+          "cam": [
+            200,
+            130,
+            980
+          ],
+          "cur": [
+            700,
+            500
+          ]
+        },
+        {
+          "t": 7.0,
+          "hl": [
+            322,
+            581,
+            728,
+            92
+          ],
+          "cam": [
+            200,
+            130,
+            980
+          ],
+          "fm": [
+            686.0,
+            627.0
+          ]
+        },
+        {
+          "t": 7.3,
+          "note": [
+            330,
+            577,
+            "A primeira mensagem já avisa do canal"
+          ],
+          "cam": [
+            200,
+            130,
+            980
+          ],
+          "fm": [
+            440,
+            577
+          ]
+        },
+        {
+          "t": 8.6,
+          "hl": null,
+          "note": null,
+          "cur": [
+            986,
+            715
+          ],
+          "cam": [
+            496,
+            456,
+            980
+          ],
+          "f": [
+            986,
+            715
+          ]
+        },
+        {
+          "t": 9.4,
+          "click": 1,
+          "img": 2,
+          "cam": [
+            496,
+            456,
+            980
+          ],
+          "f": [
+            986,
+            715
+          ]
+        },
+        {
+          "t": 9.8,
+          "cam": [
+            1010,
+            170,
+            700
+          ],
+          "cur": [
+            1600,
+            560
+          ]
+        },
+        {
+          "t": 10.4,
+          "hl": [
+            1335,
+            284,
+            274,
+            256
+          ],
+          "cam": [
+            1010,
+            170,
+            700
+          ],
+          "fm": [
+            1472.0,
+            412.0
+          ]
+        },
+        {
+          "t": 10.7,
+          "note": [
+            1100,
+            300,
+            "O convite chega no celular dele"
+          ],
+          "cam": [
+            1010,
+            170,
+            700
+          ],
+          "fm": [
+            1210,
+            300
+          ]
+        }
+      ]
+    },
+    {
+      "cap": "A conversa da obra fica com a empresa.",
+      "sub": "Texto, foto e áudio, com transcrição automática.",
+      "dur": 7.4,
+      "beats": [
+        {
+          "t": 0,
+          "img": 3,
+          "cam": [
+            330,
+            100,
+            1000
+          ],
+          "cur": [
+            900,
+            500
+          ]
+        },
+        {
+          "t": 1.0,
+          "hl": [
+            391,
+            191,
+            880,
+            42
+          ],
+          "cam": [
+            330,
+            100,
+            1000
+          ],
+          "fm": [
+            831.0,
+            212.0
+          ]
+        },
+        {
+          "t": 1.3,
+          "note": [
+            399,
+            187,
+            "O que é de fora fica marcado"
+          ],
+          "cam": [
+            330,
+            100,
+            1000
+          ],
+          "fm": [
+            509,
+            187
+          ]
+        },
+        {
+          "t": 3.2,
+          "hl": null,
+          "note": null,
+          "cam": [
+            380,
+            400,
+            900
+          ],
+          "cur": [
+            760,
+            650
+          ]
+        },
+        {
+          "t": 4.0,
+          "hl": [
+            445,
+            618,
+            652,
+            70
+          ]
+        },
+        {
+          "t": 4.3,
+          "note": [
+            453,
+            614,
+            "O áudio chega com o texto escrito"
+          ],
+          "cam": [
+            380,
+            400,
+            900
+          ],
+          "fm": [
+            563,
+            614
+          ]
+        }
+      ]
+    },
+    {
+      "cap": "Do outro lado, um aplicativo simples no celular.",
+      "sub": "Ele fala ou escreve, e vê o mesmo combinado.",
+      "dur": 7.2,
+      "beats": [
+        {
+          "t": 0,
+          "img": 3,
+          "cam": [
+            980,
+            110,
+            720
+          ],
+          "cur": [
+            1500,
+            420
+          ]
+        },
+        {
+          "t": 1.0,
+          "hl": [
+            1334,
+            240,
+            330,
+            62
+          ],
+          "cam": [
+            980,
+            110,
+            720
+          ],
+          "fm": [
+            1499.0,
+            271.0
+          ]
+        },
+        {
+          "t": 1.3,
+          "note": [
+            1040,
+            250,
+            "O combinado sempre à vista"
+          ]
+        },
+        {
+          "t": 3.2,
+          "hl": null,
+          "note": null,
+          "cam": [
+            980,
+            500,
+            720
+          ],
+          "cur": [
+            1630,
+            780
+          ]
+        },
+        {
+          "t": 4.0,
+          "hl": [
+            1390,
+            556,
+            270,
+            184
+          ],
+          "cam": [
+            980,
+            500,
+            720
+          ],
+          "fm": [
+            1525.0,
+            648.0
+          ]
+        },
+        {
+          "t": 4.3,
+          "note": [
+            1040,
+            600,
+            "Falou no microfone, chegou escrito"
+          ]
+        }
+      ]
+    },
+    {
+      "cap": "O combinado vira registro, com aceite por código.",
+      "sub": "Valor e prazo, aceitos pelo celular de quem assumiu.",
+      "dur": 11.4,
+      "beats": [
+        {
+          "t": 0,
+          "img": 3,
+          "cam": [
+            277,
+            -26,
+            900
+          ],
+          "cur": [
+            727,
+            212
+          ],
+          "f": [
+            727,
+            212
+          ]
+        },
+        {
+          "t": 0.9,
+          "click": 1,
+          "img": 4,
+          "cam": [
+            277,
+            -26,
+            900
+          ],
+          "f": [
+            727,
+            212
+          ]
+        },
+        {
+          "t": 1.3,
+          "cam": [
+            200,
+            180,
+            980
+          ],
+          "cur": [
+            700,
+            520
+          ]
+        },
+        {
+          "t": 2.0,
+          "hl": [
+            322,
+            308,
+            728,
+            110
+          ]
+        },
+        {
+          "t": 2.3,
+          "note": [
+            330,
+            304,
+            "O que foi combinado e o valor"
+          ],
+          "cam": [
+            200,
+            180,
+            980
+          ],
+          "fm": [
+            440,
+            304
+          ]
+        },
+        {
+          "t": 3.8,
+          "hl": null,
+          "note": null,
+          "cur": [
+            974,
+            662
+          ],
+          "cam": [
+            484,
+            403,
+            980
+          ],
+          "f": [
+            974,
+            662
+          ]
+        },
+        {
+          "t": 4.6,
+          "click": 1,
+          "img": 5,
+          "cam": [
+            484,
+            403,
+            980
+          ],
+          "f": [
+            974,
+            662
+          ]
+        },
+        {
+          "t": 5.0,
+          "cam": [
+            1038,
+            499,
+            700
+          ],
+          "cur": [
+            1388,
+            684
+          ],
+          "f": [
+            1388,
+            684
+          ]
+        },
+        {
+          "t": 5.6,
+          "hl": [
+            1338,
+            524,
+            280,
+            214
+          ],
+          "cam": [
+            1038,
+            499,
+            700
+          ],
+          "fm": [
+            1478.0,
+            631.0
+          ],
+          "f": [
+            1388,
+            684
+          ]
+        },
+        {
+          "t": 5.9,
+          "note": [
+            1050,
+            540,
+            "Ele aceita ou recusa no aplicativo"
+          ]
+        },
+        {
+          "t": 7.2,
+          "hl": null,
+          "note": null,
+          "click": 1,
+          "img": 6,
+          "cam": [
+            1038,
+            499,
+            700
+          ],
+          "f": [
+            1388,
+            684
+          ]
+        },
+        {
+          "t": 7.6,
+          "cur": [
+            1498,
+            774
+          ],
+          "cam": [
+            1148,
+            589,
+            700
+          ],
+          "f": [
+            1498,
+            774
+          ]
+        },
+        {
+          "t": 8.6,
+          "click": 1,
+          "img": 7,
+          "cam": [
+            1148,
+            589,
+            700
+          ],
+          "f": [
+            1498,
+            774
+          ]
+        },
+        {
+          "t": 9.0,
+          "cam": [
+            380,
+            480,
+            900
+          ],
+          "cur": [
+            900,
+            600
+          ]
+        },
+        {
+          "t": 9.6,
+          "hl": [
+            452,
+            676,
+            770,
+            48
+          ]
+        },
+        {
+          "t": 9.9,
+          "note": [
+            460,
+            672,
+            "Aceito, com data, hora e código"
+          ],
+          "cam": [
+            380,
+            480,
+            900
+          ],
+          "fm": [
+            570,
+            672
+          ]
+        }
+      ]
+    },
+    {
+      "cap": "Precisou provar? A conversa inteira sai num documento.",
+      "sub": "Com data, hora e o código de cada aceite.",
+      "dur": 8.4,
+      "beats": [
+        {
+          "t": 0,
+          "img": 7,
+          "cam": [
+            788,
+            -26,
+            900
+          ],
+          "cur": [
+            1238,
+            212
+          ],
+          "f": [
+            1238,
+            212
+          ]
+        },
+        {
+          "t": 0.9,
+          "click": 1,
+          "img": 8,
+          "cam": [
+            788,
+            -26,
+            900
+          ],
+          "f": [
+            1238,
+            212
+          ]
+        },
+        {
+          "t": 1.4,
+          "hl": [
+            1003,
+            344,
+            240,
+            36
+          ]
+        },
+        {
+          "t": 1.7,
+          "note": [
+            760,
+            350,
+            "Exportar para prova"
+          ],
+          "cur": [
+            1100,
+            362
+          ],
+          "cam": [
+            650,
+            124,
+            900
+          ],
+          "f": [
+            1100,
+            362
+          ]
+        },
+        {
+          "t": 3.0,
+          "hl": null,
+          "note": null,
+          "click": 1,
+          "img": 9,
+          "cam": [
+            650,
+            124,
+            900
+          ],
+          "f": [
+            1100,
+            362
+          ]
+        },
+        {
+          "t": 3.4,
+          "cam": [
+            130,
+            90,
+            1120
+          ],
+          "cur": [
+            900,
+            560
+          ]
+        },
+        {
+          "t": 4.2,
+          "hl": [
+            198,
+            160,
+            934,
+            32
+          ],
+          "cam": [
+            130,
+            90,
+            1120
+          ],
+          "fm": [
+            665.0,
+            176.0
+          ]
+        },
+        {
+          "t": 4.5,
+          "note": [
+            640,
+            232,
+            "Fechado com código de integridade"
+          ]
+        },
+        {
+          "t": 6.2,
+          "hl": [
+            214,
+            420,
+            950,
+            250
+          ],
+          "note": [
+            222,
+            416,
+            "Quem disse o quê, e quando"
+          ],
+          "cam": [
+            130,
+            90,
+            1120
+          ],
+          "fm": [
+            689.0,
+            545.0
+          ]
+        }
+      ]
+    },
+    {
+      "cap": "Feito por quem constrói, para quem constrói.",
+      "sub": "Veja funcionando numa demonstração.",
+      "dur": 3.4,
+      "beats": [
+        {
+          "t": 0,
+          "end": 1
+        }
+      ]
+    }
+  ],
+  "phData": [
+    {
+      "cap": "O convite chega no celular. Ele toca no link, confirma com um código e entra.",
+      "frames": [
+        {
+          "i": 0,
+          "tap": [
+            165,
+            313
+          ],
+          "dur": 2.4
+        },
+        {
+          "i": 1,
+          "tap": [
+            195,
+            389
+          ],
+          "dur": 1.9
+        },
+        {
+          "i": 2,
+          "tap": [
+            195,
+            262
+          ],
+          "dur": 1.6
+        },
+        {
+          "i": 3,
+          "tap": [
+            195,
+            321
+          ],
+          "dur": 1.7
+        },
+        {
+          "i": 4,
+          "tap": [
+            195,
+            403
+          ],
+          "dur": 1.9
+        },
+        {
+          "i": 5,
+          "tap": null,
+          "dur": 2.4
+        }
+      ]
+    },
+    {
+      "cap": "As conversas com a empresa num lugar só. Ele escreve, manda foto ou fala.",
+      "frames": [
+        {
+          "i": 6,
+          "tap": [
+            196,
+            191
+          ],
+          "dur": 2.2
+        },
+        {
+          "i": 7,
+          "tap": null,
+          "dur": 4.2
+        }
+      ]
+    },
+    {
+      "cap": "O combinado chega com valor e prazo. Ele aceita com um código.",
+      "frames": [
+        {
+          "i": 8,
+          "tap": [
+            61,
+            657
+          ],
+          "dur": 2.8
+        },
+        {
+          "i": 9,
+          "tap": [
+            195,
+            747
+          ],
+          "dur": 2.2
+        },
+        {
+          "i": 10,
+          "tap": null,
+          "dur": 3.4
+        }
+      ]
+    },
+    {
+      "cap": "O que a empresa pediu, como a nota fiscal, ele anexa por ali.",
+      "frames": [
+        {
+          "i": 11,
+          "tap": [
+            195,
+            829
+          ],
+          "dur": 2.0
+        },
+        {
+          "i": 12,
+          "tap": null,
+          "dur": 3.6
+        }
+      ]
+    }
+  ]
+}

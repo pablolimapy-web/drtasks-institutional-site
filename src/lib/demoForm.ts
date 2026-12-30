@@ -10,10 +10,6 @@ export type DemoLead = {
 export type DemoLeadField = keyof DemoLead;
 export type DemoLeadErrors = Partial<Record<DemoLeadField, string>>;
 
-export interface LeadTransport {
-  submit(lead: DemoLead): Promise<{ ok: true }>;
-}
-
 const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 export function validateDemoLead(lead: DemoLead): DemoLeadErrors {
@@ -30,35 +26,4 @@ export function validateDemoLead(lead: DemoLead): DemoLeadErrors {
   }
 
   return errors;
-}
-
-export function isDemoLeadSubmissionConfigured(endpoint?: string): boolean {
-  return Boolean(endpoint?.trim());
-}
-
-export function createHttpLeadTransport(
-  endpoint: string,
-  fetchImpl: typeof fetch = fetch,
-): LeadTransport {
-  const normalizedEndpoint = endpoint.trim();
-
-  if (!normalizedEndpoint) {
-    throw new Error("Lead endpoint not configured");
-  }
-
-  return {
-    async submit(lead) {
-      const response = await fetchImpl(normalizedEndpoint, {
-        method: "POST",
-        headers: { "content-type": "application/json" },
-        body: JSON.stringify(lead),
-      });
-
-      if (!response.ok) {
-        throw new Error(`Lead submission failed with status ${response.status}`);
-      }
-
-      return { ok: true };
-    },
-  };
 }

@@ -1,0 +1,518 @@
+{
+  "key": "func-diario-de-obra",
+  "path": "/funcionalidades/diario-de-obra",
+  "title": "Diário de obra (RDO) e de serviço (RDS) pelo celular",
+  "description": "Diário de obra (RDO) e relatório diário de serviço (RDS): pelo celular, com relato, clima, horas paradas e fotos, aprovado pelo escritório.",
+  "night": false,
+  "sections": [
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "fh",
+      "id": null,
+      "html": "<div class=\"wrap\">\n <p class=\"crumb\"><a href=\"/#modulos\">Funcionalidades</a> / Diário de obra (RDO) <span class=\"tg\">Obras</span></p>\n \n <div aria-label=\"Animação: O RDO do dia em cinco passos.\" class=\"dp ph ph-hero paused\" id=\"ph\"><img alt=\"\" aria-hidden=\"true\" class=\"ph-bg\" decoding=\"async\" height=\"1600\" src=\"/v82/img/ph-obra-fundo.webp\" width=\"900\">\n  <div class=\"ph-g\"><div class=\"ph-dev\"><div class=\"ph-scr\"><img alt=\"Tela real do aplicativo de diário de obra no celular\" class=\"on\" decoding=\"async\" height=\"1688\" src=\"/v82/img/app-home.webp\" width=\"780\"><img alt=\"Aplicativo do diário de obra, passo 1: Abrir a obra\" data-src=\"/v82/img/app-diario.webp\" decoding=\"async\" height=\"1688\" width=\"780\"><img alt=\"Aplicativo do diário de obra, passo 2: Clima e paradas\" data-src=\"/v82/img/app-form.webp\" decoding=\"async\" height=\"1688\" width=\"780\"><img alt=\"Aplicativo do diário de obra, passo 2: Clima e paradas\" data-src=\"/v82/img/app-clima1.webp\" decoding=\"async\" height=\"1688\" width=\"780\"><img alt=\"Aplicativo do diário de obra, passo 2: Clima e paradas\" data-src=\"/v82/img/app-clima2.webp\" decoding=\"async\" height=\"1688\" width=\"780\"><img alt=\"Aplicativo do diário de obra, passo 2: Clima e paradas\" data-src=\"/v82/img/app-clima3.webp\" decoding=\"async\" height=\"1688\" width=\"780\"><img alt=\"Aplicativo do diário de obra, passo 3: Atividades\" data-src=\"/v82/img/app-ativ0.webp\" decoding=\"async\" height=\"1688\" width=\"780\"><img alt=\"Aplicativo do diário de obra, passo 3: Atividades\" data-src=\"/v82/img/app-picker.webp\" decoding=\"async\" height=\"1688\" width=\"780\"><img alt=\"Aplicativo do diário de obra, passo 3: Atividades\" data-src=\"/v82/img/app-ativ1.webp\" decoding=\"async\" height=\"1688\" width=\"780\"><img alt=\"Aplicativo do diário de obra, passo 3: Atividades\" data-src=\"/v82/img/app-ativ2.webp\" decoding=\"async\" height=\"1688\" width=\"780\"><img alt=\"Aplicativo do diário de obra, passo 4: Fotos e relato\" data-src=\"/v82/img/app-fotos.webp\" decoding=\"async\" height=\"1688\" width=\"780\"><img alt=\"Aplicativo do diário de obra, passo 4: Fotos e relato\" data-src=\"/v82/img/app-relato.webp\" decoding=\"async\" height=\"1688\" width=\"780\"><img alt=\"Aplicativo do diário de obra, passo 5: Assinar e enviar\" data-src=\"/v82/img/app-conf0.webp\" decoding=\"async\" height=\"1688\" width=\"780\"><img alt=\"Aplicativo do diário de obra, passo 5: Assinar e enviar\" data-src=\"/v82/img/app-conf1.webp\" decoding=\"async\" height=\"1688\" width=\"780\"><img alt=\"Aplicativo do diário de obra, passo 5: Assinar e enviar\" data-src=\"/v82/img/app-conf2.webp\" decoding=\"async\" height=\"1688\" width=\"780\"><img alt=\"Aplicativo do diário de obra, passo 5: Assinar e enviar\" data-src=\"/v82/img/app-sent.webp\" decoding=\"async\" height=\"1688\" width=\"780\"><svg aria-hidden=\"true\" class=\"ph-pt\" focusable=\"false\" preserveAspectRatio=\"none\" viewBox=\"0 0 390 844\"><defs><clipPath id=\"cptc\"><rect height=\"57\" rx=\"9\" width=\"76\" x=\"30\" y=\"318\"></rect></clipPath></defs><g data-i=\"10\"><rect fill=\"#fff\" height=\"18\" width=\"150\" x=\"62\" y=\"274\"></rect><text fill=\"#71757D\" font-family=\"'IBM Plex Sans',Inter,system-ui,sans-serif\" font-size=\"11.6\" x=\"65\" y=\"287\">1 foto</text><rect fill=\"#fff\" height=\"80\" width=\"335\" x=\"28\" y=\"313\"></rect><g clip-path=\"url(#cptc)\"><svg height=\"57\" preserveAspectRatio=\"xMidYMid slice\" viewBox=\"160 380 255 191\" width=\"76\" x=\"30\" y=\"318\"><image height=\"844\" href=\"/v82/img/canteiro.webp\" preserveAspectRatio=\"none\" width=\"675\"></image></svg></g><rect fill=\"rgba(0,0,0,.62)\" height=\"14\" rx=\"4\" width=\"36\" x=\"34\" y=\"357\"></rect><text fill=\"#fff\" font-family=\"'IBM Plex Sans',Inter,system-ui,sans-serif\" font-size=\"9\" font-weight=\"600\" text-anchor=\"middle\" x=\"52\" y=\"367.5\">09:14</text><rect fill=\"none\" height=\"57\" rx=\"14\" stroke=\"#CBD5E1\" stroke-dasharray=\"4 3\" stroke-width=\"1.2\" width=\"245\" x=\"116\" y=\"318\"></rect><g fill=\"none\" stroke=\"#1E3A8A\" stroke-linejoin=\"round\" stroke-width=\"1.8\" transform=\"translate(178,345)\"><path d=\"M-8 -4h3l1.6-2.4h6.8L5 -4h3a1.6 1.6 0 0 1 1.6 1.6v7.8A1.6 1.6 0 0 1 8 7H-8a1.6 1.6 0 0 1-1.6-1.6v-7.8A1.6 1.6 0 0 1-8-4z\"></path><circle cy=\"1.3\" r=\"3.2\"></circle></g><text fill=\"#1E3A8A\" font-family=\"'IBM Plex Sans',Inter,system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"600\" x=\"196\" y=\"351\">Tirar outra foto</text><text fill=\"#71757D\" font-family=\"'IBM Plex Sans',Inter,system-ui,sans-serif\" font-size=\"10.5\" x=\"30\" y=\"389\">A hora fica gravada em cada foto.</text></g><g data-i=\"11\"><rect fill=\"#fff\" height=\"18\" width=\"150\" x=\"62\" y=\"274\"></rect><text fill=\"#71757D\" font-family=\"'IBM Plex Sans',Inter,system-ui,sans-serif\" font-size=\"11.6\" x=\"65\" y=\"287\">1 foto</text></g><g data-i=\"12\"><rect fill=\"#fff\" height=\"18\" width=\"150\" x=\"62\" y=\"169\"></rect><text fill=\"#71757D\" font-family=\"'IBM Plex Sans',Inter,system-ui,sans-serif\" font-size=\"11.6\" x=\"65\" y=\"182\">1 foto</text></g><g data-i=\"13\"><rect fill=\"#fff\" height=\"18\" width=\"150\" x=\"62\" y=\"169\"></rect><text fill=\"#71757D\" font-family=\"'IBM Plex Sans',Inter,system-ui,sans-serif\" font-size=\"11.6\" x=\"65\" y=\"182\">1 foto</text></g><g data-i=\"14\"><rect fill=\"#93969E\" height=\"18\" width=\"150\" x=\"62\" y=\"169\"></rect><text fill=\"#424851\" font-family=\"'IBM Plex Sans',Inter,system-ui,sans-serif\" font-size=\"11.6\" x=\"65\" y=\"182\">1 foto</text></g><g data-i=\"15\"><rect fill=\"#fff\" height=\"18\" width=\"16\" x=\"159\" y=\"569\"></rect><text fill=\"#45494F\" font-family=\"'IBM Plex Sans',Inter,system-ui,sans-serif\" font-size=\"12.5\" x=\"162\" y=\"583\">1</text></g></svg><svg aria-hidden=\"true\" class=\"ph-cam\" focusable=\"false\" preserveAspectRatio=\"none\" viewBox=\"0 0 390 844\"><rect fill=\"#000\" height=\"844\" width=\"390\"></rect><g id=\"cpan\" transform=\"translate(-285,-10) scale(1.06)\"><image height=\"844\" href=\"/v82/img/canteiro.webp\" preserveAspectRatio=\"none\" width=\"675\"></image></g><g stroke=\"rgba(255,255,255,.28)\" stroke-width=\"1\"><path d=\"M130 88V640M260 88V640M0 272H390M0 456H390\"></path></g><rect fill=\"rgba(0,0,0,.5)\" height=\"88\" width=\"390\"></rect><g fill=\"none\" stroke=\"#fff\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><path d=\"M36 44l-7 11h6l-3 10 9-13h-6l4-8z\"></path><path d=\"M188 58l7-6 7 6\"></path><circle cx=\"356\" cy=\"56\" r=\"10\"></circle><circle cx=\"356\" cy=\"56\" r=\"4\"></circle></g><rect fill=\"#000\" height=\"204\" width=\"390\" y=\"640\"></rect><g font-family=\"'IBM Plex Sans',Inter,system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" letter-spacing=\"1.2\" text-anchor=\"middle\"><text fill=\"#9CA3AF\" x=\"112\" y=\"676\">VÍDEO</text><text fill=\"#FACC15\" x=\"195\" y=\"676\">FOTO</text><text fill=\"#9CA3AF\" x=\"282\" y=\"676\">RETRATO</text></g><circle cx=\"195\" cy=\"752\" fill=\"none\" r=\"37\" stroke=\"#fff\" stroke-width=\"4\"></circle><circle cx=\"195\" cy=\"752\" fill=\"#fff\" id=\"cshut\" r=\"30\"></circle><rect fill=\"#262626\" height=\"44\" rx=\"9\" stroke=\"rgba(255,255,255,.8)\" stroke-width=\"1.5\" width=\"44\" x=\"36\" y=\"730\"></rect><svg height=\"42\" id=\"cthumb\" opacity=\"0\" preserveAspectRatio=\"xMidYMid slice\" viewBox=\"190 340 230 230\" width=\"42\" x=\"37\" y=\"731\"><image height=\"844\" href=\"/v82/img/canteiro.webp\" preserveAspectRatio=\"none\" width=\"675\"></image></svg><circle cx=\"334\" cy=\"752\" fill=\"#262626\" r=\"23\"></circle><g fill=\"none\" stroke=\"#fff\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.8\"><path d=\"M325 748a9.5 9.5 0 0 1 16-4l2 2M343 756a9.5 9.5 0 0 1-16 4l-2-2\"></path><path d=\"M343 741v5h-5M325 763v-5h5\"></path></g><g id=\"cfoc\" opacity=\"0\" transform=\"translate(140 490)\"><g id=\"cfocs\"><rect fill=\"none\" height=\"76\" stroke=\"#FACC15\" stroke-width=\"2\" width=\"76\" x=\"-38\" y=\"-38\"></rect><path d=\"M-38 0h7M38 0h-7M0 -38v7M0 38v-7\" stroke=\"#FACC15\" stroke-width=\"2\"></path></g></g><rect fill=\"#fff\" height=\"640\" id=\"cfl\" opacity=\"0\" width=\"390\"></rect><g id=\"cprev\" opacity=\"0\"><rect fill=\"#000\" height=\"844\" width=\"390\"></rect><g transform=\"translate(-110,-10) scale(1.06)\"><image height=\"844\" href=\"/v82/img/canteiro.webp\" preserveAspectRatio=\"none\" width=\"675\"></image></g><rect fill=\"rgba(0,0,0,.78)\" height=\"108\" width=\"390\" y=\"736\"></rect><g fill=\"#fff\" font-family=\"'IBM Plex Sans',Inter,system-ui,sans-serif\" font-size=\"17\"><text x=\"30\" y=\"796\">Refazer</text><text font-weight=\"700\" text-anchor=\"end\" x=\"360\" y=\"796\">Usar foto</text></g><circle cx=\"318\" cy=\"790\" fill=\"rgba(37,99,235,.3)\" id=\"ctap\" opacity=\"0\" r=\"12\" stroke=\"#2563EB\" stroke-width=\"2\"></circle></g></svg><span aria-hidden=\"true\" class=\"ph-tap\"></span></div></div>\n   <div class=\"ph-side\"><p class=\"ph-k\">No celular do encarregado</p><h1 class=\"ph-h1\">O que aconteceu na obra ontem? <span>Está no diário.</span></h1><p class=\"ph-lead\">O encarregado preenche pelo celular. O escritório recebe o relato, as horas paradas e as fotos, e aprova.</p><div class=\"ctas\"><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a><a class=\"lk\" href=\"/planos\">Ver preço <svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a></div><p class=\"fh-pv\">Feito dentro de uma construtora com mais de mil obras executadas.</p><div class=\"ph-hd\"><p class=\"ph-t ph-t2\">O RDO do dia em cinco passos.</p><div class=\"ph-foot\"><button aria-label=\"Continuar a animação\" class=\"ph-pp\" type=\"button\"><svg aria-hidden=\"true\" class=\"ic-pause\" fill=\"currentColor\" viewBox=\"0 0 24 24\"><rect height=\"16\" rx=\"1.5\" width=\"5\" x=\"5\" y=\"4\"></rect><rect height=\"16\" rx=\"1.5\" width=\"5\" x=\"14\" y=\"4\"></rect></svg><svg aria-hidden=\"true\" class=\"ic-play\" fill=\"currentColor\" viewBox=\"0 0 24 24\"><path d=\"M7 4.5v15l12-7.5z\"></path></svg></button><small>Tela real do aplicativo · dados de exemplo</small></div></div>\n    <ol class=\"ph-steps\"><li><button type=\"button\"><i>1</i><b>Abrir a obra</b><span>O encarregado abre a obra e toca em preencher o RDO de hoje.</span><em></em></button></li><li><button type=\"button\"><i>2</i><b>Clima e paradas</b><span>Marca o clima da manhã e da tarde e as horas paradas, com o motivo.</span><em></em></button></li><li><button type=\"button\"><i>3</i><b>Atividades</b><span>Escolhe a atividade do cronograma e informa o avanço do dia.</span><em></em></button></li><li><button type=\"button\"><i>4</i><b>Fotos e relato</b><span>Junta fotos, vídeos e anexos e conta o dia, falando ou escrevendo.</span><em></em></button></li><li><button type=\"button\"><i>5</i><b>Assinar e enviar</b><span>Assina e envia. O RDO recebe data, hora e código de conferência.</span><em></em></button></li></ol><p aria-live=\"polite\" class=\"ph-cap\"></p>\n    <details class=\"site13-narration\"><summary>Ouvir os passos e ler a transcrição</summary><p class=\"site13-audio-label\">Passo 1: O encarregado abre a obra e toca em preencher o RDO de hoje.</p><audio aria-label=\"Narração do passo 1\" controls=\"controls\" data-site13-audio=\"phone\" data-site13-step=\"0\" preload=\"none\" src=\"/v82-1222/vid/ph-diario-de-obra-0.mp3\"></audio><p class=\"site13-audio-label\">Passo 2: Marca o clima da manhã e da tarde e as horas paradas, com o motivo.</p><audio aria-label=\"Narração do passo 2\" controls=\"controls\" data-site13-audio=\"phone\" data-site13-step=\"1\" preload=\"none\" src=\"/v82-1222/vid/ph-diario-de-obra-1.mp3\"></audio><p class=\"site13-audio-label\">Passo 3: Escolhe a atividade do cronograma e informa o avanço do dia.</p><audio aria-label=\"Narração do passo 3\" controls=\"controls\" data-site13-audio=\"phone\" data-site13-step=\"2\" preload=\"none\" src=\"/v82-1222/vid/ph-diario-de-obra-2.mp3\"></audio><p class=\"site13-audio-label\">Passo 4: Junta fotos, vídeos e anexos e conta o dia, falando ou escrevendo.</p><audio aria-label=\"Narração do passo 4\" controls=\"controls\" data-site13-audio=\"phone\" data-site13-step=\"3\" preload=\"none\" src=\"/v82-1222/vid/ph-diario-de-obra-3.mp3\"></audio><p class=\"site13-audio-label\">Passo 5: Assina e envia. O RDO recebe data, hora e código de conferência.</p><audio aria-label=\"Narração do passo 5\" controls=\"controls\" data-site13-audio=\"phone\" data-site13-step=\"4\" preload=\"none\" src=\"/v82-1222/vid/ph-diario-de-obra-4.mp3\"></audio><p class=\"site13-transcript\">O encarregado abre a obra no celular e toca em preencher o diário de hoje. Marca o clima da manhã e da tarde, e as horas paradas, com o motivo. Escolhe a atividade do cronograma e informa o avanço do dia. Junta fotos, vídeos e anexos, e conta o dia, falando ou escrevendo. Assina e envia. O diário recebe data, hora e código de conferência. Dr. Tasks. Feito por quem constrói, para quem constrói.</p></details></div></div>\n </div>\n \n</div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "web",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>Depois, no computador do escritório</h2><p>O RDO enviado pelo celular chega ao escritório com o relato, as horas paradas e as fotos, pronto para conferir e aprovar.</p></div><div aria-label=\"Animação interativa: Diário de obra (RDO)\" class=\"dp paused hv\" id=\"dp\">\n  <div class=\"dp-tabs tx-h\"><div aria-label=\"Passos da animação\" class=\"dp-tl\" role=\"tablist\"><button aria-selected=\"true\" class=\"dp-tab\" role=\"tab\" type=\"button\">No escritório<i></i></button><button aria-selected=\"false\" class=\"dp-tab\" role=\"tab\" type=\"button\">O relato<i></i></button><button aria-selected=\"false\" class=\"dp-tab\" role=\"tab\" type=\"button\">Aprovar<i></i></button></div>\n   <button aria-label=\"Continuar a animação\" class=\"dp-pp\" type=\"button\"><svg aria-hidden=\"true\" class=\"ic-pause\" fill=\"currentColor\" viewBox=\"0 0 24 24\"><rect height=\"16\" rx=\"1.5\" width=\"5\" x=\"5\" y=\"4\"></rect><rect height=\"16\" rx=\"1.5\" width=\"5\" x=\"14\" y=\"4\"></rect></svg><svg aria-hidden=\"true\" class=\"ic-play\" fill=\"currentColor\" viewBox=\"0 0 24 24\"><path d=\"M7 4.5v15l12-7.5z\"></path></svg><span>Continuar</span></button></div>\n  <div class=\"dp-win\"><div class=\"dp-bar\"><i></i><i></i><i></i><span>Dr. Tasks · Diário de obra (RDO)</span></div>\n   <div class=\"dp-view\" style=\"aspect-ratio:1440/900\"><div class=\"dp-cam\"><img alt=\"Tela real de Diário de obra (RDO) no Dr. Tasks\" class=\"on\" decoding=\"async\" height=\"1800\" src=\"/v82/img/rdo-p-cel.webp\" width=\"2880\"><img alt=\"\" aria-hidden=\"true\" data-src=\"/v82/img/rdo-p-list.webp\" decoding=\"async\" height=\"1800\" width=\"2880\"><img alt=\"\" aria-hidden=\"true\" data-src=\"/v82/img/rdo-p-det.webp\" decoding=\"async\" height=\"1800\" width=\"2880\"><span aria-hidden=\"true\" class=\"dp-hl\"></span><span aria-hidden=\"true\" class=\"dp-note\"><span><b></b></span></span><span aria-hidden=\"true\" class=\"dp-cur dp-cur1\"><span><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M4 2.5l15.5 8.2-6.6 1.9-2.6 6.6z\" fill=\"#2563EB\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-width=\"1.6\"></path></svg><b>João</b><em></em></span></span><span aria-hidden=\"true\" class=\"dp-cur dp-cur2\"><span><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M4 2.5l15.5 8.2-6.6 1.9-2.6 6.6z\" fill=\"#2563EB\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-width=\"1.6\"></path></svg><b>Ana Beatriz</b><em></em></span></span></div>\n    <div aria-hidden=\"true\" class=\"dp-hook\"><p>O que aconteceu<br><em>na obra ontem?</em></p></div>\n    <div class=\"dp-end\"><div><span class=\"lg2\">Dr.<span>Tasks</span></span><p>Feito por quem constrói, <em>para quem constrói.</em></p><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a></div></div></div></div>\n  <div aria-live=\"polite\" class=\"dp-cap\"><b></b><span></span><small>Tela real do sistema · dados de exemplo</small></div>\n <details class=\"site13-narration\"><summary>Ouvir a explicação e ler a transcrição</summary><p class=\"site13-audio-label\">Demonstração do sistema</p><audio aria-label=\"Narração da demonstração de telas\" controls=\"controls\" data-site13-audio=\"desktop\" data-site13-durations=\"[8.72,7.2,5.93,5.29]\" preload=\"none\" src=\"/v82-1222/vid/diario-de-obra-voz-ap.mp3\"></audio><p class=\"site13-transcript\">O que aconteceu na obra ontem? Todos os diários da obra numa lista. Frentes, clima, paradas, fotos e situação. O dia da obra, por escrito. Com as horas paradas e o motivo. O escritório aprova ou devolve. O que foi aprovado fica guardado na obra. Dr. Tasks. Feito por quem constrói, para quem constrói.</p></details></div>\n \n </div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "pn vb",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>O dia da obra que ninguém registrou</h2></div>\n <div class=\"pnx\"><div aria-hidden=\"true\" class=\"pnx-hd\"><span class=\"h\">Hoje</span><span></span><span class=\"c\">Com o Dr. Tasks</span></div><ol class=\"pnx-l\"><li><div class=\"pnx-a\"><i class=\"pnx-x\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M7 7l10 10M17 7L7 17\"></path></svg></i><div><small>Hoje</small><p>O diário fica no caderno e some quando você precisa.</p></div></div><i class=\"pnx-ar\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12h13M13 6l6 6-6 6\"></path></svg></i><div class=\"pnx-b\"><i class=\"pnx-v\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg></i><div><small>Com o Dr. Tasks</small><b>O dia registrado no canteiro</b><p>Cada dia vira um RDO guardado na obra, com data, hora e código de conferência.</p></div></div></li><li><div class=\"pnx-a\"><i class=\"pnx-x\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M7 7l10 10M17 7L7 17\"></path></svg></i><div><small>Hoje</small><p>Choveu, faltou material, e ninguém anotou.</p></div></div><i class=\"pnx-ar\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12h13M13 6l6 6-6 6\"></path></svg></i><div class=\"pnx-b\"><i class=\"pnx-v\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg></i><div><small>Com o Dr. Tasks</small><b>Hora parada com motivo</b><p>As horas paradas entram com o motivo e somam no mês.</p></div></div></li><li><div class=\"pnx-a\"><i class=\"pnx-x\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M7 7l10 10M17 7L7 17\"></path></svg></i><div><small>Hoje</small><p>O escritório só sabe da obra por telefone.</p></div></div><i class=\"pnx-ar\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12h13M13 6l6 6-6 6\"></path></svg></i><div class=\"pnx-b\"><i class=\"pnx-v\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg></i><div><small>Com o Dr. Tasks</small><b>Aprovado pelo escritório</b><p>O RDO chega com frentes, atividades e fotos, e é aprovado ou devolvido.</p></div></div></li></ol></div>\n <div class=\"vq\"><h3>Para quem serve</h3><div class=\"vq-g\"><div><b>Encarregado e mestre</b><span>registra o dia pelo celular, sem papel.</span></div><div><b>Engenheiro</b><span>aprova o relatório e vê as horas paradas de cada obra.</span></div><div><b>Dono</b><span>tem o histórico do dia quando o cliente questiona.</span></div></div></div>\n <div class=\"c1\"><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a><span>Ao vivo, com quem usa o sistema numa construtora.</span></div></div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "vc",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>Quanto custa, hoje, montar o relatório do dia à mão?</h2><p>Faça a conta com os números da sua empresa.</p></div>\n <div class=\"vc-b\" data-t=\"r\" id=\"vc\">\n  <div class=\"vc-i\"><p class=\"ex\">Números de exemplo. Troque pelos seus.</p><label class=\"f\"><span>Obras com relatório diário</span><input id=\"vc0\" inputmode=\"decimal\" min=\"1\" step=\"1\" type=\"number\" value=\"5\"></label><label class=\"f\"><span>Minutos por dia para montar cada relatório</span><input id=\"vc1\" inputmode=\"decimal\" min=\"0\" step=\"1\" type=\"number\" value=\"30\"></label><label class=\"f\"><span>Custo da hora (R$)</span><input id=\"vc2\" inputmode=\"decimal\" min=\"0\" step=\"1\" type=\"number\" value=\"35\"></label><p class=\"nt\">Conta: obras × minutos por dia ÷ 60 × 22 dias úteis × custo da hora. É uma estimativa com os números informados, não uma promessa de resultado.</p></div>\n  <div aria-live=\"polite\" class=\"vc-r\">\n   <div><small>Por mês</small><b><i>R$</i><span id=\"vcA\">0,00</span></b></div><hr>\n   <div class=\"tot\"><small>Por ano</small><b><i>R$</i><span id=\"vcB\">0,00</span></b></div>\n   <p>Na demonstração você vê quanto dessa rotina o Dr. Tasks tira.</p><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a>\n  </div>\n </div></div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "kp",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>O que o Diário de obra faz por você</h2><p>Quantos diários, quantos aguardam aprovação e quantas horas a obra ficou parada.</p></div>\n <div class=\"win\"><img alt=\"Indicadores reais do diário de obra: total de RDO, aguardando aprovação, aguardando fiscal e horas paradas no mês\" decoding=\"async\" height=\"131\" loading=\"lazy\" src=\"/v82/img/rdo-b-kpi.webp\" width=\"2000\"></div>\n <div class=\"bl\"><article class=\"bk\"><div class=\"bk-t\"><h3>Preenchido pelo celular, no canteiro</h3><p>O encarregado abre o aplicativo, toca em preencher o RDO de hoje e registra as condições do dia, as atividades, as fotos e o relato.</p><ul><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Um RDO por dia de obra</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Lista dos diários anteriores no próprio celular</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>O fiscal do contrato também acompanha</span></li></ul></div>\n   <div class=\"win\"><img alt=\"Tela real do aplicativo de diário de obra no celular\" decoding=\"async\" height=\"783\" loading=\"lazy\" src=\"/v82/img/rdo-b-cel.webp\" width=\"1800\"></div></article><article class=\"bk\"><div class=\"bk-t\"><h3>A lista que o escritório acompanha</h3><p>Cada linha é um dia: turno, frentes de serviço, responsável, clima, horas paradas, atividades, fotos e situação.</p><ul><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Filtro por situação, frente e período</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Aprovado, aguardando ou devolvido</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Novo RDO também pelo computador</span></li></ul></div>\n   <div class=\"win\"><img alt=\"Tela real da lista de diários de obra\" decoding=\"async\" height=\"600\" loading=\"lazy\" src=\"/v82/img/rdo-b-list.webp\" width=\"1900\"></div></article><article class=\"bk\"><div class=\"bk-t\"><h3>Relato do dia e horas paradas com motivo</h3><p>O RDO aberto mostra o relato escrito em campo e uma tabela com cada parada do dia: o motivo e quantas horas.</p><ul><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Texto melhorado por IA, com o original guardado</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Código de conferência do envio</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Versão para impressão</span></li></ul></div>\n   <div class=\"win\"><img alt=\"Tela real de um diário de obra aberto com relato e paralisações\" decoding=\"async\" height=\"800\" loading=\"lazy\" src=\"/v82/img/rdo-b-det.webp\" width=\"1444\"></div></article></div>\n <div class=\"vp\"><div><small>Em qual plano entra</small><p>No plano Essencial, o de entrada. O Essencial custa R$ 399 por mês no plano anual, com 12 usuários e obras ilimitadas.</p></div><div class=\"vp-a\"><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a><a class=\"lk\" href=\"/planos\">Ver preços <svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a></div></div>\n</div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "lg-s",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>Ligado ao resto da obra</h2><p>O que o diário registra alimenta a medição da obra.</p></div><div class=\"lg-g\"><a href=\"/funcionalidades/medicoes\"><b>Medições<svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></b><span>As quantidades dos RDO aprovados entram na medição.</span></a><a href=\"/funcionalidades/cronograma\"><b>Cronograma<svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></b><span>Gantt, curva S e linha de base da obra.</span></a><a href=\"/funcionalidades/tarefas\"><b>Tarefas<svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></b><span>Quem faz o quê, e até quando.</span></a></div></div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "fq",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>Perguntas frequentes</h2></div><div class=\"fq-l\"><details><summary>O que é RDO e o que é RDS?</summary><p>RDO é o Relatório Diário de Obra, o diário do canteiro. RDS é o Relatório Diário de Serviço, o mesmo registro em contratos de manutenção e de prestação de serviço. No Dr. Tasks os dois são feitos na mesma ferramenta.</p></details><details><summary>Quem preenche o RDO?</summary><p>O encarregado, pelo aplicativo no celular. O escritório acompanha tudo pela gestão.</p></details><details><summary>O que tem em cada RDO?</summary><p>Frentes de serviço, clima, horas paradas com motivo, atividades, relato do dia e fotos.</p></details><details><summary>O RDO precisa de aprovação?</summary><p>Sim. O escritório aprova ou devolve, e o fiscal do contrato pode dar ciência ou contestar.</p></details><details><summary>Em qual plano vem o Diário de obra?</summary><p>No plano Essencial, o de entrada. Os planos estão na <a href=\"/planos\">página de preços</a>.</p></details><details><summary>Preciso trocar tudo de uma vez?</summary><p>Não. Depois da contratação, alguém da equipe do Dr. Tasks entra em contato para ajudar na implantação, na integração e no treinamento. Dá para começar pelas obras ativas e pela rotina que mais pesa.</p></details><details><summary>Como é a demonstração?</summary><p>É ao vivo, guiada por quem usa o sistema numa construtora. Você vê a tela funcionando e tira as dúvidas da sua operação.</p></details></div></div>"
+    },
+    {
+      "kind": "demo",
+      "html": "\n<span class=\"pill\"><b>Dr.</b><span>Tasks</span></span>\n<h2>Veja funcionando na sua operação.</h2>\n<ul><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Demonstração guiada, ao vivo</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Com quem usa o sistema numa construtora</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Tire as dúvidas da sua operação</span></li></ul>\n\n<p class=\"pv\">Feito dentro de uma construtora com mais de mil obras executadas.</p>\n"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "vn",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>Conheça a próxima ferramenta</h2><p>Cada uma tem a sua página, com as telas reais do sistema.</p></div>\n <div class=\"fl-g\"><a href=\"/funcionalidades/compras\"><b>Compras</b><small>O que comprar, cotações e pedidos por obra.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/arquivos\"><b>Arquivos</b><small>Documentos da obra organizados.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/chat\"><b>Chat</b><small>A conversa de cada obra, com aprovação e tarefa.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/agenda\"><b>Agenda</b><small>Reuniões, visitas e prazos, com o plano do dia.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/email\"><b>E-mail</b><small>A caixa de entrada ligada ao cliente e à obra.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/help-desk\"><b>Help Desk</b><small>Chamados com prazo de contrato e portal do cliente.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a></div>\n <p class=\"vn-t\"><a class=\"lk\" href=\"/#modulos\">Ver todas as funcionalidades <svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a></p></div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "end",
+      "id": null,
+      "html": "<div class=\"wrap\"><h2>Feito por quem constrói, <em>para quem constrói.</em></h2></div>"
+    }
+  ],
+  "phData": [
+    {
+      "cap": "O encarregado abre a obra e toca em preencher o RDO de hoje.",
+      "frames": [
+        {
+          "i": 0,
+          "tap": [
+            195,
+            358
+          ],
+          "dur": 1.9
+        },
+        {
+          "i": 1,
+          "tap": [
+            195,
+            186
+          ],
+          "dur": 1.9
+        }
+      ]
+    },
+    {
+      "cap": "Marca o clima da manhã e da tarde e as horas paradas, com o motivo.",
+      "frames": [
+        {
+          "i": 2,
+          "tap": [
+            110,
+            214
+          ],
+          "dur": 1.5
+        },
+        {
+          "i": 3,
+          "tap": [
+            110,
+            393
+          ],
+          "dur": 1.4
+        },
+        {
+          "i": 4,
+          "tap": [
+            338,
+            536
+          ],
+          "dur": 1.4
+        },
+        {
+          "i": 5,
+          "tap": [
+            160,
+            124
+          ],
+          "dur": 2.4
+        }
+      ]
+    },
+    {
+      "cap": "Escolhe a atividade do cronograma e informa o avanço do dia.",
+      "frames": [
+        {
+          "i": 6,
+          "tap": [
+            195,
+            265
+          ],
+          "dur": 1.5
+        },
+        {
+          "i": 7,
+          "tap": [
+            195,
+            383
+          ],
+          "dur": 1.8
+        },
+        {
+          "i": 8,
+          "tap": [
+            325,
+            354
+          ],
+          "dur": 1.6
+        },
+        {
+          "i": 9,
+          "tap": [
+            195,
+            627
+          ],
+          "dur": 2.4
+        }
+      ]
+    },
+    {
+      "cap": "Junta fotos, vídeos e anexos e conta o dia, falando ou escrevendo.",
+      "frames": [
+        {
+          "i": 10,
+          "tap": [
+            195,
+            339
+          ],
+          "dur": 1.7,
+          "pb": [
+            30,
+            317,
+            331,
+            44,
+            22,
+            0
+          ]
+        },
+        {
+          "i": 10,
+          "tap": null,
+          "dur": 5.0,
+          "cam": 1
+        },
+        {
+          "i": 10,
+          "tap": [
+            195,
+            673
+          ],
+          "dur": 2.4,
+          "p": 1
+        },
+        {
+          "i": 11,
+          "tap": [
+            195,
+            720
+          ],
+          "dur": 2.8,
+          "p": 1
+        }
+      ]
+    },
+    {
+      "cap": "Assina e envia. O RDO recebe data, hora e código de conferência.",
+      "frames": [
+        {
+          "i": 12,
+          "tap": [
+            195,
+            382
+          ],
+          "dur": 1.6,
+          "p": 1
+        },
+        {
+          "i": 13,
+          "tap": [
+            195,
+            692
+          ],
+          "dur": 1.8,
+          "p": 1
+        },
+        {
+          "i": 14,
+          "tap": [
+            288,
+            808
+          ],
+          "dur": 1.6,
+          "p": 1
+        },
+        {
+          "i": 15,
+          "tap": null,
+          "dur": 3.6,
+          "p": 1
+        }
+      ]
+    }
+  ],
+  "dpData": [
+    {
+      "cap": "Todos os diários da obra numa lista.",
+      "sub": "Frentes, clima, paradas, fotos e situação.",
+      "dur": 8.0,
+      "beats": [
+        {
+          "t": 0,
+          "img": 0,
+          "cam": [
+            1010,
+            125,
+            640
+          ],
+          "cur": [
+            1330,
+            325
+          ],
+          "f": [
+            1330,
+            325
+          ]
+        },
+        {
+          "t": 0,
+          "hook": 1
+        },
+        {
+          "t": 2.4,
+          "hook": 0
+        },
+        {
+          "t": 3.5,
+          "click": 1,
+          "img": 1,
+          "cam": [
+            1010,
+            125,
+            640
+          ],
+          "f": [
+            1330,
+            325
+          ]
+        },
+        {
+          "t": 4.2,
+          "cam": [
+            96,
+            440,
+            1040
+          ],
+          "cur": [
+            420,
+            600
+          ]
+        },
+        {
+          "t": 5.4,
+          "hl": [
+            100,
+            530,
+            1030,
+            38
+          ],
+          "cam": [
+            96,
+            440,
+            1040
+          ],
+          "fm": [
+            615.0,
+            549.0
+          ]
+        },
+        {
+          "t": 5.8,
+          "note": [
+            900,
+            526,
+            "Choveu: 3h50 paradas"
+          ],
+          "cam": [
+            96,
+            440,
+            1040
+          ],
+          "fm": [
+            1010,
+            526
+          ]
+        }
+      ]
+    },
+    {
+      "cap": "O dia da obra, por escrito.",
+      "sub": "Com as horas paradas e o motivo.",
+      "dur": 7.2,
+      "beats": [
+        {
+          "t": 0,
+          "img": 1,
+          "cam": [
+            -212,
+            310,
+            760
+          ],
+          "cur": [
+            168,
+            548
+          ],
+          "f": [
+            168,
+            548
+          ]
+        },
+        {
+          "t": 1.2,
+          "click": 1,
+          "img": 2,
+          "cam": [
+            -212,
+            310,
+            760
+          ],
+          "f": [
+            168,
+            548
+          ]
+        },
+        {
+          "t": 1.8,
+          "cam": [
+            718,
+            300,
+            722
+          ],
+          "cur": [
+            1080,
+            400
+          ]
+        },
+        {
+          "t": 3.0,
+          "hl": [
+            734,
+            370,
+            692,
+            72
+          ],
+          "cam": [
+            718,
+            300,
+            722
+          ],
+          "fm": [
+            1080.0,
+            406.0
+          ]
+        },
+        {
+          "t": 3.3,
+          "note": [
+            742,
+            366,
+            "O relato do dia, direto do canteiro"
+          ],
+          "cam": [
+            718,
+            300,
+            722
+          ],
+          "fm": [
+            852,
+            366
+          ]
+        },
+        {
+          "t": 4.9,
+          "cam": [
+            718,
+            470,
+            722
+          ],
+          "cur": [
+            1120,
+            660
+          ],
+          "hl": [
+            734,
+            588,
+            692,
+            122
+          ],
+          "note": [
+            1420,
+            584,
+            "Chuva e falta de material: 3h50",
+            "l"
+          ]
+        }
+      ]
+    },
+    {
+      "cap": "O escritório aprova ou devolve.",
+      "sub": "O que foi aprovado fica guardado na obra.",
+      "dur": 4.6,
+      "beats": [
+        {
+          "t": 0,
+          "img": 2,
+          "cam": [
+            860,
+            560,
+            580
+          ],
+          "cur": [
+            1356,
+            862
+          ]
+        },
+        {
+          "t": 1.2,
+          "hl": [
+            1288,
+            844,
+            136,
+            38
+          ],
+          "cam": [
+            860,
+            560,
+            580
+          ],
+          "fm": [
+            1356.0,
+            863.0
+          ]
+        },
+        {
+          "t": 1.6,
+          "note": [
+            1420,
+            840,
+            "Um clique aprova o diário",
+            "l"
+          ]
+        }
+      ]
+    },
+    {
+      "cap": "Feito por quem constrói, para quem constrói.",
+      "sub": "Veja funcionando numa demonstração.",
+      "dur": 3.4,
+      "beats": [
+        {
+          "t": 0,
+          "end": 1
+        }
+      ]
+    }
+  ]
+}

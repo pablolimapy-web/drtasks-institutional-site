@@ -1,32 +1,26 @@
-/* ---- Launcher: same recipe as the hero's .button.button-primary (globals.css):
-   brand fill, white bold label, 50px tall, 13px corners, brand shadow. ---- */
-.launcher{
-  --eva-accent:#1c55c9;
-  position:fixed;right:24px;bottom:24px;z-index:125;
-  display:inline-flex;align-items:center;justify-content:center;gap:9px;
-  min-height:50px;padding:0 20px;
-  border:1px solid transparent;border-radius:13px;
-  background:var(--brand,#1c55c9);
-  color:#fff;cursor:pointer;font-family:inherit;
-  box-shadow:0 10px 28px rgba(28,85,201,.22);
-  transition:transform .17s cubic-bezier(.22,1,.36,1),box-shadow .17s ease,background .17s ease;
-}
-.launcher:hover{transform:translateY(-2px);background:var(--brand-dark,#1747aa);box-shadow:0 16px 36px rgba(28,85,201,.30)}
-.launcher:active{transform:translateY(0) scale(.985)}
-.launcher:focus-visible{outline:none;box-shadow:0 0 0 4px rgba(28,85,201,.18),0 12px 26px rgba(28,85,201,.22)}
-.launcherLeft{left:24px;right:auto}
-.launcherIcon{flex:none;display:grid;place-items:center;color:#fff}
-.launcherIcon svg{width:17px;height:17px}
-.launcherText{font-size:14px;line-height:1;font-weight:700;letter-spacing:-.01em;white-space:nowrap}
-.launcherLive{background:var(--success,#30b86c);box-shadow:0 10px 28px rgba(48,184,108,.25)}
-.launcherLive:hover{background:#26a05c;box-shadow:0 16px 36px rgba(48,184,108,.32)}
-
+/* V82: original floating contact launcher, using the imported portrait. */
+.launcherStack{position:fixed;right:22px;bottom:22px;z-index:125;display:flex;flex-direction:column;align-items:flex-end;gap:10px;max-width:calc(100vw - 44px);font-family:inherit}
+.launcherStackLeft{left:22px;right:auto;align-items:flex-start}
+.launcher{display:flex;align-items:center;gap:10px;border:0;cursor:pointer;background:#0B1F3A;color:#fff;border-radius:999px;padding:6px 16px 6px 6px;text-align:left;font-family:inherit;max-width:100%;box-shadow:0 24px 50px -18px rgba(11,31,58,.7),0 0 0 1px rgba(255,255,255,.08) inset;animation:launcherIn .7s cubic-bezier(.2,.9,.2,1.15) both;transition:box-shadow .3s}
+.launcher:hover{box-shadow:0 28px 56px -16px rgba(37,99,235,.75),0 0 0 1px rgba(255,255,255,.12) inset}
+.launcher:focus-visible,.launcherWhatsApp:focus-visible{outline:3px solid #2563EB;outline-offset:3px}
+.launcherIcon{position:relative;flex:none;width:38px;height:38px}
+.launcherIcon img{display:block;width:38px;height:38px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px rgba(255,255,255,.25)}
+.launcherDot{position:absolute;right:0;top:0;width:11px;height:11px;border-radius:50%;background:#34D399;border:2px solid #0B1F3A;animation:launcherPing 1.8s infinite}
+.launcherText{min-width:0;display:block;line-height:1.2}
+.launcherText strong{display:block;font-size:13.5px;font-weight:650}
+.launcherText small{display:block;font-size:11px;color:#B6C3D6;margin-top:1px}
+.launcherWhatsApp{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#fff;color:#0B6B52;box-shadow:0 0 0 1.5px #BFE5D6,0 18px 40px -18px rgba(11,31,58,.55);animation:launcherIn .7s cubic-bezier(.2,.9,.2,1.15) .08s both;transition:background .25s}
+.launcherWhatsApp svg{width:22px;height:22px}
+.launcherWhatsApp:hover{background:#E7F6EF}
+@keyframes launcherIn{from{transform:translateY(140%);opacity:0}to{transform:none;opacity:1}}
+@keyframes launcherPing{0%{box-shadow:0 0 0 0 rgba(52,211,153,.8)}70%,100%{box-shadow:0 0 0 12px rgba(52,211,153,0)}}
 @media(max-width:640px){
-  .launcher{right:14px;bottom:14px}
+  .launcherStack{right:12px;bottom:calc(84px + env(safe-area-inset-bottom,0px));max-width:calc(100vw - 24px)}
+  .launcherStackLeft{left:12px;right:auto}
+  .launcherText small,.launcherWhatsApp{display:none}
 }
-@media(prefers-reduced-motion:reduce){
-  .launcher{transition:none}
-}
+@media(prefers-reduced-motion:reduce){.launcher,.launcherWhatsApp,.launcherDot{animation:none;transition:none}}
 
 /* ---- Conversation panel: light, refined, brand blue accents. ---- */
 .layer{z-index:200 !important}
@@ -425,3 +419,63 @@
 .demoFeatures strong{font-size:16px;font-weight:600;letter-spacing:-.01em;color:var(--p-text)}
 .demoFeatures span{font-size:14px;line-height:1.55;color:var(--p-muted)}
 @media(max-width:900px){.demoFeatures{grid-template-columns:1fr;align-content:start;gap:8px}.demoFeatures li{padding:14px 16px}}
+
+/* V82 compact conversation: photographic stage, light surface, real call controls. */
+.mini{width:min(396px,calc(100vw - 28px));padding:20px 20px 16px;border-radius:22px;gap:14px;--m-bg:#fff;--m-surface:#fff;--m-line:#DDE4EF;--m-line-strong:#CBD5E1;--m-text:#0B1F3A;--m-muted:#5B6B82;--m-muted-2:#7B8AA1;color-scheme:light;max-height:calc(100dvh - 44px);overflow-y:auto;overscroll-behavior:contain;box-shadow:0 0 0 1px rgba(11,31,58,.08),0 40px 100px -30px rgba(11,31,58,.55),0 12px 30px -12px rgba(11,31,58,.25);animation:miniIn .5s cubic-bezier(.2,.9,.2,1.08) both}
+.miniHead strong{font-size:19px;font-weight:680;line-height:1.2}
+.miniHead span{font-size:13.5px}
+.mini .miniTools button:hover{background:#EEF2F8;color:#0B1F3A}
+.mini .miniMedia{isolation:isolate;aspect-ratio:16/10;min-height:0;padding:12px 12px 56px;border-radius:16px;align-content:end}
+.miniPhoto{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:34% 38%;z-index:-2;transition:filter .6s,transform 7s ease-out}
+.miniMedia::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,rgba(7,20,38,.82),rgba(7,20,38,.15) 46%,rgba(7,20,38,.25));pointer-events:none}
+.miniPhotoRinging{filter:blur(5px) brightness(.62) saturate(.8);transform:scale(1.08)}
+.miniPhotoLive{transform:scale(1.05)}
+.miniOrb{position:absolute;left:calc(50% - 42px);top:calc(35% - 42px);pointer-events:none}
+.miniCaption{position:relative;color:#fff;max-width:100%;text-shadow:0 1px 3px #071426}
+.miniActions{display:flex;flex-wrap:wrap;gap:8px}
+.miniActions a,.miniActions button{height:auto;min-height:36px;padding:8px 12px;border-radius:999px;font-size:13px;white-space:normal}
+.mini .miniActions a,.mini .miniActions button{background:#fff;color:#0B1F3A;border:1px solid #0B1F3A;box-shadow:none}
+.mini .miniActions a:hover,.mini .miniActions button:hover{background:#0B1F3A;color:#fff;transform:none}
+.mini .miniComposer{background:#fff;border-color:#CBD5E1;border-radius:14px}
+.mini .miniSend:disabled{background:#EEF2F8;color:#7B8AA1}
+.mini .miniMic:hover:not(:disabled){background:#EEF2F8}
+@media(max-width:640px){.mini{right:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));width:min(396px,calc(100vw - 20px));max-height:calc(100dvh - 24px - env(safe-area-inset-bottom,0px));padding:16px}.miniLeft{left:10px;right:auto}}
+@media(prefers-reduced-motion:reduce){.mini,.miniPhoto,.miniOrb:before{animation:none;transition:none}.miniPhotoRinging,.miniPhotoLive{transform:none}}
+
+/* V82 voice session: status chip, real volume wave and transcript outside the photograph. */
+.mini .miniMedia{box-sizing:border-box;width:100%;padding:0;aspect-ratio:16/10;min-height:0}
+.mini .miniBadge{z-index:3;left:12px;top:12px;height:28px;padding:0 11px;gap:7px;background:rgba(255,255,255,.20);font-size:12.5px;color:#fff}
+.mini .miniBadge i{width:7px;height:7px;box-shadow:none}
+.miniBadgeRinging i{background:#FBBF24;animation:evaVoiceBlink 1s infinite}
+.miniBadgeLive i{background:#34D399;animation:launcherPing 1.8s infinite}
+@keyframes evaVoiceBlink{50%{opacity:.25}}
+.miniVoiceWave{position:absolute;left:0;bottom:0;width:100%;height:34%;z-index:1;pointer-events:none;mask-image:linear-gradient(90deg,transparent,#000 22%,#000 78%,transparent)}
+.mini .miniOrbRinging{width:84px;height:84px;left:calc(50% - 42px);top:calc(50% - 42px)}
+.mini .miniOrbRinging::before,.mini .miniOrbRinging::after{content:"";position:absolute;inset:0;border:1.5px solid rgba(255,255,255,.85);border-radius:50%;animation:evaVoiceRing 1.7s ease-out infinite;pointer-events:none}
+.mini .miniOrbRinging::after{animation-delay:.85s}
+@keyframes evaVoiceRing{from{transform:scale(1);opacity:.9}to{transform:scale(2.3);opacity:0}}
+.mini .miniCallControls{z-index:2;bottom:12px;gap:4px;height:42px;align-items:center;padding:0 6px;border-radius:999px;background:#fff;box-shadow:0 10px 26px -10px rgba(0,0,0,.6)}
+.mini .miniRound{width:32px;height:32px;background:transparent;color:#0B1F3A}
+.mini .miniRound:hover:not(:disabled){background:#EEF2F8}
+.mini .miniRoundOn{color:#DC2626}
+.miniCallDivider{width:1px;height:18px;background:#DDE4EF;margin:0 4px}
+.mini .miniHang{height:32px;padding:0 12px;border:0;border-radius:999px;background:transparent;color:#DC2626;font:inherit;font-size:14px;font-weight:650;cursor:pointer}
+.mini .miniHang:hover{background:#FEF2F2;transform:none}
+.miniVoiceCaption{min-height:4.4em;margin:0 2px;font-size:16.5px;line-height:1.48;color:#0B1F3A;overflow-wrap:anywhere;max-height:9em;overflow:auto}
+.miniVoiceCaption span{animation:evaWordReveal .25s ease both;animation-delay:var(--eva-word-delay,0ms)}
+@keyframes evaWordReveal{from{opacity:.22}to{opacity:1}}
+.mini .miniComposer{height:50px;padding:0 6px 0 16px}
+.mini .miniComposer input{font-size:15.5px}
+.mini .miniSend{width:38px;height:38px;border-radius:10px}
+.mini .miniLegal{font-size:11.5px;line-height:1.4}
+@media(prefers-reduced-motion:reduce){.mini .miniBadge i,.mini .miniOrbRinging::before,.mini .miniOrbRinging::after,.miniVoiceCaption span{animation:none;transition:none}.mini .miniOrbRinging::after{display:none}}
+
+/* SITE16: explicit source marker, within the existing conversation bubble. */
+.guideLabel{display:block;font-size:10px;font-weight:700;line-height:1.4;color:#52637a;margin-bottom:6px}
+
+/* SITE20 native top-layer sheet; existing conversation visuals and dimensions remain. */
+.nativeDialog{margin:0;border:0;background:transparent;width:100%;height:100%;max-width:none;max-height:none;overflow:hidden;pointer-events:auto}
+.nativeDialog:not([open]){display:none!important}
+.nativeDialog::backdrop{background:transparent}
+.nativeDialog :is(a,button,input):focus-visible,.mini :is(a,button,input):focus-visible{outline:3px solid #2563EB;outline-offset:3px}
+@media(max-width:640px){.nativeDialog .widget.panel.sheet{width:100%;max-width:100%}}

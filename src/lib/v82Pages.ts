@@ -1,0 +1,42 @@
+import p0 from "./v82-pages/func-agenda.json";
+import p1 from "./v82-pages/func-arquivos.json";
+import p2 from "./v82-pages/func-chat.json";
+import p3 from "./v82-pages/func-compras.json";
+import p4 from "./v82-pages/func-cronograma.json";
+import p5 from "./v82-pages/func-despesas.json";
+import p6 from "./v82-pages/func-diario-de-obra.json";
+import p7 from "./v82-pages/func-email.json";
+import p8 from "./v82-pages/func-financeiro.json";
+import p9 from "./v82-pages/func-fluxo-de-caixa.json";
+import p10 from "./v82-pages/func-fluxos.json";
+import p11 from "./v82-pages/func-fornecedores.json";
+import p12 from "./v82-pages/func-gestao-de-tempo.json";
+import p13 from "./v82-pages/func-help-desk.json";
+import p14 from "./v82-pages/func-medicoes.json";
+import p15 from "./v82-pages/func-notas-fiscais.json";
+import p16 from "./v82-pages/func-obras.json";
+import p17 from "./v82-pages/func-orcamento.json";
+import p18 from "./v82-pages/func-overhead.json";
+import p19 from "./v82-pages/func-prancheta.json";
+import p20 from "./v82-pages/func-receitas.json";
+import p21 from "./v82-pages/func-relatorios.json";
+import p22 from "./v82-pages/func-resultado-por-obra.json";
+import p23 from "./v82-pages/func-solicitacoes-e-aprovacoes.json";
+import p24 from "./v82-pages/func-tarefas.json";
+import p25 from "./v82-pages/func-vitrine-de-obras.json";
+import p26 from "./v82-pages/seg-construtoras.json";
+import p27 from "./v82-pages/seg-empreiteiras.json";
+import p28 from "./v82-pages/seg-instalacoes-eletricas-e-hidraulicas.json";
+import p29 from "./v82-pages/seg-manutencao-predial.json";
+import p30 from "./v82-pages/seg-obras-publicas-e-licitacoes.json";
+import p31 from "./v82-pages/seg-prestadores-de-servicos.json";
+import p32 from "./v82-pages/seg-reforma-e-retrofit.json";
+
+export type Beat = { t: number; img?: number; cam?: number[]; cur?: number[]; cur2?: number[] | null; hl?: number[] | null; note?: (string | number)[] | null; fm?: number[]; f?: number[]; click?: number; click2?: number; hook?: number; end?: number };
+export type Scene = { cap: string; sub: string; dur: number; beats: Beat[] };
+export type PhoneScene = { cap: string; frames: { i: number; tap: number[] | null; dur: number }[] };
+export type KanbanData = { positions: Record<string, Record<string, (string | number)[]>>; columns: Record<string, number[]> };
+export type V82Page = { key: string; path: string; title: string; description: string; night: boolean; sections: {kind: string; tag?: string; className?: string; id?: string | null; html: string}[]; dpData?: Scene[]; phData?: PhoneScene[]; kanban?: KanbanData };
+export const v82Pages: readonly V82Page[] = [p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12, p13, p14, p15, p16, p17, p18, p19, p20, p21, p22, p23, p24, p25, p26, p27, p28, p29, p30, p31, p32];
+export function findV82Page(path: string): V82Page | undefined { return v82Pages.find(page => page.path === path); }
+export function v82Slugs(group: "funcionalidades" | "segmentos") { return v82Pages.filter(page => page.path.startsWith(`/${group}/`)).map(page => ({ slug: page.path.split("/").at(-1)! })); }

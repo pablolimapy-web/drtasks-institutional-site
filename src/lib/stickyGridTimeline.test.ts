@@ -15,14 +15,16 @@ test("original V10 animation helpers remain available for future DR.TASKS adapta
   assert.deepEqual([0, 1, 2, 3].map(gridRowDirection), [-1, -1, 1, 1]);
 });
 
-test("Home hero tells the product story with the demo CTA and v5 numbers", () => {
-  const hero = readFileSync(new URL("../components/home-commercial/ProductHero.tsx", import.meta.url), "utf8");
-  assert.match(page, /<ProductHero\s*\/>/);
-  assert.match(page, /<Header \/>/);
-  assert.match(hero, /Feito por quem constrói/);
-  assert.match(hero, /2\.000\+/);
-  assert.match(hero, /300\+/);
-  assert.doesNotMatch(hero, /14 dias|sem cartão|teste grátis/i);
+test("SITE12 hero uses the 22/12 commercial narrative and preserves numbers", () => {
+  const hero = readFileSync(new URL("../components/home-v82/HomeV82Content.tsx", import.meta.url), "utf8");
+  assert.match(page, /<HomeV82Content/);
+  assert.match(page, /<Header summary=\{pageSummary\("home"\)\} \/>/);
+  assert.match(hero, /Controle suas obras/);
+  assert.match(hero, /Proteja sua margem/);
+  assert.match(hero, /Acelere seus recebimentos/);
+  assert.match(hero, /data-to="1000"/);
+  assert.match(hero, /data-to="15"/);
+  assert.match(hero, /data-to="13"/);
 });
 
 test("V11 uses the original sticky dimensions and staggered columns", () => {

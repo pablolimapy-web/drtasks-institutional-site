@@ -1,9 +1,4 @@
-import { createPageMetadata } from "@/lib/seo";
-import { InstitutionalPlaceholder } from "@/components/InstitutionalPlaceholder";
-export const metadata = createPageMetadata(
-  'Política de Privacidade',
-  'Informações sobre privacidade e tratamento de dados no Dr. Tasks.',
-  '/privacidade',
-);
-
-export default function Page(){ return <InstitutionalPlaceholder eyebrow="Legal" title="Política de Privacidade" text="Conteúdo jurídico deve ser revisado antes da publicação."/> }
+import { V82ExtraPage, extraMetadata } from "@/components/v82-extra/V82ExtraPage";
+import page from "@/lib/v82-extra/privacidade.json";
+export const metadata = extraMetadata(page);
+export default function Page(){ return <V82ExtraPage page={page}/>; }

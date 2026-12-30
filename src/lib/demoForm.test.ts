@@ -2,7 +2,6 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import {
-  isDemoLeadSubmissionConfigured,
   validateDemoLead,
 } from "./demoForm.ts";
 
@@ -28,13 +27,7 @@ test("demo lead validation requires the commercial minimum without inventing ext
   assert.equal(errors.mainProblem, undefined);
 });
 
-test("demo lead submission is only enabled when a real endpoint is configured", () => {
-  assert.equal(isDemoLeadSubmissionConfigured(undefined), false);
-  assert.equal(isDemoLeadSubmissionConfigured(""), false);
-  assert.equal(isDemoLeadSubmissionConfigured("https://example.com/leads"), true);
-});
-
-test("demo and contact routes use the shared commercial form with explicit validation-mode copy", () => {
+test("demo and contact routes use the shared direct-contact component with no CRM or automatic receipt", () => {
   for (const path of [demoPagePath, contactPagePath, formPath]) {
     assert.equal(fs.existsSync(path), true, `${path} should exist`);
   }
@@ -47,8 +40,11 @@ test("demo and contact routes use the shared commercial form with explicit valid
   assert.match(contact, /createPageMetadata[\s\S]*["']\/contato["']/);
   assert.match(demo, /<DemoForm/);
   assert.match(contact, /<DemoForm/);
-  assert.match(form, /Formulário em ambiente de validação/);
-  assert.match(form, /idle|submitting|success|error/);
-  assert.match(form, /NEXT_PUBLIC_DEMO_LEAD_ENDPOINT/);
+  assert.match(form, /contactChannels/);
+  assert.match(form, /Copiar mensagem/);
+  assert.match(form, /não envia nem confirma pedidos automaticamente/);
+  assert.doesNotMatch(form, /fetch\(|useInstitutionalIntake|sessionStorage/);
+  assert.match(contact, /kind="contact"/);
+  assert.doesNotMatch(form, /NEXT_PUBLIC_DEMO_LEAD_ENDPOINT/);
   assert.doesNotMatch(form, /setTimeout\(/);
 });

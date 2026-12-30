@@ -1,0 +1,465 @@
+{
+  "key": "func-vitrine-de-obras",
+  "path": "/funcionalidades/vitrine-de-obras",
+  "title": "Vitrine de Obras: portfólio de obras para mostrar ao cliente",
+  "description": "Vitrine de Obras do Dr. Tasks: página de portfólio para arquitetos, engenheiros e construtoras mostrarem as obras, com modelos prontos, botão de WhatsApp e pedido de orçamento.",
+  "night": false,
+  "sections": [
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "fh",
+      "id": null,
+      "html": "<div class=\"wrap\">\n <p class=\"crumb\"><a href=\"/#modulos\">Funcionalidades</a> / Vitrine de Obras <span class=\"tg\">Portfólio</span></p>\n <div class=\"fh-top\"><div><h1>Suas obras numa página pronta para mostrar ao cliente.</h1><p class=\"lead\">Você preenche o perfil, escolhe um modelo, marca as obras e compartilha o link. No computador abre como site; no celular, como perfil.</p><p class=\"fh-pv\">Feito dentro de uma construtora com mais de mil obras executadas.</p></div>\n <div class=\"ctas\"><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a><a class=\"lk\" href=\"/planos\">Ver preço <svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a></div></div>\n <div aria-label=\"Animação interativa: Vitrine de Obras\" class=\"dp paused hv\" id=\"dp\">\n  <div class=\"dp-tabs tx-h\"><div aria-label=\"Passos da animação\" class=\"dp-tl\" role=\"tablist\"><button aria-selected=\"true\" class=\"dp-tab\" role=\"tab\" type=\"button\">Perfil<i></i></button><button aria-selected=\"false\" class=\"dp-tab\" role=\"tab\" type=\"button\">Conteúdo<i></i></button><button aria-selected=\"false\" class=\"dp-tab\" role=\"tab\" type=\"button\">Modelo<i></i></button><button aria-selected=\"false\" class=\"dp-tab\" role=\"tab\" type=\"button\">Obras<i></i></button><button aria-selected=\"false\" class=\"dp-tab\" role=\"tab\" type=\"button\">Compartilhar<i></i></button></div>\n   <button aria-label=\"Continuar a animação\" class=\"dp-pp\" type=\"button\"><svg aria-hidden=\"true\" class=\"ic-pause\" fill=\"currentColor\" viewBox=\"0 0 24 24\"><rect height=\"16\" rx=\"1.5\" width=\"5\" x=\"5\" y=\"4\"></rect><rect height=\"16\" rx=\"1.5\" width=\"5\" x=\"14\" y=\"4\"></rect></svg><svg aria-hidden=\"true\" class=\"ic-play\" fill=\"currentColor\" viewBox=\"0 0 24 24\"><path d=\"M7 4.5v15l12-7.5z\"></path></svg><span>Continuar</span></button></div>\n  <div class=\"dp-win\"><div class=\"dp-bar\"><i></i><i></i><i></i><span>Dr. Tasks · Vitrine de Obras</span></div>\n   <div class=\"dp-view\" style=\"aspect-ratio:1440/900\"><div class=\"dp-cam\"><img alt=\"Tela real de Vitrine de Obras no Dr. Tasks\" class=\"on\" decoding=\"async\" height=\"1800\" src=\"/v82/img/vit-p-0.webp\" width=\"2880\"><img alt=\"\" aria-hidden=\"true\" data-src=\"/v82/img/vit-p-1.webp\" decoding=\"async\" height=\"1800\" width=\"2880\"><img alt=\"\" aria-hidden=\"true\" data-src=\"/v82/img/vit-p-2.webp\" decoding=\"async\" height=\"1800\" width=\"2880\"><img alt=\"\" aria-hidden=\"true\" data-src=\"/v82/img/vit-p-3.webp\" decoding=\"async\" height=\"1800\" width=\"2880\"><img alt=\"\" aria-hidden=\"true\" data-src=\"/v82/img/vit-p-4.webp\" decoding=\"async\" height=\"1800\" width=\"2880\"><img alt=\"\" aria-hidden=\"true\" data-src=\"/v82/img/vit-p-5.webp\" decoding=\"async\" height=\"1800\" width=\"2880\"><span aria-hidden=\"true\" class=\"dp-hl\"></span><span aria-hidden=\"true\" class=\"dp-note\"><span><b></b></span></span><span aria-hidden=\"true\" class=\"dp-cur dp-cur1\"><span><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M4 2.5l15.5 8.2-6.6 1.9-2.6 6.6z\" fill=\"#2563EB\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-width=\"1.6\"></path></svg><b>Marina</b><em></em></span></span><span aria-hidden=\"true\" class=\"dp-cur dp-cur2\"><span><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M4 2.5l15.5 8.2-6.6 1.9-2.6 6.6z\" fill=\"#2563EB\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-width=\"1.6\"></path></svg><b>Caio</b><em></em></span></span></div>\n    <div aria-hidden=\"true\" class=\"dp-hook\"><p>O cliente pede para ver as suas obras.<br><em>Você manda o quê?</em></p></div>\n    <div class=\"dp-end\"><div><span class=\"lg2\">Dr.<span>Tasks</span></span><p>Feito por quem constrói, <em>para quem constrói.</em></p><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a></div></div></div></div>\n  <div aria-live=\"polite\" class=\"dp-cap\"><b></b><span></span><small>Tela real do sistema · dados de exemplo</small></div>\n <details class=\"site13-narration\"><summary>Ouvir a explicação e ler a transcrição</summary><p class=\"site13-audio-label\">Demonstração do sistema</p><audio aria-label=\"Narração da demonstração de telas\" controls=\"controls\" data-site13-audio=\"desktop\" data-site13-durations=\"[10.89,9.87,6.6,6.45,6.59,5.29]\" preload=\"none\" src=\"/v82-1222/vid/vitrine-de-obras-voz-ap.mp3\"></audio><p class=\"site13-transcript\">O cliente pede para ver as suas obras. Você manda o quê? Quem é você e como o cliente fala com você. Nome, profissão, região, WhatsApp e Instagram. Os blocos da página, ligados um a um. Números, serviços, antes e depois, depoimentos, equipe e perguntas. Um modelo pronto, para computador e celular. Cada modelo com as suas letras e cores. Você escolhe quais obras aparecem. As obras do sistema entram na página com as fotos. Um link para mandar ao cliente. Com mensagem pronta e código QR para cartão, placa e proposta. Dr. Tasks. Feito por quem constrói, para quem constrói.</p></details></div>\n \n \n</div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "vtx",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>A página pronta, como o seu cliente vê.</h2><p>No computador ela abre como um site. No celular, no formato de perfil, com as obras, os serviços e o botão para pedir orçamento.</p></div><figure class=\"vtx-d rv\"><div aria-hidden=\"true\" class=\"vtx-bar\"><i></i><i></i><i></i><span>obras.drtasks.com.br/marina-duarte</span></div><img alt=\"Página de portfólio aberta no computador: nome da arquiteta, frase principal, botão Pedir orçamento e a foto da obra em destaque\" decoding=\"async\" height=\"1071\" loading=\"lazy\" src=\"/v82/img/vit-c-desk.webp\" width=\"2000\"></figure><div class=\"vtx-a rv\" data-vtx=\"\"><div class=\"vtx-t\"><h3>O padrão, você escolhe.</h3><p>A mesma página em três dos modelos da Vitrine. Você troca de modelo e o conteúdo continua o mesmo.</p></div><div class=\"vtx-3\"><figure><div class=\"vtx-ph\"><div class=\"vtx-vp\"><img alt=\"Página de portfólio no celular no modelo Prancha, rolando do perfil até o pedido de orçamento\" data-y=\"0.0,6.945,30.083,36.976,43.297,67.266,77.242\" decoding=\"async\" height=\"7048\" loading=\"lazy\" src=\"/v82/img/vit-c-s-prancha.webp\" width=\"476\"></div></div><figcaption>Modelo Prancha</figcaption></figure><figure><div class=\"vtx-ph\"><div class=\"vtx-vp\"><img alt=\"Página de portfólio no celular no modelo Galeria, rolando do perfil até o pedido de orçamento\" data-y=\"0.0,7.15,31.214,38.78,46.009,62.527,73.954\" decoding=\"async\" height=\"6163\" loading=\"lazy\" src=\"/v82/img/vit-c-s-galeria.webp\" width=\"476\"></div></div><figcaption>Modelo Galeria</figcaption></figure><figure><div class=\"vtx-ph\"><div class=\"vtx-vp\"><img alt=\"Página de portfólio no celular no modelo Terracota, rolando do perfil até o pedido de orçamento\" data-y=\"0.0,7.15,31.214,38.78,46.009,62.527,73.954\" decoding=\"async\" height=\"6163\" loading=\"lazy\" src=\"/v82/img/vit-c-s-terracota.webp\" width=\"476\"></div></div><figcaption>Modelo Terracota</figcaption></figure><figure class=\"vtx-mf\"><div class=\"vtx-m\"><div class=\"vtx-mi\"><p class=\"vtx-m-t\"><b>+7</b><span>modelos para escolher</span></p><ul><li><img alt=\"\" decoding=\"async\" height=\"424\" loading=\"lazy\" src=\"/v82/img/vit-c-t-editorial.webp\" width=\"252\"><span>Editorial</span></li><li><img alt=\"\" decoding=\"async\" height=\"424\" loading=\"lazy\" src=\"/v82/img/vit-c-t-concreto.webp\" width=\"252\"><span>Concreto</span></li><li><img alt=\"\" decoding=\"async\" height=\"424\" loading=\"lazy\" src=\"/v82/img/vit-c-t-noite.webp\" width=\"252\"><span>Noite</span></li><li><img alt=\"\" decoding=\"async\" height=\"424\" loading=\"lazy\" src=\"/v82/img/vit-c-t-jardim.webp\" width=\"252\"><span>Jardim</span></li><li><img alt=\"\" decoding=\"async\" height=\"424\" loading=\"lazy\" src=\"/v82/img/vit-c-t-planta.webp\" width=\"252\"><span>Planta técnica</span></li><li><img alt=\"\" decoding=\"async\" height=\"424\" loading=\"lazy\" src=\"/v82/img/vit-c-t-horizonte.webp\" width=\"252\"><span>Horizonte</span></li><li><img alt=\"\" decoding=\"async\" height=\"424\" loading=\"lazy\" src=\"/v82/img/vit-c-t-mosaico.webp\" width=\"252\"><span>Mosaico</span></li></ul></div></div><figcaption>10 modelos no total</figcaption></figure></div><div class=\"vtx-s\"><ol><li><button aria-current=\"true\" class=\"on\" type=\"button\"><b>1</b>O perfil</button></li><li><button type=\"button\"><b>2</b>As obras</button></li><li><button type=\"button\"><b>3</b>Serviços</button></li><li><button type=\"button\"><b>4</b>Antes e depois</button></li><li><button type=\"button\"><b>5</b>Como funciona</button></li><li><button type=\"button\"><b>6</b>Depoimentos</button></li><li><button type=\"button\"><b>7</b>Pedido de orçamento</button></li></ol></div></div><p class=\"vtx-leg\">Página de exemplo do protótipo, com dados fictícios e fotos de banco de imagens.</p></div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "pn vb",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>O portfólio que nunca fica pronto</h2></div>\n <div class=\"pnx\"><div aria-hidden=\"true\" class=\"pnx-hd\"><span class=\"h\">Hoje</span><span></span><span class=\"c\">Com o Dr. Tasks</span></div><ol class=\"pnx-l\"><li><div class=\"pnx-a\"><i class=\"pnx-x\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M7 7l10 10M17 7L7 17\"></path></svg></i><div><small>Hoje</small><p>As fotos das obras ficam espalhadas no celular e no WhatsApp.</p></div></div><i class=\"pnx-ar\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12h13M13 6l6 6-6 6\"></path></svg></i><div class=\"pnx-b\"><i class=\"pnx-v\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg></i><div><small>Com o Dr. Tasks</small><b>Pronta sem fazer site</b><p>As obras entram na página com as fotos e a descrição.</p></div></div></li><li><div class=\"pnx-a\"><i class=\"pnx-x\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M7 7l10 10M17 7L7 17\"></path></svg></i><div><small>Hoje</small><p>Fazer um site custa caro e ninguém atualiza.</p></div></div><i class=\"pnx-ar\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12h13M13 6l6 6-6 6\"></path></svg></i><div class=\"pnx-b\"><i class=\"pnx-v\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg></i><div><small>Com o Dr. Tasks</small><b>Só as obras que você quer</b><p>Você escolhe um modelo pronto e publica. Para atualizar, é só ligar a obra nova.</p></div></div></li><li><div class=\"pnx-a\"><i class=\"pnx-x\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M7 7l10 10M17 7L7 17\"></path></svg></i><div><small>Hoje</small><p>O cliente pede referência e você manda foto solta.</p></div></div><i class=\"pnx-ar\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12h13M13 6l6 6-6 6\"></path></svg></i><div class=\"pnx-b\"><i class=\"pnx-v\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg></i><div><small>Com o Dr. Tasks</small><b>Um link só</b><p>Você manda um link só, com as obras, o contato e o pedido de orçamento.</p></div></div></li></ol></div>\n <div class=\"vq\"><h3>Para quem serve</h3><div class=\"vq-g\"><div><b>Arquiteto e engenheiro</b><span>mostra o que já fez sem montar apresentação.</span></div><div><b>Construtora</b><span>manda o link no lugar de foto solta.</span></div><div><b>Cliente</b><span>vê as obras e pede orçamento pela página.</span></div></div></div>\n <div class=\"c1\"><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a><span>Ao vivo, com quem usa o sistema numa construtora.</span></div></div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "kp",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>O que a Vitrine de Obras faz por você</h2><p>Uma página simples, só para mostrar o seu trabalho.</p></div>\n \n <div class=\"bl\"><article class=\"bk\"><div class=\"bk-t\"><h3>O seu perfil e o contato</h3><p>Nome, profissão, região e uma apresentação curta. O WhatsApp vira o botão principal da página.</p><ul><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Foto ou logotipo</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>WhatsApp, Instagram e e-mail</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Número escondido de robôs, se quiser</span></li></ul></div>\n   <div class=\"win\"><img alt=\"Tela real do perfil da Vitrine de Obras, com nome, profissão e contatos\" decoding=\"async\" height=\"1300\" loading=\"lazy\" src=\"/v82/img/vit-b-perfil.webp\" width=\"1700\"></div></article><article class=\"bk\"><div class=\"bk-t\"><h3>Um modelo pronto</h3><p>Você escolhe o visual da página entre os modelos. O mesmo modelo vale para o computador e para o celular.</p><ul><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Letras e cores de cada modelo</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Prévia no celular e no computador</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Troca de modelo sem refazer nada</span></li></ul></div>\n   <div class=\"win\"><img alt=\"Tela real de escolha do modelo da página, com seis modelos à vista\" decoding=\"async\" height=\"1320\" loading=\"lazy\" src=\"/v82/img/vit-b-modelo.webp\" width=\"1700\"></div></article><article class=\"bk\"><div class=\"bk-t\"><h3>As obras que você escolhe</h3><p>A lista mostra as obras do sistema e as criadas só para o portfólio. Você liga as que quer mostrar e arrasta para mudar a ordem.</p><ul><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Obra do sistema ou só do portfólio</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Fotos por obra</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Uma chave para pôr ou tirar da página</span></li></ul></div>\n   <div class=\"win\"><img alt=\"Tela real da lista de obras da vitrine, com a chave que põe cada obra na página\" decoding=\"async\" height=\"1360\" loading=\"lazy\" src=\"/v82/img/vit-b-obras.webp\" width=\"1728\"></div></article><article class=\"bk\"><div class=\"bk-t\"><h3>O link para compartilhar</h3><p>Com a página publicada, você copia o link, manda pelo WhatsApp ou põe na bio do Instagram.</p><ul><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Mensagem pronta para enviar</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Como o link aparece no WhatsApp</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>QR code para cartão, placa e proposta</span></li></ul></div>\n   <div class=\"win\"><img alt=\"Tela real de compartilhamento, com o link, a mensagem pronta e o QR code\" decoding=\"async\" height=\"1360\" loading=\"lazy\" src=\"/v82/img/vit-b-link.webp\" width=\"1700\"></div></article></div>\n <div class=\"vp\"><div><small>Em qual plano entra</small><p>O plano em que a Vitrine de Obras entra é definido na demonstração. O valor desse plano é apresentado na demonstração.</p></div><div class=\"vp-a\"><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a><a class=\"lk\" href=\"/planos\">Ver preços <svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a></div></div>\n</div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "lg-s",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>Ligado ao resto da obra</h2><p>A vitrine mostra o que você já toca no sistema.</p></div><div class=\"lg-g\"><a href=\"/funcionalidades/obras\"><b>Obras<svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></b><span>As obras que você mostra são tocadas aqui.</span></a><a href=\"/funcionalidades/orcamento\"><b>Orçamento da obra<svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></b><span>Depois do pedido do cliente, o orçamento é montado aqui.</span></a><a href=\"/funcionalidades/diario-de-obra\"><b>Diário de obra<svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></b><span>O dia a dia da obra, registrado com fotos.</span></a></div></div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "fq",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>Perguntas frequentes</h2></div><div class=\"fq-l\"><details><summary>A página funciona no celular?</summary><p>Sim. No celular ela abre no formato de perfil. No computador, abre como um site.</p></details><details><summary>Preciso saber fazer site?</summary><p>Não. Você preenche o perfil, escolhe um modelo e marca as obras. A página fica pronta para publicar.</p></details><details><summary>Posso escolher quais obras aparecem?</summary><p>Sim. Só aparecem as obras que você ligar na lista.</p></details><details><summary>Como o cliente fala comigo?</summary><p>Pelos botões da página: WhatsApp e pedido de orçamento.</p></details><details><summary>Em qual plano vem a Vitrine de Obras?</summary><p>O plano em que a Vitrine de Obras entra é definido na demonstração. Os planos estão na <a href=\"/planos\">página de preços</a>.</p></details><details><summary>Preciso trocar tudo de uma vez?</summary><p>Não. Depois da contratação, alguém da equipe do Dr. Tasks entra em contato para ajudar na implantação, na integração e no treinamento. Dá para começar pelas obras ativas e pela rotina que mais pesa.</p></details><details><summary>Como é a demonstração?</summary><p>É ao vivo, guiada por quem usa o sistema numa construtora. Você vê a tela funcionando e tira as dúvidas da sua operação.</p></details></div></div>"
+    },
+    {
+      "kind": "demo",
+      "html": "\n<span class=\"pill\"><b>Dr.</b><span>Tasks</span></span>\n<h2>Veja funcionando na sua operação.</h2>\n<ul><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Demonstração guiada, ao vivo</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Com quem usa o sistema numa construtora</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Tire as dúvidas da sua operação</span></li></ul>\n\n<p class=\"pv\">Feito dentro de uma construtora com mais de mil obras executadas.</p>\n"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "vn",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>Conheça a próxima ferramenta</h2><p>Cada uma tem a sua página, com as telas reais do sistema.</p></div>\n <div class=\"fl-g\"><a href=\"/funcionalidades/cronograma\"><b>Cronograma</b><small>Gantt, curva S e linha de base.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/fluxos\"><b><span class=\"fxn\">FluxOs</span></b><small>Estágios de todas as obras até a nota recebida.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/financeiro\"><b>Financeiro</b><small>Receitas, despesas e fluxo de caixa.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/compras\"><b>Compras</b><small>O que comprar, cotações e pedidos por obra.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/medicoes\"><b>Medições</b><small>Boletins de medição e saldo do contrato.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/tarefas\"><b>Tarefas</b><small>Quem faz o quê, e até quando.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a></div>\n <p class=\"vn-t\"><a class=\"lk\" href=\"/#modulos\">Ver todas as funcionalidades <svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a></p></div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "end",
+      "id": null,
+      "html": "<div class=\"wrap\"><h2>Feito por quem constrói, <em>para quem constrói.</em></h2></div>"
+    }
+  ],
+  "dpData": [
+    {
+      "cap": "Quem é você e como o cliente fala com você.",
+      "sub": "Nome, profissão, região, WhatsApp e Instagram.",
+      "dur": 7.4,
+      "beats": [
+        {
+          "t": 0,
+          "img": 0,
+          "cam": [
+            0,
+            44,
+            1010
+          ],
+          "cur": [
+            209,
+            82
+          ]
+        },
+        {
+          "t": 0,
+          "hook": 1
+        },
+        {
+          "t": 2.4,
+          "hook": 0
+        },
+        {
+          "t": 3.3,
+          "cam": [
+            56,
+            196,
+            860
+          ],
+          "cur": [
+            400,
+            330
+          ]
+        },
+        {
+          "t": 4.4,
+          "hl": [
+            76,
+            260,
+            819,
+            369
+          ]
+        },
+        {
+          "t": 4.8,
+          "note": [
+            84,
+            254,
+            "O que aparece no topo da página"
+          ],
+          "cam": [
+            56,
+            196,
+            860
+          ],
+          "fm": [
+            194,
+            254
+          ]
+        }
+      ]
+    },
+    {
+      "cap": "Os blocos da página, ligados um a um.",
+      "sub": "Números, serviços, antes e depois, depoimentos, equipe e perguntas.",
+      "dur": 5.0,
+      "beats": [
+        {
+          "t": 0,
+          "img": 1,
+          "cam": [
+            0,
+            44,
+            1010
+          ],
+          "cur": [
+            300,
+            82
+          ]
+        },
+        {
+          "t": 0.9,
+          "cam": [
+            56,
+            162,
+            880
+          ],
+          "cur": [
+            860,
+            290
+          ]
+        },
+        {
+          "t": 2.0,
+          "hl": [
+            76,
+            232,
+            819,
+            330
+          ]
+        },
+        {
+          "t": 2.4,
+          "note": [
+            84,
+            226,
+            "Ligue só o que fizer sentido"
+          ],
+          "cam": [
+            56,
+            162,
+            880
+          ],
+          "fm": [
+            194,
+            226
+          ]
+        }
+      ]
+    },
+    {
+      "cap": "Um modelo pronto, para computador e celular.",
+      "sub": "Cada modelo com as suas letras e cores.",
+      "dur": 6.6,
+      "beats": [
+        {
+          "t": 0,
+          "img": 2,
+          "cam": [
+            0,
+            44,
+            1010
+          ],
+          "cur": [
+            398,
+            82
+          ]
+        },
+        {
+          "t": 0.9,
+          "cam": [
+            56,
+            176,
+            880
+          ],
+          "cur": [
+            210,
+            400
+          ]
+        },
+        {
+          "t": 2.0,
+          "hl": [
+            88,
+            250,
+            262,
+            292
+          ],
+          "cam": [
+            56,
+            176,
+            880
+          ],
+          "fm": [
+            219.0,
+            396.0
+          ]
+        },
+        {
+          "t": 2.4,
+          "note": [
+            96,
+            244,
+            "Modelos prontos para escolher"
+          ]
+        },
+        {
+          "t": 3.8,
+          "img": 5,
+          "cam": [
+            70,
+            50,
+            1290
+          ],
+          "cur": [
+            700,
+            620
+          ],
+          "hl": null,
+          "note": null
+        },
+        {
+          "t": 4.6,
+          "note": [
+            760,
+            590,
+            "No computador, abre como um site"
+          ]
+        }
+      ]
+    },
+    {
+      "cap": "Você escolhe quais obras aparecem.",
+      "sub": "As obras do sistema entram na página com as fotos.",
+      "dur": 5.6,
+      "beats": [
+        {
+          "t": 0,
+          "img": 3,
+          "cam": [
+            0,
+            44,
+            1010
+          ],
+          "cur": [
+            484,
+            82
+          ]
+        },
+        {
+          "t": 0.9,
+          "cam": [
+            56,
+            160,
+            880
+          ],
+          "cur": [
+            180,
+            252
+          ]
+        },
+        {
+          "t": 1.9,
+          "hl": [
+            84,
+            228,
+            198,
+            28
+          ],
+          "cam": [
+            56,
+            160,
+            880
+          ],
+          "fm": [
+            183.0,
+            242.0
+          ]
+        },
+        {
+          "t": 2.3,
+          "note": [
+            92,
+            222,
+            "Traga uma obra que já está no sistema"
+          ]
+        },
+        {
+          "t": 3.6,
+          "hl": [
+            840,
+            326,
+            80,
+            492
+          ],
+          "cam": [
+            56,
+            160,
+            880
+          ],
+          "fm": [
+            880.0,
+            572.0
+          ]
+        },
+        {
+          "t": 4.0,
+          "note": [
+            700,
+            320,
+            "Liga e desliga cada obra",
+            "l"
+          ],
+          "cam": [
+            56,
+            160,
+            880
+          ],
+          "fm": [
+            810,
+            320
+          ]
+        }
+      ]
+    },
+    {
+      "cap": "Um link para mandar ao cliente.",
+      "sub": "Com mensagem pronta e QR code para cartão, placa e proposta.",
+      "dur": 6.0,
+      "beats": [
+        {
+          "t": 0,
+          "img": 4,
+          "cam": [
+            0,
+            44,
+            1010
+          ],
+          "cur": [
+            587,
+            82
+          ]
+        },
+        {
+          "t": 0.9,
+          "cam": [
+            56,
+            150,
+            880
+          ],
+          "cur": [
+            420,
+            290
+          ]
+        },
+        {
+          "t": 1.9,
+          "hl": [
+            76,
+            213,
+            499,
+            167
+          ],
+          "cam": [
+            56,
+            150,
+            880
+          ],
+          "fm": [
+            325.5,
+            296.5
+          ]
+        },
+        {
+          "t": 2.3,
+          "note": [
+            84,
+            207,
+            "O link da sua página"
+          ]
+        },
+        {
+          "t": 3.8,
+          "hl": [
+            587,
+            213,
+            308,
+            320
+          ],
+          "cam": [
+            56,
+            150,
+            880
+          ],
+          "fm": [
+            741.0,
+            373.0
+          ]
+        },
+        {
+          "t": 4.2,
+          "note": [
+            595,
+            207,
+            "QR code para cartão, placa e proposta"
+          ]
+        }
+      ]
+    },
+    {
+      "cap": "Feito por quem constrói, para quem constrói.",
+      "sub": "Veja funcionando numa demonstração.",
+      "dur": 3.4,
+      "beats": [
+        {
+          "t": 0,
+          "end": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,843 @@
+{
+  "version": "2026-12-22",
+  "pages": [
+    {
+      "reference": "404.html",
+      "route": null,
+      "state": "not-found",
+      "category": "institutional",
+      "title": "Página não encontrada | Dr. Tasks",
+      "description": "Esta página não existe. Volte ao início do Dr. Tasks ou veja as funcionalidades e os preços.",
+      "heading": "Esta página não existe.",
+      "newHeadings": [],
+      "summaryAudio": null
+    },
+    {
+      "reference": "acompanhamento-de-obra-para-arquitetos.html",
+      "route": "/blog/acompanhamento-de-obra-para-arquitetos",
+      "state": "existing",
+      "category": "article",
+      "title": "Acompanhamento de obra para arquitetos, sem viver no WhatsApp | Dr. Tasks",
+      "description": "Como o arquiteto acompanha a execução do seu projeto: escopo e RRT, roteiro de visita, relatório com fotos, pendências com prazo e um canal que não se perde.",
+      "heading": "Acompanhamento de obra para arquitetos: como fiscalizar seus projetos sem viver no WhatsApp",
+      "newHeadings": [],
+      "summaryAudio": "vid/acompanhamento-de-obra-para-arquitetos-pitch.mp3"
+    },
+    {
+      "reference": "blog.html",
+      "route": "/blog",
+      "state": "existing",
+      "category": "institutional",
+      "title": "Blog do Dr. Tasks: comparativos e guias de obra",
+      "description": "Comparativos com preço para escolher o sistema da construtora e guias práticos de diário, cronograma, medição e orçamento para engenheiros, arquitetos e estudantes.",
+      "heading": "Comparativos e guias para quem constrói",
+      "newHeadings": [],
+      "summaryAudio": "vid/blog-pitch.mp3"
+    },
+    {
+      "reference": "carreiras.html",
+      "route": "/carreiras",
+      "state": "existing",
+      "category": "institutional",
+      "title": "Carreiras | Dr. Tasks",
+      "description": "Trabalhe no Dr. Tasks, startup de inovação e soluções para o segmento de construção e manutenção. Veja as vagas e envie o seu currículo.",
+      "heading": "Carreiras no Dr. Tasks. Venha construir com a gente.",
+      "newHeadings": [
+        "Candidatura recebida."
+      ],
+      "summaryAudio": "vid/carreiras-pitch.mp3"
+    },
+    {
+      "reference": "como-gerenciar-varias-obras-ao-mesmo-tempo.html",
+      "route": "/blog/como-gerenciar-varias-obras-ao-mesmo-tempo",
+      "state": "existing",
+      "category": "article",
+      "title": "Como tocar várias obras ao mesmo tempo sem perder o controle | Dr. Tasks",
+      "description": "Um método para gerenciar várias obras ao mesmo tempo: lista única, estágios padronizados, dono e próxima ação, revisão semanal por exceção e poucos indicadores.",
+      "heading": "Como tocar várias obras ao mesmo tempo sem perder o controle",
+      "newHeadings": [],
+      "summaryAudio": "vid/como-gerenciar-varias-obras-ao-mesmo-tempo-pitch.mp3"
+    },
+    {
+      "reference": "como-ler-cronograma-fisico-financeiro.html",
+      "route": "/blog/como-ler-cronograma-fisico-financeiro",
+      "state": "existing",
+      "category": "article",
+      "title": "Como ler um cronograma físico-financeiro: guia para estudantes | Dr. Tasks",
+      "description": "Aprenda a ler um cronograma físico-financeiro: linhas, colunas, percentuais, desembolso, acumulado e curva S, com um exercício resolvido.",
+      "heading": "Como ler um cronograma físico-financeiro: guia para estudantes e recém-formados",
+      "newHeadings": [],
+      "summaryAudio": "vid/como-ler-cronograma-fisico-financeiro-pitch.mp3"
+    },
+    {
+      "reference": "compatibilizacao-de-projetos.html",
+      "route": "/blog/compatibilizacao-de-projetos",
+      "state": "existing",
+      "category": "article",
+      "title": "Compatibilização de projetos: o retrabalho que nasce no papel | Dr. Tasks",
+      "description": "O que é compatibilizar projetos, as interferências mais comuns entre arquitetura, estrutura e instalações, e um método para resolver antes da obra.",
+      "heading": "Compatibilização de projetos: o retrabalho que nasce no papel e explode na obra",
+      "newHeadings": [],
+      "summaryAudio": "vid/compatibilizacao-de-projetos-pitch.mp3"
+    },
+    {
+      "reference": "contratar.html",
+      "route": "/checkout",
+      "state": "existing",
+      "category": "institutional",
+      "title": "Contratar o plano Essencial | Dr. Tasks",
+      "description": "Contrate o plano Essencial do Dr. Tasks: escolha o período, inclua módulos extras e siga para o pagamento por Pix, cartão ou boleto.",
+      "heading": "Contrate o plano Essencial.",
+      "newHeadings": [],
+      "summaryAudio": "vid/contratar-pitch.mp3"
+    },
+    {
+      "reference": "cronograma-fisico-financeiro-curva-s.html",
+      "route": "/blog/cronograma-fisico-financeiro-curva-s",
+      "state": "existing",
+      "category": "article",
+      "title": "Cronograma físico-financeiro: como montar e ler a curva S | Dr. Tasks",
+      "description": "Como montar o cronograma físico-financeiro passo a passo, ler a curva S, comparar previsto e realizado e usar o cronograma na medição e no caixa.",
+      "heading": "Cronograma físico-financeiro sem mistério: como montar, ler a curva S e usar na medição",
+      "newHeadings": [],
+      "summaryAudio": "vid/cronograma-fisico-financeiro-curva-s-pitch.mp3"
+    },
+    {
+      "reference": "diario-de-obra-o-que-registrar.html",
+      "route": "/blog/diario-de-obra-o-que-registrar",
+      "state": "existing",
+      "category": "article",
+      "title": "Diário de obra completo: o que registrar todo dia | Dr. Tasks",
+      "description": "O guia prático do RDO: o que anotar em cada dia de obra, como escrever um registro que vale como prova e os erros que custam caro na medição.",
+      "heading": "Diário de obra completo: o que registrar todo dia e os erros que custam caro",
+      "newHeadings": [],
+      "summaryAudio": "vid/diario-de-obra-o-que-registrar-pitch.mp3"
+    },
+    {
+      "reference": "entrar.html",
+      "route": "/login",
+      "state": "existing",
+      "category": "institutional",
+      "title": "Entrar | Dr. Tasks",
+      "description": "Entrada do sistema Dr. Tasks.",
+      "heading": "Entre na sua conta",
+      "newHeadings": [],
+      "summaryAudio": null
+    },
+    {
+      "reference": "estagio-em-obra-o-que-observar.html",
+      "route": "/blog/estagio-em-obra-o-que-observar",
+      "state": "existing",
+      "category": "article",
+      "title": "Estágio em obra: o que observar, o que registrar e como se destacar | Dr. Tasks",
+      "description": "Guia do estágio em obra: o que observar em cada fase, como manter um caderno de campo, as perguntas certas, seus direitos pela Lei do Estágio e como se destacar.",
+      "heading": "Estágio em obra: o que observar, o que registrar e como se destacar",
+      "newHeadings": [],
+      "summaryAudio": "vid/estagio-em-obra-o-que-observar-pitch.mp3"
+    },
+    {
+      "reference": "func-agenda.html",
+      "route": "/funcionalidades/agenda",
+      "state": "existing",
+      "category": "functionality",
+      "title": "Agenda da construtora: reuniões, visitas e plano do dia | Dr. Tasks",
+      "description": "Agenda do Dr. Tasks: reuniões, visitas de obra e prazos de tarefas no mesmo calendário, com plano do dia e visão da equipe.",
+      "heading": "Saiba o que cabe no seu dia antes de ele começar.",
+      "newHeadings": [],
+      "summaryAudio": "vid/agenda-pitch.mp3"
+    },
+    {
+      "reference": "func-arquivos.html",
+      "route": "/funcionalidades/arquivos",
+      "state": "existing",
+      "category": "functionality",
+      "title": "Arquivos da obra e assinatura eletrônica de contratos | Dr. Tasks",
+      "description": "Arquivos no Dr. Tasks: pastas por obra, documentos que abrem na tela, pedido de assinatura eletrônica e acompanhamento de quem já assinou.",
+      "heading": "Mande o contrato para assinar sem sair do sistema.",
+      "newHeadings": [],
+      "summaryAudio": "vid/arquivos-pitch.mp3"
+    },
+    {
+      "reference": "func-chat.html",
+      "route": "/funcionalidades/chat",
+      "state": "existing",
+      "category": "functionality",
+      "title": "Chat da obra: conversas por obra, aprovação e tarefas | Dr. Tasks",
+      "description": "Chat do Dr. Tasks: o canal de mensagens da empresa para falar com a equipe, o empreiteiro, o fornecedor e o cliente. Convite por link, combinado com aceite por código e conversa exportada como prova.",
+      "heading": "A conversa da obra fica com a empresa, não no celular de cada um.",
+      "newHeadings": [
+        "A conversa da obra fica com a empresa, não no celular de cada um.",
+        "No computador de quem gerencia",
+        "A conversa que some junto com o celular",
+        "O prestador entra por um link",
+        "A conversa fica com a empresa",
+        "O combinado com aceite por código",
+        "A prova na hora em que você precisa"
+      ],
+      "summaryAudio": "vid/chat-pitch.mp3"
+    },
+    {
+      "reference": "func-compras.html",
+      "route": "/funcionalidades/compras",
+      "state": "existing",
+      "category": "functionality",
+      "title": "Compras e cotações de obra com mapa comparativo | Dr. Tasks",
+      "description": "Compras no Dr. Tasks: cotação por link para o fornecedor, mapa comparativo automático, menor preço por item, aprovação e ordem de compra.",
+      "heading": "Compare dez fornecedores sem montar planilha.",
+      "newHeadings": [],
+      "summaryAudio": "vid/compras-pitch.mp3"
+    },
+    {
+      "reference": "func-cronograma.html",
+      "route": "/funcionalidades/cronograma",
+      "state": "existing",
+      "category": "functionality",
+      "title": "Cronograma de obra: Gantt, curva S e linha de base | Dr. Tasks",
+      "description": "Cronograma de obra no Dr. Tasks: Gantt com caminho crítico, curva S, linha de base e comparação de versões.",
+      "heading": "Descubra o atraso no cronograma, não na entrega.",
+      "newHeadings": [],
+      "summaryAudio": "vid/cronograma-pitch.mp3"
+    },
+    {
+      "reference": "func-despesas.html",
+      "route": "/funcionalidades/despesas",
+      "state": "existing",
+      "category": "functionality",
+      "title": "Despesas da construtora: cada gasto ligado à obra ou ao escritório | Dr. Tasks",
+      "description": "Despesas no Dr. Tasks: cada lançamento ligado à obra, ao cliente ou ao escritório, com o total do mês, o que tem nota fiscal e o que falta classificar.",
+      "heading": "Saiba em que obra cada real foi gasto.",
+      "newHeadings": [],
+      "summaryAudio": "vid/despesas-pitch.mp3"
+    },
+    {
+      "reference": "func-diario-de-obra.html",
+      "route": "/funcionalidades/diario-de-obra",
+      "state": "existing",
+      "category": "functionality",
+      "title": "Diário de obra (RDO) e de serviço (RDS) pelo celular | Dr. Tasks",
+      "description": "Diário de obra (RDO) e relatório diário de serviço (RDS): pelo celular, com relato, clima, horas paradas e fotos, aprovado pelo escritório.",
+      "heading": "O que aconteceu na obra ontem? Está no diário.",
+      "newHeadings": [],
+      "summaryAudio": "vid/diario-de-obra-pitch.mp3"
+    },
+    {
+      "reference": "func-email.html",
+      "route": "/funcionalidades/email",
+      "state": "existing",
+      "category": "functionality",
+      "title": "E-mail integrado: cada conversa ligada ao cliente e à obra | Dr. Tasks",
+      "description": "E-mail no Dr. Tasks: caixa de entrada dentro do sistema, com cada conversa vinculada ao cliente e à obra, responsável definido e resumo do pedido.",
+      "heading": "O e-mail do cliente vira demanda com dono.",
+      "newHeadings": [],
+      "summaryAudio": "vid/email-pitch.mp3"
+    },
+    {
+      "reference": "func-financeiro.html",
+      "route": "/funcionalidades/financeiro",
+      "state": "existing",
+      "category": "functionality",
+      "title": "Financeiro da construtora: fluxo de caixa e conciliação bancária | Dr. Tasks",
+      "description": "Financeiro no Dr. Tasks: fluxo de caixa dia a dia, saldo projetado, conciliação bancária com sugestão e notas fiscais recebidas.",
+      "heading": "Saiba hoje se o caixa do mês que vem fecha.",
+      "newHeadings": [],
+      "summaryAudio": "vid/financeiro-pitch.mp3"
+    },
+    {
+      "reference": "func-fluxo-de-caixa.html",
+      "route": "/funcionalidades/fluxo-de-caixa",
+      "state": "existing",
+      "category": "functionality",
+      "title": "Fluxo de caixa da construtora: caixa de hoje e projeção de 90 dias | Dr. Tasks",
+      "description": "Fluxo de caixa no Dr. Tasks: caixa de hoje, entradas e saídas do mês, saldo projetado, caixa mínimo e projeção de 30, 60 e 90 dias, dia a dia.",
+      "heading": "Saiba hoje se o caixa aguenta os próximos 90 dias.",
+      "newHeadings": [],
+      "summaryAudio": "vid/fluxo-de-caixa-pitch.mp3"
+    },
+    {
+      "reference": "func-fluxos.html",
+      "route": "/funcionalidades/fluxos",
+      "state": "existing",
+      "category": "functionality",
+      "title": "FluxOs: todas as obras por estágio, até a nota recebida | Dr. Tasks",
+      "description": "FluxOs no Dr. Tasks: a tela que reúne estágio, contrato, financeiro, compras, tarefas e prazos de todas as obras, uma linha por obra.",
+      "heading": "Uma tela só com tudo o que o sistema sabe sobre cada obra.",
+      "newHeadings": [
+        "Uma tela só com tudo o que o sistema sabe sobre cada obra.",
+        "O que o FluxOs mostra"
+      ],
+      "summaryAudio": "vid/fluxos-pitch.mp3"
+    },
+    {
+      "reference": "func-fornecedores.html",
+      "route": "/funcionalidades/fornecedores",
+      "state": "existing",
+      "category": "functionality",
+      "title": "Gestão de Contratos e Fornecedores com Assinatura Eletrônica | Dr. Tasks",
+      "description": "Envie o contrato do empreiteiro para assinar por link, acompanhe até a assinatura e controle saldo, certidões e vencimentos — gestão de fornecedores já dentro do Dr. Tasks. Agende uma demonstração.",
+      "heading": "Envie o contrato do empreiteiro para assinar e acompanhe até a assinatura.",
+      "newHeadings": [],
+      "summaryAudio": "vid/fornecedores-pitch.mp3"
+    },
+    {
+      "reference": "func-gestao-de-tempo.html",
+      "route": "/funcionalidades/gestao-de-tempo",
+      "state": "existing",
+      "category": "functionality",
+      "title": "Gestão de tempo: horas por obra, por tarefa e por pessoa | Dr. Tasks",
+      "description": "Gestão de tempo do Dr. Tasks: meça o tempo que cada colaborador gasta em cada tarefa e em cada obra, com cronômetro, horas realizadas e previstas e relatório por pessoa.",
+      "heading": "Saiba quanto tempo cada colaborador gasta em cada tarefa e em cada obra.",
+      "newHeadings": [
+        "Saiba quanto tempo cada colaborador gasta em cada tarefa e em cada obra.",
+        "O tempo da equipe que ninguém mede",
+        "O tempo gasto em cada tarefa e em cada obra",
+        "Onde a equipe gastou as horas",
+        "O tempo de cada colaborador"
+      ],
+      "summaryAudio": "vid/gestao-de-tempo-pitch.mp3"
+    },
+    {
+      "reference": "func-help-desk.html",
+      "route": "/funcionalidades/help-desk",
+      "state": "existing",
+      "category": "functionality",
+      "title": "Help Desk e Central do Cliente para construtoras | Dr. Tasks",
+      "description": "Help desk do Dr. Tasks: o cliente abre o chamado pelo portal, o técnico atende pelo celular e você controla o prazo de cada contrato e a manutenção preventiva.",
+      "heading": "O seu cliente abre o chamado. Você atende no prazo do contrato.",
+      "newHeadings": [
+        "O seu cliente abre o chamado. Você atende no prazo do contrato."
+      ],
+      "summaryAudio": "vid/help-desk-pitch.mp3"
+    },
+    {
+      "reference": "func-medicoes.html",
+      "route": "/funcionalidades/medicoes",
+      "state": "existing",
+      "category": "functionality",
+      "title": "Medição de obra e boletim de medição | Dr. Tasks",
+      "description": "Medições no Dr. Tasks: boletim por item da planilha do contrato, quantidades puxadas dos RDO aprovados e prévia do boletim em PDF.",
+      "heading": "Meça o que foi feito e cobre sem atraso.",
+      "newHeadings": [],
+      "summaryAudio": "vid/medicoes-pitch.mp3"
+    },
+    {
+      "reference": "func-notas-fiscais.html",
+      "route": "/funcionalidades/notas-fiscais",
+      "state": "existing",
+      "category": "functionality",
+      "title": "Notas fiscais recebidas no CNPJ: NF-e, NFS-e e CT-e | Dr. Tasks",
+      "description": "Notas fiscais recebidas no Dr. Tasks: NF-e, NFS-e e CT-e emitidas contra o CNPJ, com sugestões para ligar a nota à despesa, despesas sem nota e boletos com alerta.",
+      "heading": "As notas emitidas contra o seu CNPJ, numa tela só.",
+      "newHeadings": [],
+      "summaryAudio": "vid/notas-fiscais-pitch.mp3"
+    },
+    {
+      "reference": "func-obras.html",
+      "route": "/funcionalidades/obras",
+      "state": "existing",
+      "category": "functionality",
+      "title": "Gestão de obras: etapa, prazo, custo e saúde de cada obra | Dr. Tasks",
+      "description": "Obras no Dr. Tasks: lista de todas as obras com etapa, situação e valor, nota de saúde e a ficha completa de cada obra.",
+      "heading": "Saiba como está cada obra sem ligar para ninguém.",
+      "newHeadings": [],
+      "summaryAudio": "vid/obras-pitch.mp3"
+    },
+    {
+      "reference": "func-orcamento.html",
+      "route": "/funcionalidades/orcamento",
+      "state": "existing",
+      "category": "functionality",
+      "title": "Orçamento de obra com base SINAPI, BDI e curva ABC | Dr. Tasks",
+      "description": "Orçamento de obra no Dr. Tasks: planilha com composições da base SINAPI, BDI, curva ABC e controle do custo real contra o orçado.",
+      "heading": "Orce com a base SINAPI. E saiba se a obra ainda dá lucro.",
+      "newHeadings": [],
+      "summaryAudio": "vid/orcamento-pitch.mp3"
+    },
+    {
+      "reference": "func-overhead.html",
+      "route": "/funcionalidades/overhead",
+      "state": "existing",
+      "category": "functionality",
+      "title": "Custos do escritório (overhead) da construtora, com teto anual | Dr. Tasks",
+      "description": "Custos do escritório (overhead) no Dr. Tasks: o total acumulado, a média mensal, o percentual sobre o faturamento e a comparação com o teto do ano.",
+      "heading": "Quanto custa manter o escritório aberto?",
+      "newHeadings": [],
+      "summaryAudio": "vid/overhead-pitch.mp3"
+    },
+    {
+      "reference": "func-prancheta.html",
+      "route": "/funcionalidades/prancheta",
+      "state": "existing",
+      "category": "functionality",
+      "title": "Prancheta: croqui e marcação sobre planta e foto da obra | Dr. Tasks",
+      "description": "Prancheta do Dr. Tasks: página infinita para croqui à mão, planejamento da semana e marcação sobre planta e sobre foto de vistoria, guardada dentro da obra.",
+      "heading": "Desenhe sobre a planta e a foto. Fica guardado na obra.",
+      "newHeadings": [],
+      "summaryAudio": "vid/prancheta-pitch.mp3"
+    },
+    {
+      "reference": "func-receitas.html",
+      "route": "/funcionalidades/receitas",
+      "state": "existing",
+      "category": "functionality",
+      "title": "Receitas da construtora: notas emitidas, recebimentos e cobrança | Dr. Tasks",
+      "description": "Receitas no Dr. Tasks: notas emitidas, o que já foi recebido, o que está em aberto e o que venceu, com cada nota ligada ao cliente e à obra.",
+      "heading": "Saiba quanto falta receber. E quem está atrasado.",
+      "newHeadings": [],
+      "summaryAudio": "vid/receitas-pitch.mp3"
+    },
+    {
+      "reference": "func-relatorios.html",
+      "route": "/funcionalidades/relatorios",
+      "state": "existing",
+      "category": "functionality",
+      "title": "Relatórios financeiros: DRE gerencial, margem por OS e tributos | Dr. Tasks",
+      "description": "Relatórios financeiros no Dr. Tasks: DRE gerencial, margem por OS, percentual de overhead, variação horizontal e consolidado por empresa, com filtro por cliente e obra.",
+      "heading": "A DRE da construtora sem montar planilha.",
+      "newHeadings": [],
+      "summaryAudio": "vid/relatorios-pitch.mp3"
+    },
+    {
+      "reference": "func-resultado-por-obra.html",
+      "route": "/funcionalidades/resultado-por-obra",
+      "state": "existing",
+      "category": "functionality",
+      "title": "Resultado por obra: receita, custo e margem de cada obra | Dr. Tasks",
+      "description": "Resultado por obra no Dr. Tasks: valor em contrato, receita, entrada líquida, custos e resultado depois do overhead, com a margem de cada mês.",
+      "heading": "Saiba quais obras dão lucro. E quais não.",
+      "newHeadings": [],
+      "summaryAudio": "vid/resultado-por-obra-pitch.mp3"
+    },
+    {
+      "reference": "func-solicitacoes-e-aprovacoes.html",
+      "route": "/funcionalidades/solicitacoes-e-aprovacoes",
+      "state": "existing",
+      "category": "functionality",
+      "title": "Solicitações de pagamento com aprovação por alçada | Dr. Tasks",
+      "description": "Solicitações e aprovações no Dr. Tasks: pedidos de pagamento com fornecedor, obra, valor e vencimento, aprovados por alçada antes da programação.",
+      "heading": "Nenhum pagamento sai sem aprovação.",
+      "newHeadings": [],
+      "summaryAudio": "vid/solicitacoes-e-aprovacoes-pitch.mp3"
+    },
+    {
+      "reference": "func-tarefas.html",
+      "route": "/funcionalidades/tarefas",
+      "state": "existing",
+      "category": "functionality",
+      "title": "Tarefas da obra com responsável e prazo | Dr. Tasks",
+      "description": "Tarefas no Dr. Tasks: quadro por situação, responsável e prazo de cada tarefa, avanço físico, custo e dependências.",
+      "heading": "Cada tarefa com dono e prazo. Sem cobrar no WhatsApp.",
+      "newHeadings": [],
+      "summaryAudio": "vid/tarefas-pitch.mp3"
+    },
+    {
+      "reference": "func-vitrine-de-obras.html",
+      "route": "/funcionalidades/vitrine-de-obras",
+      "state": "existing",
+      "category": "functionality",
+      "title": "Vitrine de Obras: portfólio de obras para mostrar ao cliente | Dr. Tasks",
+      "description": "Vitrine de Obras do Dr. Tasks: página de portfólio para arquitetos, engenheiros e construtoras mostrarem as obras, com modelos prontos, botão de WhatsApp e pedido de orçamento.",
+      "heading": "Suas obras numa página pronta para mostrar ao cliente.",
+      "newHeadings": [],
+      "summaryAudio": "vid/vitrine-de-obras-pitch.mp3"
+    },
+    {
+      "reference": "ia.html",
+      "route": "/ia",
+      "state": "existing",
+      "category": "institutional",
+      "title": "IA para construtoras: você opera a IA, a IA opera o sistema | Dr. Tasks",
+      "description": "Peça em português e a IA executa no Dr. Tasks: concilia o banco, emite nota fiscal, envia contrato para assinar, vincula e-mails às obras e abre cotação. Você confere na tela.",
+      "heading": "Você opera a IA. A IA opera o sistema.",
+      "newHeadings": [
+        "FluxOs"
+      ],
+      "summaryAudio": "vid/ia-pitch.mp3"
+    },
+    {
+      "reference": "index.html",
+      "route": "/",
+      "state": "existing",
+      "category": "institutional",
+      "title": "Sistema de gestão de obras para construtoras | Dr. Tasks",
+      "description": "Sistema de gestão de obras para construtoras: orçamento, cronograma, diário de obra, medições, compras e financeiro num só fluxo. Feito dentro de uma construtora.",
+      "heading": "Controle suas obras. Proteja sua margem. Acelere seus recebimentos.",
+      "newHeadings": [],
+      "summaryAudio": "vid/home-geral-3.mp3"
+    },
+    {
+      "reference": "materiais-gratuitos.html",
+      "route": "/materiais-gratuitos",
+      "state": "existing",
+      "category": "institutional",
+      "title": "Materiais gratuitos para construtoras · Central de Inteligência · Dr. Tasks",
+      "description": "Guias, planilhas, checklists, calculadoras, diagnósticos e kits gratuitos para construtoras: orçamento, medição, cronograma, fluxo de caixa, licitações e mais.",
+      "heading": "",
+      "newHeadings": [],
+      "summaryAudio": null
+    },
+    {
+      "reference": "medicao-de-obra-como-medir-e-conferir.html",
+      "route": "/blog/medicao-de-obra-como-medir-e-conferir",
+      "state": "existing",
+      "category": "article",
+      "title": "Medição de obra: como medir, conferir e não perder dinheiro | Dr. Tasks",
+      "description": "Como fazer a medição de obra item a item, montar a memória de cálculo, conferir com o fiscal antes do ateste e evitar as glosas que tiram dinheiro do mês.",
+      "heading": "Medição de obra: como medir, conferir e não perder dinheiro no ateste",
+      "newHeadings": [],
+      "summaryAudio": "vid/medicao-de-obra-como-medir-e-conferir-pitch.mp3"
+    },
+    {
+      "reference": "melhores-apps-apontamento-de-horas.html",
+      "route": "/blog/melhores-apps-apontamento-de-horas",
+      "state": "existing",
+      "category": "article",
+      "title": "Os 7 melhores apps de apontamento de horas em 2027 | Dr. Tasks",
+      "description": "Apps de apontamento de horas comparados: cronômetro, horas por tarefa e por obra, relatório por pessoa e preço por usuário. Veja qual serve para a sua equipe.",
+      "heading": "Os 7 melhores apps de apontamento de horas em 2027",
+      "newHeadings": [],
+      "summaryAudio": "vid/melhores-apps-apontamento-de-horas-pitch.mp3"
+    },
+    {
+      "reference": "melhores-apps-diario-de-obra-rdo.html",
+      "route": "/blog/melhores-apps-diario-de-obra-rdo",
+      "state": "existing",
+      "category": "article",
+      "title": "Os 10 melhores apps de diário de obra (RDO) em 2027 | Dr. Tasks",
+      "description": "Apps de RDO comparados: o que cada um registra, quanto custa e o que vem junto com o diário. Veja qual serve para a sua obra e faça a conta.",
+      "heading": "Os 10 melhores apps de diário de obra (RDO) em 2027",
+      "newHeadings": [],
+      "summaryAudio": "vid/melhores-apps-diario-de-obra-rdo-pitch.mp3"
+    },
+    {
+      "reference": "melhores-ferramentas-comunicacao-equipe-de-obra.html",
+      "route": "/blog/melhores-ferramentas-comunicacao-equipe-de-obra",
+      "state": "existing",
+      "category": "article",
+      "title": "As 7 melhores ferramentas de comunicação com a equipe de obra em 2027 | Dr. Tasks",
+      "description": "Ferramentas de comunicação para obra comparadas: chat, videochamada, empreiteiro de fora, registro do combinado e preço. Veja qual serve para a sua equipe.",
+      "heading": "As 7 melhores ferramentas de comunicação com a equipe de obra em 2027",
+      "newHeadings": [],
+      "summaryAudio": "vid/melhores-ferramentas-comunicacao-equipe-de-obra-pitch.mp3"
+    },
+    {
+      "reference": "melhores-ferramentas-gestao-de-tarefas-construtoras.html",
+      "route": "/blog/melhores-ferramentas-gestao-de-tarefas-construtoras",
+      "state": "existing",
+      "category": "article",
+      "title": "As 10 melhores ferramentas de gestão de tarefas para construtoras | Dr. Tasks",
+      "description": "Trello, Asana, ClickUp, monday.com, Runrun.it, Dr. Tasks e mais: preço por usuário e o que serve para obra. Faça a conta da sua equipe.",
+      "heading": "As 10 melhores ferramentas de gestão de tarefas para construtoras em 2027",
+      "newHeadings": [],
+      "summaryAudio": "vid/melhores-ferramentas-gestao-de-tarefas-construtoras-pitch.mp3"
+    },
+    {
+      "reference": "melhores-sistemas-compras-e-cotacao-construtoras.html",
+      "route": "/blog/melhores-sistemas-compras-e-cotacao-construtoras",
+      "state": "existing",
+      "category": "article",
+      "title": "Os 6 melhores sistemas de compras e cotação para construtoras em 2027 | Dr. Tasks",
+      "description": "Sistemas de compras e cotação para construtora comparados: mapa comparativo, fornecedores, aprovação, ordem de compra e preço. Veja qual serve para você.",
+      "heading": "Os 6 melhores sistemas de compras e cotação para construtoras em 2027",
+      "newHeadings": [],
+      "summaryAudio": "vid/melhores-sistemas-compras-e-cotacao-construtoras-pitch.mp3"
+    },
+    {
+      "reference": "melhores-sistemas-financeiros-para-construtoras.html",
+      "route": "/blog/melhores-sistemas-financeiros-para-construtoras",
+      "state": "existing",
+      "category": "article",
+      "title": "Os 7 melhores sistemas financeiros para construtoras em 2027 | Dr. Tasks",
+      "description": "Sistemas financeiros para construtora comparados: fluxo de caixa, conciliação, resultado por obra, preço e usuários. Veja qual serve para a sua empresa.",
+      "heading": "Os 7 melhores sistemas financeiros para construtoras em 2027",
+      "newHeadings": [],
+      "summaryAudio": "vid/melhores-sistemas-financeiros-para-construtoras-pitch.mp3"
+    },
+    {
+      "reference": "melhores-sistemas-gestao-de-documentos-de-obra.html",
+      "route": "/blog/melhores-sistemas-gestao-de-documentos-de-obra",
+      "state": "existing",
+      "category": "article",
+      "title": "Os 7 melhores sistemas de gestão de documentos de obra em 2027 | Dr. Tasks",
+      "description": "Sistemas de documentos de obra comparados: pastas por obra, projetos no canteiro, assinatura e preço por usuário. Faça a conta para a sua equipe.",
+      "heading": "Os 7 melhores sistemas de gestão de documentos de obra em 2027",
+      "newHeadings": [],
+      "summaryAudio": "vid/melhores-sistemas-gestao-de-documentos-de-obra-pitch.mp3"
+    },
+    {
+      "reference": "melhores-sistemas-help-desk-manutencao.html",
+      "route": "/blog/melhores-sistemas-help-desk-manutencao",
+      "state": "existing",
+      "category": "article",
+      "title": "Os 10 melhores sistemas de help desk para manutenção em 2027 | Dr. Tasks",
+      "description": "Help desk e chamados para manutenção predial comparados: portal do cliente, prazo por contrato, QR code, preventiva e preço. Veja qual serve para você.",
+      "heading": "Os 10 melhores sistemas de help desk para manutenção em 2027",
+      "newHeadings": [],
+      "summaryAudio": "vid/melhores-sistemas-help-desk-manutencao-pitch.mp3"
+    },
+    {
+      "reference": "melhores-softwares-cronograma-de-obra.html",
+      "route": "/blog/melhores-softwares-cronograma-de-obra",
+      "state": "existing",
+      "category": "article",
+      "title": "Os 7 melhores softwares de cronograma de obra (Gantt) em 2027 | Dr. Tasks",
+      "description": "Softwares de cronograma de obra comparados: Gantt, curva S, linha de base, preço por usuário e o que vem junto. Faça a conta para a sua equipe.",
+      "heading": "Os 7 melhores softwares de cronograma de obra (Gantt) em 2027",
+      "newHeadings": [],
+      "summaryAudio": "vid/melhores-softwares-cronograma-de-obra-pitch.mp3"
+    },
+    {
+      "reference": "melhores-softwares-medicao-de-obra.html",
+      "route": "/blog/melhores-softwares-medicao-de-obra",
+      "state": "existing",
+      "category": "article",
+      "title": "Os 7 melhores softwares de medição de obra em 2027 | Dr. Tasks",
+      "description": "Softwares de medição de obra comparados: boletim de medição, saldo do contrato, fiscal, preço e o que vem junto. Faça a conta para a sua equipe.",
+      "heading": "Os 7 melhores softwares de medição de obra em 2027",
+      "newHeadings": [],
+      "summaryAudio": "vid/melhores-softwares-medicao-de-obra-pitch.mp3"
+    },
+    {
+      "reference": "melhores-softwares-orcamento-de-obras.html",
+      "route": "/blog/melhores-softwares-orcamento-de-obras",
+      "state": "existing",
+      "category": "article",
+      "title": "Os 9 melhores softwares de orçamento de obras em 2027 | Dr. Tasks",
+      "description": "Softwares de orçamento de obras comparados: bases de preço, BDI, curva ABC, quanto custa e o que vem junto. Veja qual serve para a sua construtora.",
+      "heading": "Os 9 melhores softwares de orçamento de obras em 2027",
+      "newHeadings": [],
+      "summaryAudio": "vid/melhores-softwares-orcamento-de-obras-pitch.mp3"
+    },
+    {
+      "reference": "o-que-faz-engenheiro-de-obra.html",
+      "route": "/blog/o-que-faz-engenheiro-de-obra",
+      "state": "existing",
+      "category": "article",
+      "title": "O que o engenheiro de obra faz no dia a dia (e a faculdade não mostra) | Dr. Tasks",
+      "description": "Como é o dia de um engenheiro de obra, as funções que existem numa construtora e as habilidades que fazem diferença e quase não aparecem na faculdade.",
+      "heading": "O que o engenheiro de obra faz no dia a dia (e a faculdade não mostra)",
+      "newHeadings": [],
+      "summaryAudio": "vid/o-que-faz-engenheiro-de-obra-pitch.mp3"
+    },
+    {
+      "reference": "obrigado.html",
+      "route": "/obrigado",
+      "state": "existing",
+      "category": "institutional",
+      "title": "Recebemos o seu pedido | Dr. Tasks",
+      "description": "Confirmação de envio do formulário do Dr. Tasks e o que acontece em seguida.",
+      "heading": "Pedido recebido.",
+      "newHeadings": [],
+      "summaryAudio": null
+    },
+    {
+      "reference": "orcamento-para-cliente-de-arquitetura.html",
+      "route": "/blog/orcamento-para-cliente-de-arquitetura",
+      "state": "existing",
+      "category": "article",
+      "title": "Orçamento para o cliente de arquitetura sem perder o projeto | Dr. Tasks",
+      "description": "Como apresentar o custo da obra ao cliente em cada fase do projeto, do CUB ao orçamento executivo, e cortar custo sem descaracterizar o projeto.",
+      "heading": "Orçamento para o cliente de arquitetura: apresentar custo sem perder o projeto",
+      "newHeadings": [],
+      "summaryAudio": "vid/orcamento-para-cliente-de-arquitetura-pitch.mp3"
+    },
+    {
+      "reference": "orcamento-sinapi-levantamento-ao-bdi.html",
+      "route": "/blog/orcamento-sinapi-levantamento-ao-bdi",
+      "state": "existing",
+      "category": "article",
+      "title": "Orçamento com SINAPI: do levantamento ao BDI, explicado | Dr. Tasks",
+      "description": "Como fazer orçamento de obra com a base oficial SINAPI: levantamento de quantitativos, composições, desonerado ou não, administração local e o cálculo do BDI pelo TCU.",
+      "heading": "Orçamento com a base oficial de preços (SINAPI): do levantamento ao BDI explicado",
+      "newHeadings": [],
+      "summaryAudio": "vid/orcamento-sinapi-levantamento-ao-bdi-pitch.mp3"
+    },
+    {
+      "reference": "parceiros.html",
+      "route": "/parceiros",
+      "state": "existing",
+      "category": "institutional",
+      "title": "Programa de parceiros: até 30% por indicação | Dr. Tasks",
+      "description": "Indique o Dr. Tasks ou mostre o sistema em vídeo e receba até 30% da mensalidade de cada cliente indicado, por até seis mensalidades.",
+      "heading": "Indique o Dr. Tasks e receba até 30% por seis meses.",
+      "newHeadings": [
+        "Inscrição recebida."
+      ],
+      "summaryAudio": "vid/parceiros-pitch.mp3"
+    },
+    {
+      "reference": "planilha-de-orcamento-passo-a-passo.html",
+      "route": "/blog/planilha-de-orcamento-passo-a-passo",
+      "state": "existing",
+      "category": "article",
+      "title": "Planilha de orçamento de obra explicada passo a passo | Dr. Tasks",
+      "description": "Como funciona uma planilha de orçamento de obra: itens, unidades, quantidades, composição de custo unitário, BDI e curva ABC, com exemplos e os limites da planilha.",
+      "heading": "Planilha de orçamento explicada passo a passo — e onde ela para de dar conta",
+      "newHeadings": [],
+      "summaryAudio": "vid/planilha-de-orcamento-passo-a-passo-pitch.mp3"
+    },
+    {
+      "reference": "podcast.html",
+      "route": "/podcast",
+      "state": "existing",
+      "category": "institutional",
+      "title": "Podcast Dr. Tasks Entrevista: Engenharia sem filtro | Dr. Tasks",
+      "description": "Podcast do Dr. Tasks: personagens da construção civil conversam com a EVA, a inteligência artificial do Dr. Tasks, sobre gestão de obras, finanças, compras e tecnologia.",
+      "heading": "Engenharia sem filtro.",
+      "newHeadings": [],
+      "summaryAudio": null
+    },
+    {
+      "reference": "precos.html",
+      "route": "/planos",
+      "state": "existing",
+      "category": "institutional",
+      "title": "Preços e planos | Dr. Tasks, sistema de gestão de obras",
+      "description": "Planos do Dr. Tasks. Essencial: R$ 399 por mês no plano anual ou R$ 499 no mensal, com 12 usuários e obras ilimitadas.",
+      "heading": "Um valor por mês para a empresa inteira.",
+      "newHeadings": [],
+      "summaryAudio": "vid/precos-pitch.mp3"
+    },
+    {
+      "reference": "privacidade.html",
+      "route": "/privacidade",
+      "state": "existing",
+      "category": "institutional",
+      "title": "Política de Privacidade | Dr. Tasks",
+      "description": "Como o Dr. Tasks coleta, usa, guarda e protege os dados pessoais de quem visita o site, pede uma demonstração, contrata um plano ou se inscreve como parceiro.",
+      "heading": "Política de Privacidade",
+      "newHeadings": [],
+      "summaryAudio": null
+    },
+    {
+      "reference": "registro-de-obra-que-protege-o-arquiteto.html",
+      "route": "/blog/registro-de-obra-que-protege-o-arquiteto",
+      "state": "existing",
+      "category": "article",
+      "title": "O registro de obra que protege o arquiteto: diário e foto como prova | Dr. Tasks",
+      "description": "O que registrar durante a obra para proteger o arquiteto: escopo, versões do projeto, decisões e recusas do cliente, visitas e fotos que valem como prova.",
+      "heading": "O registro de obra que protege o arquiteto: diário e foto como prova, não burocracia",
+      "newHeadings": [],
+      "summaryAudio": "vid/registro-de-obra-que-protege-o-arquiteto-pitch.mp3"
+    },
+    {
+      "reference": "seg-construtoras.html",
+      "route": "/segmentos/construtoras",
+      "state": "existing",
+      "category": "segment",
+      "title": "Software para construtoras com várias obras | Dr. Tasks",
+      "description": "Dr. Tasks para construtoras: todas as obras numa tela, com etapa, prazo, custo e resultado de cada uma, do orçamento à entrega.",
+      "heading": "Várias obras ao mesmo tempo. Você sabe como está cada uma?",
+      "newHeadings": [],
+      "summaryAudio": "vid/seg-construtoras-pitch.mp3"
+    },
+    {
+      "reference": "seg-empreiteiras.html",
+      "route": "/segmentos/empreiteiras",
+      "state": "existing",
+      "category": "segment",
+      "title": "Sistema para empreiteiras: medição e cobrança | Dr. Tasks",
+      "description": "Dr. Tasks para empreiteiras: diário de obra pelo celular, medição por item da planilha e o que falta receber de cada serviço, sem planilha paralela.",
+      "heading": "Você executou. Já mediu e cobrou?",
+      "newHeadings": [],
+      "summaryAudio": "vid/seg-empreiteiras-pitch.mp3"
+    },
+    {
+      "reference": "seg-instalacoes-eletricas-e-hidraulicas.html",
+      "route": "/segmentos/instalacoes-eletricas-e-hidraulicas",
+      "state": "existing",
+      "category": "segment",
+      "title": "Sistema para instalações elétricas e hidráulicas | Dr. Tasks",
+      "description": "Dr. Tasks para instalações elétricas e hidráulicas: cotação de material por link, diário de obra pelo celular e as horas de cada ordem de serviço.",
+      "heading": "Equipe em campo e material por obra, sem perder o controle.",
+      "newHeadings": [],
+      "summaryAudio": "vid/seg-instalacoes-eletricas-e-hidraulicas-pitch.mp3"
+    },
+    {
+      "reference": "seg-manutencao-predial.html",
+      "route": "/segmentos/manutencao-predial",
+      "state": "existing",
+      "category": "segment",
+      "title": "Sistema para manutenção predial e chamados | Dr. Tasks",
+      "description": "Dr. Tasks para manutenção predial: fila de chamados com o prazo do contrato, portal do cliente, ordens de serviço por estágio e o que falta faturar.",
+      "heading": "Muitas ordens de serviço. Cada uma com prazo, custo e dono.",
+      "newHeadings": [],
+      "summaryAudio": "vid/seg-manutencao-predial-pitch.mp3"
+    },
+    {
+      "reference": "seg-obras-publicas-e-licitacoes.html",
+      "route": "/segmentos/obras-publicas-e-licitacoes",
+      "state": "existing",
+      "category": "segment",
+      "title": "Software de gestão de obras públicas e ordens de serviço | Dr. Tasks",
+      "description": "Gerencie obras públicas, ordens de serviço, orçamentos, medições e recebimentos com o Dr. Tasks. Criado por quem vive a construção civil.",
+      "heading": "Ganhar a licitação é só o começo. Executar, medir e receber é o que sustenta sua empresa.",
+      "newHeadings": [
+        "Ganhar a licitação é só o começo. Executar, medir e receber é o que sustenta sua empresa.",
+        "Sua empresa não perde dinheiro apenas no canteiro",
+        "Do orçamento ao dinheiro na conta",
+        "Saiba exatamente onde seu dinheiro está parado",
+        "Desenvolvido por quem conhece as obras públicas",
+        "Uma solução para diferentes empresas",
+        "Menos improviso. Mais controle.",
+        "Quanto custa organizar sua operação?",
+        "Sua empresa já sabe ganhar licitações. Agora precisa ter o mesmo controle sobre a execução e o recebimento."
+      ],
+      "summaryAudio": "vid/seg-obras-publicas-e-licitacoes-pitch.mp3"
+    },
+    {
+      "reference": "seg-prestadores-de-servicos.html",
+      "route": "/segmentos/prestadores-de-servicos",
+      "state": "existing",
+      "category": "segment",
+      "title": "Sistema para prestador de serviços da construção | Dr. Tasks",
+      "description": "Dr. Tasks para prestadores de serviços da construção: do pedido do cliente à nota recebida, com cada ordem de serviço no seu estágio e a cobrança à vista.",
+      "heading": "Do pedido do cliente ao recebimento, sem nada se perder no caminho.",
+      "newHeadings": [],
+      "summaryAudio": "vid/seg-prestadores-de-servicos-pitch.mp3"
+    },
+    {
+      "reference": "seg-reforma-e-retrofit.html",
+      "route": "/segmentos/reforma-e-retrofit",
+      "state": "existing",
+      "category": "segment",
+      "title": "Sistema para reforma e retrofit, sem planilha | Dr. Tasks",
+      "description": "Dr. Tasks para reforma e retrofit: cada obra no seu estágio, orçamento comparado com o que foi comprado e pendências marcadas sobre a foto.",
+      "heading": "Muitas obras curtas ao mesmo tempo, sem perder nenhuma de vista.",
+      "newHeadings": [],
+      "summaryAudio": "vid/seg-reforma-e-retrofit-pitch.mp3"
+    },
+    {
+      "reference": "sobre.html",
+      "route": "/sobre",
+      "state": "existing",
+      "category": "institutional",
+      "title": "Quem somos: a história do Dr. Tasks | Dr. Tasks",
+      "description": "O Dr. Tasks nasceu dentro de uma construtora com 15 anos de história e mais de mil obras, públicas e privadas. Conheça a história, a missão, a visão e os valores.",
+      "heading": "Não nasceu numa sala de tecnologia. Nasceu numa construtora.",
+      "newHeadings": [],
+      "summaryAudio": "vid/sobre-pitch.mp3"
+    },
+    {
+      "reference": "softwares-para-construtoras.html",
+      "route": "/blog/softwares-para-construtoras",
+      "state": "existing",
+      "category": "article",
+      "title": "Os 10 melhores softwares para construtoras em 2027 (com preços) | Dr. Tasks",
+      "description": "Dr. Tasks, Sienge, TOTVS, Obra Prima, Mais Controle, Vobi e mais: preço, usuários, obras e o que é cobrado à parte. Faça a conta da sua construtora.",
+      "heading": "Os 10 melhores softwares para construtoras em 2027, com preços",
+      "newHeadings": [],
+      "summaryAudio": "vid/softwares-para-construtoras-pitch.mp3"
+    },
+    {
+      "reference": "termos.html",
+      "route": "/termos",
+      "state": "existing",
+      "category": "institutional",
+      "title": "Termos de Uso | Dr. Tasks",
+      "description": "As regras de uso do site e do sistema Dr. Tasks: conta e usuários, planos e pagamento, dados lançados no sistema, uso da inteligência artificial, cancelamento e responsabilidades.",
+      "heading": "Termos de Uso",
+      "newHeadings": [],
+      "summaryAudio": null
+    }
+  ]
+}

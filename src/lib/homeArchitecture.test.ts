@@ -5,13 +5,11 @@ import fs from "node:fs";
 const pageSource = fs.readFileSync("src/app/page.tsx", "utf8");
 const narrative = fs.readFileSync("src/lib/homeCommercialNarrative.ts", "utf8");
 
-test("home is a short commercial composition instead of the legacy chapter stack", () => {
-  for (const component of ["ProductHero", "HomeModulesOverview", "OperationalEfficiencyStory", "OriginStory", "FinalCTA"]) {
-    assert.match(pageSource, new RegExp(`<${component}\\s*\\/>`));
-  }
-  for (const retired of ["TechnologyLogoLoop", "ModuleShowcase", "HomeNarrativeHero", "HomeCommercialJourney", "HomeModuleJourney", "HowItWorks", "Segments", "SocialProof", "FAQ"]) {
-    assert.doesNotMatch(pageSource, new RegExp(retired));
-  }
+test("SITE02 mounts the v82 homepage and shared SITE01 shell, not the legacy chapter stack", () => {
+  for (const component of ["HomeV82Content", "Footer"]) assert.match(pageSource, new RegExp(`<${component}\\s*\\/>`));
+  assert.match(pageSource, /<Header summary=\{pageSummary\("home"\)\}\s*\/>/);
+  assert.match(pageSource, /<HomeV82Experience/);
+  assert.doesNotMatch(pageSource, /<ProductHero|<HomeModulesOverview|<HomeModuleDetails|<HomeCommercialJourney/);
 });
 
 test("home commercial narrative keeps every published product deep link", () => {

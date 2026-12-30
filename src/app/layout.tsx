@@ -4,9 +4,14 @@ import "./site-shell.css";
 import "./home.css";
 import "./home-motion.css";
 import "./site-pages.css";
+import "./site-v82.css";
+import "./site20.css";
 import { site } from "@/lib/site";
 import { EvaCallWidget } from "@/components/eva/EvaCallWidget";
+import { Site13MediaCoordinator } from "@/components/Site13MediaCoordinator";
+import { CookieNotice } from "@/components/site19/CookieNotice";
 import { SiteReveal } from "@/components/SiteReveal";
+import { SiteV82Motion } from "@/components/motion/SiteV82Motion";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -16,6 +21,7 @@ export const metadata: Metadata = {
   },
   description: site.description,
   applicationName: "Dr. Tasks",
+  icons: { icon: "/v82/img/favicon.svg", apple: "/v82/img/apple-touch-icon.png" },
   keywords: ["gestão de ordens de serviço","gestão operacional por estágios","FluxOS","gestão de projetos","construção civil","manutenção","serviços técnicos","Dr. Tasks"],
   openGraph: {
     type: "website",
@@ -42,9 +48,13 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="pt-BR">
       <body>
+        <a className="site20-skip" data-site20-skip href="#v82-main">Ir para o conteúdo</a>
         {children}
+        <Site13MediaCoordinator />
         <SiteReveal />
+        <SiteV82Motion />
         <EvaCallWidget />
+        <CookieNotice />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       </body>
     </html>

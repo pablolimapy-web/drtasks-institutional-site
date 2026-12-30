@@ -1,4 +1,4 @@
-import { productPillars } from "./productArchitecture";
+import { productPillars } from "./productArchitecture.ts";
 
 export type ModuleShowcaseId = "fluxos" | "projects" | "finance" | "team" | "resources";
 

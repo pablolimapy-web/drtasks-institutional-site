@@ -1,0 +1,29 @@
+# SITE15 — comercial e acesso, sem CRM
+Base: SITE12 (com mídia importada e Janeiro) + SITE13 + FIX01. A etapa não exige SITE14 ou CRM e não altera os formulários de captação existentes. Se SITE14 já foi instalado, manter suas variáveis de envio desativadas até existir um destino autorizado; não excluir banco, arquivos ou leads.
+
+## Acesso
+`/login` conserva a divisão visual, a ilustração, a animação de grua, tema claro/escuro e pausa. Links encaminham ao app real; não existe recebimento de senha, OTP, 2FA, recuperação ou sessão pelo institucional. O servidor admite override opcional `DRTASKS_APP_AUTH_URL`, `DRTASKS_APP_LOGIN_PATH` e `DRTASKS_APP_RECOVERY_PATH`; caminhos devem ser relativos à base, sem barra inicial, query, fragmento, domínio ou traversal. Na falta de override preserva `NEXT_PUBLIC_APP_URL` e seu fallback anterior. Não confundir link válido com autenticação homologada: conferir rotas e fluxo real no app (login, recuperação, 2FA, bloqueios).
+
+## Contratação
+`/checkout` é um formulário React nativo com os mesmos blocos da referência. O catálogo em centavos inclui Essencial, oito módulos opcionais, até 99 usuários extras. A URL #m / #a inicial continua funcionando. O total anual exibe o equivalente mensal e o total em 12 meses; a cobrança exata depende de uma configuração explícita. Não há cupom, promoção automática, frete, cartão ou dado bancário coletado. O valor é recalculado no servidor; a versão de preço e do aceite precisam coincidir com a interface. Campos sensíveis ficam desabilitados antes da hidratação e quando não há canal configurado.
+
+### Modos
+- `off` (padrão): simulação sem cadastro ou pagamento.
+- `sandbox`: somente ambiente de desenvolvimento Next. Configure `SITE15_CHECKOUT_ENABLED=true`, `SITE15_CHECKOUT_MODE=sandbox`, chave da conta *Sandbox* em `SITE15_SANDBOX_API_KEY`, `SITE15_PUBLIC_ORIGIN` correspondente à origem da página (idealmente uma URL HTTPS alcançável para callback), e `SITE15_ANNUAL_BILLING=yearly`. Não insira dados reais. A API cria um checkout **de teste** no endpoint fixo https://api-sandbox.asaas.com/v3/checkouts; o Checkout Asaas recebe dados fictícios diretamente, sem enviá-los pelo institucional. O modo não autoriza ativação de clientes. A chave nunca vai ao browser.
+- `backend`: integração servidor-a-servidor autenticada com o serviço de cobrança que deverá ser implementado/confirmado no ERP. Não usa CRM nem cria banco paralelo. Por padrão fechada, inclusive depois do patch. O backend deve suportar durabilidade e webhooks conforme contrato abaixo. Escolha ambiente sandbox/production; em production as duas URLs têm de ser HTTPS. Após validar comercial/jurídico, habilite as chaves `SITE15_PRICE_APPROVED`, `SITE15_LEGAL_APPROVED`, `SITE15_BACKEND_WEBHOOK_READY`, `SITE15_APPROVED_OFFER_VERSION=essencial-v82-2026-12-22` e `SITE15_APPROVED_TERMS_VERSION=site15-2026-12-28`. As flags representam aprovações humanas e homologação real, não provas automáticas.
+- Periodicidade: `yearly` cobra 12 × equivalente mensal (por ano), `monthly-commitment` cobra mensalmente e informa compromisso de 12 meses. Não ativar o modo real sem confirmação das condições comerciais. Oferta/implantação não aprovadas permanecem simulação.
+
+### Contrato do backend do ERP (a implementar/validar antes de habilitar)
+POST na URL privada configurada, Authorization: Bearer, Idempotency-Key: UUID v4. Corpo JSON:
+- eventId; cart (plan essential, period m/a, extras IDs, extraUsers); quote (version, currency BRL, monthlyCents, chargeCents, cycle, termMonths, termCents, includedUsers e subtotais); company (nome, CNPJ validado, responsável, e-mail, telefone); consent true; termsVersion; environment; source institucional.
+- O backend deve autenticar, validar tudo novamente, verificar o catálogo comercial autorizado, persistir o pedido **antes** de acionar Asaas, guardar o checkout ID, e deduplicar UUID + impressão do conteúdo com unicidade transacional. Reenvio com mesma UUID e conteúdo retorna o mesmo checkout; conflito retorna 409. Timeout incerto deve ser conciliado com o provedor, nunca criar cobrança duplicada. Não aceitar preço enviado de um cliente como fonte de verdade.
+- Resposta positiva esperada: `{persisted:true,eventId,status:"awaiting_payment",provider:"asaas",environment,version,chargeCents,cycle,checkoutId,url}`. O checkout ID é UUID, a URL deve ser HTTPS no host exato do Asaas pelo ambiente e corresponder ao ID. Não devolver HTML, um 2xx genérico, nem status pago. O gateway confere todos esses campos e só então mostra o link.
+- Webhooks devem autenticar token Asaas próprio, deduplicar eventos, conciliar checkout/cobrança/assinatura e verificar valor/moeda/status por pedido. Confirmar pagamento e autorizar provisionamento apenas no backend que conhece a compra; tratar expiração, cancelamento, chargeback e assinaturas. Nenhuma chave de pagamento no cliente. `/checkout/retorno` é deliberadamente neutra, inclusive com query de sucesso.
+- Não há implementação do registro durável / webhook do ERP neste patch, pois seu endpoint e credenciais não foram fornecidos. A confirmação de pagamento e ativação real continuam bloqueadas. O Sandbox direto tem cache local limitado de 60 min por UUID, exclusivamente para testes, não durável entre processos/reinícios; não promover esse modo a produção.
+- Rate limit local no proxy institucional por janela global e, no backend, por CNPJ. Definir rate limit distribuído no proxy antes de expor a produção e limites também no ERP. Dados pessoais são enviados somente a backend configurado com aceite.
+
+### Referências técnicas
+- Asaas Checkout: https://docs.asaas.com/reference/criar-novo-checkout
+- Recorrência e callbacks: https://docs.asaas.com/docs/checkout-com-assinatura-recorrente
+- Sandbox: https://docs.asaas.com/docs/sandbox
+- CNPJ alfanumérico: https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/documentos-tecnicos/cnpj/manual-dv-cnpj.pdf

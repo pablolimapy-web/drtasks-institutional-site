@@ -1,0 +1,52 @@
+{
+  "lucro": {
+    "durationSeconds": 452.352,
+    "bytes": 2714304,
+    "sha256": "3b0083c49d485fe6c3b9b2e0338a2af0d7191d278326bfcad9295c90019d0d95"
+  },
+  "rdo": {
+    "durationSeconds": 323.376,
+    "bytes": 1940448,
+    "sha256": "c9f898a66054f2fc750bd936b8b3c9910c8871e12c34e0c27f0ea657e611527f"
+  },
+  "ia": {
+    "durationSeconds": 353.256,
+    "bytes": 2119728,
+    "sha256": "20530e5b7401ef9d2445dcea3ae4fd172462f88e63ce0de717d6e2eaa47f3de9"
+  },
+  "multiplas": {
+    "durationSeconds": 355.824,
+    "bytes": 2135136,
+    "sha256": "c64912cc49423a44ff9ed880f01254adadb314f649d569eee89f8e10c1089f5d"
+  },
+  "compras": {
+    "durationSeconds": 367.272,
+    "bytes": 2203824,
+    "sha256": "460108b03850d70f768ad672d1de4734f5b57a483c4777d3583ea28b99a80209"
+  },
+  "licitacoes": {
+    "durationSeconds": 370.848,
+    "bytes": 2225280,
+    "sha256": "9a4e8419126475e62ca42a70e82d8b0a0e9a76c21360e8bdd385ee4da5abdf71"
+  },
+  "medicao": {
+    "durationSeconds": 375.984,
+    "bytes": 2256096,
+    "sha256": "1f38861b3e83959fe359fac7e3fdf8f7f16b3440bb39812de1e58023f51962ad"
+  },
+  "orcamento": {
+    "durationSeconds": 388.704,
+    "bytes": 2332416,
+    "sha256": "646bb0b4d4cebf79ecce0a0316e1bcc576b4678105e034c908c75316c5808656"
+  },
+  "planejamento": {
+    "durationSeconds": 431.76,
+    "bytes": 2590752,
+    "sha256": "e4f3c02a400fe76d63329a8f67526a4a05d97b30787e6a1fc6b3bf4a17ae49a2"
+  },
+  "especial": {
+    "durationSeconds": 459.264,
+    "bytes": 2755776,
+    "sha256": "f451585427b586977ec9cc83115fcb42d75f7a98ac0a58e9f822b115c69c1fec"
+  }
+}

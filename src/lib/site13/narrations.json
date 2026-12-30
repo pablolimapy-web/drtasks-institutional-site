@@ -1,0 +1,172 @@
+{
+  "func-agenda": {
+    "src": "/v82-1222/vid/agenda-pitch.mp3",
+    "label": "Ouvir o que é esta ferramenta",
+    "transcript": "O que precisa caber no seu dia hoje? Reunião, visita de obra, prazo de tarefa: cada coisa anotada num lugar, e o dia não fecha. Na agenda, reunião, visita e prazo ficam na mesma lista, cada compromisso ligado à sua obra. O sistema mostra o que ainda cabe hoje; você confere e aprova. A tarefa com prazo vai para a agenda com um clique. E a agenda de todos aparece lado a lado, para marcar sem ligar para ninguém. Veja na demonstração. Dr. Tasks. Feito por quem constrói, para quem constrói."
+  },
+  "func-arquivos": {
+    "src": "/v82-1222/vid/arquivos-pitch.mp3",
+    "label": "Ouvir o que é esta ferramenta",
+    "transcript": "Certidão que vence no meio da licitação. Contrato que ninguém encontra quando o cliente pede. Documento de obra guardado no computador de quem saiu da empresa. No Dr. Tasks, os arquivos e as certidões ficam organizados por empresa, cliente e obra, guardados no sistema — não na máquina de ninguém. Cada certidão tem o vencimento acompanhado, e o sistema avisa antes de expirar. Precisou do documento? Busca pelo nome e abre na hora, de qualquer lugar. Documento perdido custa obra, custa contrato e custa credibilidade. Aqui, ele tem lugar e tem prazo vigiado. Veja na demonstração. Dr. Tasks. Feito por quem constrói, para quem constrói."
+  },
+  "func-chat": {
+    "src": "/v82-1222/vid/chat-pitch.mp3",
+    "label": "Ouvir o que é esta ferramenta",
+    "transcript": "O combinado ficou no celular de quem? Hoje, a obra é tocada pelo aplicativo de mensagens de cada um. O empreiteiro combina preço e prazo por mensagem. Aí o aparelho troca, o funcionário sai da empresa, a conversa some, e a empresa fica sem nada na mão. Este chat resolve isso. No primeiro contato, você convida o prestador, o fornecedor ou o cliente por um link. A partir dali, a conversa acontece no canal da empresa, num aplicativo tão simples quanto o que ele já usa. Texto, foto, áudio transcrito, pedido de nota fiscal, e combinado com valor e prazo, aceito por código. Nenhuma mensagem é apagada do servidor, e a conversa inteira pode ser exportada como prova. E, dentro da equipe, cada obra tem a sua conversa, com aprovação de pagamento e tarefa criada direto da mensagem. Veja na demonstração. Dr. Tasks. Feito por quem constrói, para quem constrói."
+  },
+  "func-compras": {
+    "src": "/v82-1222/vid/compras-pitch.mp3",
+    "label": "Ouvir o que é esta ferramenta",
+    "transcript": "Comprar material para a obra dá trabalho. Cada fornecedor manda o preço de um jeito, e montar o comparativo na planilha leva uma tarde. A ferramenta de compras e cotações resolve isso. Você escolhe os fornecedores, e cada um recebe um link por WhatsApp ou por e-mail para preencher a proposta, item por item, sem precisar de cadastro. As respostas viram um mapa comparativo, com os fornecedores lado a lado, o menor preço de cada item já marcado e a economia contra o orçamento calculada. Depois de aprovada, a cotação vira ordem de compra, e você acompanha a entrega, a nota fiscal e o pagamento. Assim, quem compra para de montar planilha, e quem aprova decide vendo os preços lado a lado. Dr. Tasks. Feito por quem constrói, para quem constrói."
+  },
+  "func-cronograma": {
+    "src": "/v82-1222/vid/cronograma-pitch.mp3",
+    "label": "Ouvir o que é esta ferramenta",
+    "transcript": "Toda obra começa no prazo. O atraso vai nascendo em silêncio, semana a semana, até virar multa e cliente cobrando. No Dr. Tasks, o cronograma compara o previsto com o realizado o tempo todo, com linha de base e curva de avanço da obra. Quando uma etapa começa a escorregar, você vê na hora — não no fim do mês, quando não há mais o que fazer. Dá para corrigir a rota com a obra andando: reforçar a equipe, antecipar a compra, renegociar o prazo com o cliente mostrando o gráfico. Atraso avisado cedo é problema administrado. Atraso descoberto tarde é prejuízo. Veja na demonstração. Dr. Tasks. Feito por quem constrói, para quem constrói."
+  },
+  "func-despesas": {
+    "src": "/v82-1222/vid/despesas-pitch.mp3",
+    "label": "Ouvir o que é esta ferramenta",
+    "transcript": "Para onde foi o dinheiro deste mês? Sem essa resposta, o custo do escritório se mistura com o custo da obra. Em despesas, você vê tudo o que saiu no mês, com e sem nota fiscal. Vê quanto foi para a obra e quanto foi para o escritório, e o que ainda falta classificar. E cada despesa mostra a sua origem: o histórico, a compra vinculada e a parcela. Veja na demonstração. Dr. Tasks. Feito por quem constrói, para quem constrói."
+  },
+  "func-diario-de-obra": {
+    "src": "/v82-1222/vid/diario-de-obra-pitch.mp3",
+    "label": "Ouvir o que é esta ferramenta",
+    "transcript": "O relatório diário de obra é a prova de tudo o que aconteceu no canteiro — e, na maioria das empresas, ele é um caderno que ninguém acha, ou um texto refeito de cabeça no fim do mês. No Dr. Tasks, o mestre preenche o relatório no celular, em minutos, com foto, equipe presente, clima e ocorrências do dia. O escritório vê na hora, o fiscal acompanha, e nada se perde. Choveu e parou a obra? Está registrado, com foto e data. Precisou provar um atraso ou um serviço extra dois anos depois? Está lá. Quem registra todo dia não discute de memória. Veja na demonstração. Dr. Tasks. Feito por quem constrói, para quem constrói."
+  },
+  "func-email": {
+    "src": "/v82-1222/vid/email-pitch.mp3",
+    "label": "Ouvir o que é esta ferramenta",
+    "transcript": "Quem ficou de responder aquele e-mail do cliente? Aqui, a caixa de entrada fica dentro do sistema, e cada conversa mostra a obra a que pertence. Você liga o e-mail ao cliente ou à obra, e ele passa a aparecer no histórico deles. O pedido chega lido e resumido, com cliente, local e prazo encontrados no texto. E cada e-mail tem dono: o sistema avisa quando ninguém abriu. Veja na demonstração. Dr. Tasks. Feito por quem constrói, para quem constrói."
+  },
+  "func-financeiro": {
+    "src": "/v82-1222/vid/financeiro-pitch.mp3",
+    "label": "Ouvir o que é esta ferramenta",
+    "transcript": "Boleto que vence sem ninguém ver, conta da obra misturada com conta do escritório, e o resultado do mês é sempre um chute. No Financeiro do Dr. Tasks, receitas e despesas são lançadas por obra, com contas a pagar e a receber organizadas por vencimento. A conciliação com o banco compara cada lançamento e indica o que combinou e o que ficou pendente. E o principal: o custo do escritório fica separado do custo da obra, num centro próprio — é assim que você descobre a margem real de cada obra, sem o escritório escondido dentro dela. Financeiro em dia não é burocracia: é saber, hoje, se a empresa está ganhando dinheiro. Veja na demonstração. Dr. Tasks. Feito por quem constrói, para quem constrói."
+  },
+  "func-fluxo-de-caixa": {
+    "src": "/v82-1222/vid/fluxo-de-caixa-pitch.mp3",
+    "label": "Ouvir o que é esta ferramenta",
+    "transcript": "O caixa aguenta o mês que vem? No fluxo de caixa, você vê o caixa de hoje e o movimento do mês, com as entradas e as saídas que já aconteceram. Vê o saldo projetado, o caixa mínimo, e o caixa em trinta, sessenta e noventa dias. E cada dia do mês mostra o que entra e o que sai, para você enxergar o dia apertado antes de ele chegar. Veja na demonstração. Dr. Tasks. Feito por quem constrói, para quem constrói."
+  },
+  "func-fluxos": {
+    "src": "/v82-1222/vid/fluxos-pitch.mp3",
+    "label": "Ouvir o que é esta ferramenta",
+    "transcript": "Para saber como está uma obra, quantas telas você abre hoje? O financeiro numa, o contrato em outra, as tarefas em outra, e o pagamento do empreiteiro você pergunta para alguém. O FluxOS, do Dr. Tasks, acaba com isso. Ele busca as informações de todas as ferramentas do sistema e organiza numa tela só, uma linha por obra: o estágio, o contrato, o que foi faturado, o que falta receber, as compras e os pagamentos, as tarefas e os prazos. Você bate o olho e sabe onde cada obra parou, e quanto dinheiro parou junto. Agende uma demonstração e veja as suas obras no FluxOS. Dr. Tasks. Feito por quem constrói, para quem constrói."
+  },
+  "func-fornecedores": {
+    "src": "/v82-1222/vid/fornecedores-pitch.mp3",
+    "label": "Ouvir o que é esta ferramenta",
+    "transcript": "Quanto você paga, hoje, só para mandar contrato para assinar? Pode parar de pagar. Aqui, a assinatura eletrônica já vem dentro do sistema, com validade jurídica: você envia o contrato, o empreiteiro assina pelo celular, e fica registrado quem assinou e quando. E isso é só o começo da gestão de terceiros. Toda a documentação do prestador num lugar só: contrato, aditivo e certidão, com aviso antes de vencer. E o financeiro de cada um: quanto foi contratado, quanto já foi pago, e quanto ainda falta. Chega de planilha de empreiteiro, e de plataforma separada de assinatura. Veja na demonstração. Dr. Tasks. Feito por quem constrói, para quem constrói."
+  },
+  "func-gestao-de-tempo": {
+    "src": "/v82-1222/vid/gestao-de-tempo-pitch.mp3",
+    "label": "Ouvir o que é esta ferramenta",
+    "transcript": "Quanto tempo cada colaborador gastou em cada tarefa? Se você não sabe, não sabe quanto a obra custou de verdade, nem quem está sobrecarregado e quem está parado. A gestão de tempo mede isso. Cada pessoa liga o cronômetro na tarefa em que está trabalhando, e o tempo fica registrado no nome dela, na tarefa e na obra. Você enxerga as horas de cada colaborador, dia a dia, o tempo gasto em cada tarefa, e quantas horas cada obra consumiu, ao lado do que estava previsto. É a medida real do trabalho da equipe, sem folha de horas preenchida de cabeça no fim do mês. Veja na demonstração. Dr. Tasks. Feito por quem constrói, para quem constrói."
+  },
+  "func-help-desk": {
+    "src": "/v82-1222/vid/help-desk-pitch.mp3",
+    "label": "Ouvir o que é esta ferramenta",
+    "transcript": "Como o seu cliente pede um serviço hoje? Por mensagem, por telefone, por e-mail. E o prazo do contrato, quem controla? Este help desk resolve isso. O cliente abre o chamado pelo portal dele. O chamado entra na fila com o prazo do contrato, vai para o técnico no celular, e você acompanha tudo: o que está no prazo, o que estourou, e a manutenção preventiva com data marcada. O técnico registra a chegada, as fotos de antes e depois, e colhe a assinatura de quem acompanhou. E tudo isso já faz parte do sistema, ligado à obra e ao financeiro, sem contratar outra plataforma de chamados. Veja na demonstração. Dr. Tasks. Feito por quem constrói, para quem constrói."
+  },
+  "func-medicoes": {
+    "src": "/v82-1222/vid/medicoes-pitch.mp3",
+    "label": "Ouvir o que é esta ferramenta",
+    "transcript": "Fim do mês chega e a medição vira correria: conferir o que foi executado, montar a planilha, calcular o percentual de cada item — e torcer para não ter medido a mais nem a menos. No Dr. Tasks, a medição nasce do que a obra executou, item por item, com o percentual acumulado sempre à vista. O documento sai pronto para o ateste e para o faturamento, sem redigitar nada. E como a medição conversa com o orçamento e com o cronograma, medir errado fica difícil: o sistema mostra o que já foi medido e o que ainda falta. Medição certa é dinheiro recebido no dia certo. Veja na demonstração. Dr. Tasks. Feito por quem constrói, para quem constrói."
+  },
+  "func-notas-fiscais": {
+    "src": "/v82-1222/vid/notas-fiscais-pitch.mp3",
+    "label": "Ouvir o que é esta ferramenta",
+    "transcript": "Quais notas foram emitidas contra a sua empresa? Em notas fiscais, você vê as notas do período e o que falta tratar, com o valor de cada grupo. Liga a nota à despesa com um clique, e enxerga as despesas que ficaram sem nota. E cada nota aparece com fornecedor, valor, vínculo e situação. Veja na demonstração. Dr. Tasks. Feito por quem constrói, para quem constrói."
+  },
+  "func-obras": {
+    "src": "/v82-1222/vid/obras-pitch.mp3",
+    "label": "Ouvir o que é esta ferramenta",
+    "transcript": "Contrato numa pasta, orçamento noutra, foto no celular de alguém, medição numa planilha que só uma pessoa entende. Quando alguém pergunta da obra, começa a caça. No Dr. Tasks, cada obra tem a sua página completa: cliente, contrato, orçamento, tarefas, relatórios, compras, financeiro e documentos — tudo ligado à mesma obra, a um clique de distância. Entrou um funcionário novo? Ele abre a obra e entende tudo, sem depender da memória de ninguém. A informação da obra deixa de morar na cabeça das pessoas e passa a morar na empresa. Veja na demonstração. Dr. Tasks. Feito por quem constrói, para quem constrói."
+  },
+  "func-orcamento": {
+    "src": "/v82-1222/vid/orcamento-pitch.mp3",
+    "label": "Ouvir o que é esta ferramenta",
+    "transcript": "Orçamento feito numa planilha, copiado de uma obra antiga, com preço vencido — e o erro só aparece quando a obra já está no vermelho. No Dr. Tasks, o orçamento nasce da base oficial de preços da construção, com as composições e o percentual de benefícios e despesas indiretas calculados. E ele não morre na proposta: vira a referência da obra inteira. Cada compra, cada medição e cada despesa são comparados com o que foi orçado, e o desvio aparece enquanto ainda dá tempo de corrigir. Orçamento bom não é o que ganha a obra: é o que protege a margem até o fim dela. Veja como funciona. Dr. Tasks. Feito por quem constrói, para quem constrói."
+  },
+  "func-overhead": {
+    "src": "/v82-1222/vid/overhead-pitch.mp3",
+    "label": "Ouvir o que é esta ferramenta",
+    "transcript": "Quanto do faturamento fica no escritório? O custo do escritório não aparece em nenhuma obra, mas sai de todas. Aqui, você vê esse custo e o peso dele no faturamento, com a média por mês. Vê o previsto no ano contra o teto, e o grupo que mais pesa. E acompanha a meta, a nota de saúde e o custo por contrato ativo. Veja na demonstração. Dr. Tasks. Feito por quem constrói, para quem constrói."
+  },
+  "func-prancheta": {
+    "src": "/v82-1222/vid/prancheta-pitch.mp3",
+    "label": "Ouvir o que é esta ferramenta",
+    "transcript": "Aquele croqui do canteiro ficou no caderno de quem? Na Prancheta, o planejamento da semana fica num quadro, com notas, gráfico e pendências na mesma página. Você faz o croqui à mão, direto na tela, com caneta, marca-texto e cotas. Marca sobre a planta e sobre a foto, e a vistoria fica registrada na imagem. Depois, apresenta na reunião em tela cheia e exporta em PDF. Veja na demonstração. Dr. Tasks. Feito por quem constrói, para quem constrói."
+  },
+  "func-receitas": {
+    "src": "/v82-1222/vid/receitas-pitch.mp3",
+    "label": "Ouvir o que é esta ferramenta",
+    "transcript": "Quanto a empresa ainda tem a receber? Em receitas, você vê o emitido e o recebido no período, com o prazo médio de recebimento. Vê o que está em aberto e o que venceu, com o maior atraso à vista. E cada nota aparece com o cliente e a obra, o contrato, o vencimento e a situação. Veja na demonstração. Dr. Tasks. Feito por quem constrói, para quem constrói."
+  },
+  "func-relatorios": {
+    "src": "/v82-1222/vid/relatorios-pitch.mp3",
+    "label": "Ouvir o que é esta ferramenta",
+    "transcript": "Relatório gerencial, na maioria das construtoras, é uma pessoa perdendo dois dias no fim do mês montando planilha de outras planilhas. No Dr. Tasks, os relatórios saem dos dados que a empresa já lançou no dia a dia: resultado da empresa, margem por obra, percentual do custo do escritório, comparativo entre períodos — com filtro por mês, cliente, obra e empresa. Nada de redigitar, nada de copiar e colar. O relatório deixa de ser um esforço mensal e vira uma consulta de um clique, a qualquer dia do mês. Decisão boa precisa de número atual, não de número do mês passado. Veja na demonstração. Dr. Tasks. Feito por quem constrói, para quem constrói."
+  },
+  "func-resultado-por-obra": {
+    "src": "/v82-1222/vid/resultado-por-obra-pitch.mp3",
+    "label": "Ouvir o que é esta ferramenta",
+    "transcript": "Pergunte a um dono de construtora qual obra deu lucro de verdade. A maioria responde pelo sentimento, porque o número exato ninguém tem: a receita entrou, a despesa se espalhou e o custo do escritório ninguém rateou. No Dr. Tasks, o resultado de cada obra é calculado com tudo dentro: o que faturou, o que custou e a parte do custo do escritório que cabe a ela. Você enxerga a margem real, obra por obra, enquanto ela está andando — não depois que acabou. Com esse número na mão, você precifica a próxima proposta sem repetir o erro da última. Veja na demonstração. Dr. Tasks. Feito por quem constrói, para quem constrói."
+  },
+  "func-solicitacoes-e-aprovacoes": {
+    "src": "/v82-1222/vid/solicitacoes-e-aprovacoes-pitch.mp3",
+    "label": "Ouvir o que é esta ferramenta",
+    "transcript": "Quem aprovou este pagamento? Em solicitações e aprovações, você vê os pedidos na fila e os que passaram do prazo, com o valor total. Cada pedido passa pelo gestor, pelo diretor e pela programação, e cada etapa mostra a sua quantidade. E cada pedido aparece com fornecedor, obra e valor, e com quem deve agir agora. Veja na demonstração. Dr. Tasks. Feito por quem constrói, para quem constrói."
+  },
+  "func-tarefas": {
+    "src": "/v82-1222/vid/tarefas-pitch.mp3",
+    "label": "Ouvir o que é esta ferramenta",
+    "transcript": "'Eu achei que era com você.' Serviço parado porque ninguém sabia que era o responsável, o prazo passou e ninguém cobrou. No Dr. Tasks, toda tarefa tem responsável, prazo e situação visível: aguardando material, impedida, em aprovação, concluída. Cada pessoa abre o dia sabendo o que é dela; quem coordena enxerga o que está travado e em quem travou, sem precisar cobrar um por um no telefone. E quando o prazo aperta, o sistema avisa antes de vencer. Tarefa sem dono é serviço que não anda. Aqui, toda tarefa tem dono. Veja na demonstração. Dr. Tasks. Feito por quem constrói, para quem constrói."
+  },
+  "func-vitrine-de-obras": {
+    "src": "/v82-1222/vid/vitrine-de-obras-pitch.mp3",
+    "label": "Ouvir o que é esta ferramenta",
+    "transcript": "O cliente pede para ver as suas obras. Você manda o quê? Com a Vitrine de Obras, você monta a sua página: quem é você e como o cliente fala com você. Liga os blocos que quiser: números, serviços, antes e depois, depoimentos, equipe e perguntas. Escolhe um modelo pronto, para computador e celular, e quais obras aparecem, com as fotos que já estão no sistema. E recebe um link para mandar ao cliente, com mensagem pronta e código para cartão, placa e proposta. Veja na demonstração. Dr. Tasks. Feito por quem constrói, para quem constrói."
+  },
+  "seg-construtoras": {
+    "src": "/v82-1222/vid/seg-construtoras-pitch.mp3",
+    "label": "Ouvir o resumo desta página",
+    "transcript": "Várias obras ao mesmo tempo — e, para saber como está cada uma, só ligando para o engenheiro. O atraso só aparece na data da entrega, e o lucro da obra só é conhecido quando ela acaba. No Dr. Tasks, todas as suas obras ficam numa tela só: etapa, situação, valor e a saúde de cada uma, sem pedir relatório para ninguém. O cronograma mostra o desvio em dias assim que ele nasce, contra a linha de base — não no dia da entrega. E o resultado de cada obra sai mês a mês, já descontado o custo do escritório. Você deixa de administrar por telefone e passa a administrar pela tela. Veja na demonstração. Dr. Tasks. Feito por quem constrói, para quem constrói."
+  },
+  "seg-empreiteiras": {
+    "src": "/v82-1222/vid/seg-empreiteiras-pitch.mp3",
+    "label": "Ouvir o resumo desta página",
+    "transcript": "Você executou. Já mediu e cobrou? Na empreiteira, o serviço é feito e não vira medição; o dia da obra fica em foto solta e mensagem; e ninguém sabe ao certo quanto falta receber. No Dr. Tasks, o que foi executado e ainda não foi medido fica à vista, para nenhum serviço ficar para trás. O encarregado registra o dia pelo celular, com as frentes de trabalho, as atividades e as fotos — a prova do que foi feito. E o que falta receber fica no topo: o total em aberto, o que vai vencer e o que já venceu. Serviço executado e medido é dinheiro no caixa. Serviço esquecido é lucro que ficou na obra. Veja na demonstração. Dr. Tasks. Feito por quem constrói, para quem constrói."
+  },
+  "seg-instalacoes-eletricas-e-hidraulicas": {
+    "src": "/v82-1222/vid/seg-instalacoes-eletricas-e-hidraulicas-pitch.mp3",
+    "label": "Ouvir o resumo desta página",
+    "transcript": "Quem instala sabe: a cotação vira uma troca de mensagens sem fim, você não sabe o que a equipe fez hoje em cada obra, e ninguém sabe quantas horas cada serviço consumiu. No Dr. Tasks, a cotação vai por link: cada fornecedor responde no próprio link, e o mapa comparativo marca o menor preço de cada item. O encarregado registra o dia pelo celular, com atividades e fotos — você enxerga o campo sem sair do escritório. E cada ordem de serviço mostra as horas gastas ao lado das horas previstas: serviço que estoura a hora aparece antes de estourar a margem. Veja na demonstração. Dr. Tasks. Feito por quem constrói, para quem constrói."
+  },
+  "seg-manutencao-predial": {
+    "src": "/v82-1222/vid/seg-manutencao-predial-pitch.mp3",
+    "label": "Ouvir o resumo desta página",
+    "transcript": "Na manutenção predial, o chamado chega por mensagem, ligação e e-mail — e se perde. O prazo do contrato estoura e ninguém avisa. E o serviço, depois de feito, fica sem faturar. No Dr. Tasks, todo chamado entra numa fila só, com número e com responsável. A fila mostra o prazo de cada chamado: quanto falta e quanto já passou, antes de virar multa e reclamação. E o que já foi executado e medido aparece somado no indicador de serviços a faturar, para nenhum atendimento ficar sem nota. Chamado com dono, prazo à vista e faturamento em dia: é assim que se renova contrato. Veja na demonstração. Dr. Tasks. Feito por quem constrói, para quem constrói."
+  },
+  "seg-obras-publicas-e-licitacoes": {
+    "src": "/v82-1222/vid/seg-obras-publicas-e-licitacoes-pitch.mp3",
+    "label": "Ouvir o resumo desta página",
+    "transcript": "Quem trabalha com obra pública conhece a rotina: a medição é montada em planilha, item por item, todo mês; a obra medida fica parada, sem nota e sem cobrança; e o documento do contrato está no e-mail de alguém. No Dr. Tasks, a medição é feita pela planilha do contrato, item por item, com o saldo calculado na hora. O fluxo mostra, obra por obra, o que já foi medido e ainda não virou nota — e o que já venceu sem receber. E cada obra guarda as suas pastas: contrato, empenho, medição, nota, diário e fotos, tudo no mesmo lugar. Do empenho à nota recebida, sem perder prazo nem documento. Veja na demonstração. Dr. Tasks. Feito por quem constrói, para quem constrói."
+  },
+  "seg-prestadores-de-servicos": {
+    "src": "/v82-1222/vid/seg-prestadores-de-servicos-pitch.mp3",
+    "label": "Ouvir o resumo desta página",
+    "transcript": "Para quem presta serviço na construção, a desorganização mora no caminho: o pedido do cliente chega por e-mail e fica sem dono; ninguém sabe em que pé está cada serviço; e o serviço é entregue, mas o pagamento não entra. No Dr. Tasks, o pedido vira ordem de serviço, com responsável, e anda por estágios — do pedido à nota recebida, com o valor ao lado de cada etapa. Você enxerga todos os serviços de uma vez, sem caçar conversa. E a cobrança mostra quem está atrasado: quantas notas venceram, o valor total e o maior atraso. Serviço entregue e cobrado é o que paga a equipe. Veja na demonstração. Dr. Tasks. Feito por quem constrói, para quem constrói."
+  },
+  "seg-reforma-e-retrofit": {
+    "src": "/v82-1222/vid/seg-reforma-e-retrofit-pitch.mp3",
+    "label": "Ouvir o resumo desta página",
+    "transcript": "Reforma é obra curta — e o problema é ter muitas ao mesmo tempo, sem perder nenhuma de vista. Cada uma com a sua planilha, nenhuma conversando com a outra; o orçamento sai às pressas e a margem some na compra. No Dr. Tasks, cada reforma aparece no seu estágio, com o valor ao lado, numa tela só. O que foi comprado aparece junto do que foi orçado, item por item — a margem você defende na compra, não descobre no fim. E a pendência deixa de ser áudio e foto solta: fica marcada sobre a foto ou sobre a planta, guardada dentro da obra. Reforma curta não aceita desorganização. Veja na demonstração. Dr. Tasks. Feito por quem constrói, para quem constrói."
+  },
+  "home": {
+    "src": "/v82-1222/vid/home-geral-3.mp3",
+    "label": "Ouvir o que é o Dr. Tasks",
+    "transcript": ""
+  }
+}

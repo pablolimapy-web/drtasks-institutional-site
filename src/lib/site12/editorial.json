@@ -1,0 +1,1150 @@
+{
+  "version": "2026-12-22",
+  "publication": "blog-materials-and-podcast",
+  "articles": [
+    {
+      "slug": "softwares-para-construtoras",
+      "reference": "softwares-para-construtoras.html",
+      "route": "/blog/softwares-para-construtoras",
+      "category": "comparativos",
+      "topic": "Gestão de obras",
+      "title": "Os 10 melhores softwares para construtoras em 2027",
+      "description": "Dez sistemas lado a lado, com preço de entrada, usuários, obras e o que é cobrado à parte. Com calculadora para a sua construtora.",
+      "reading": "8 min · Atualizado em 18/12/2026",
+      "poster": "img/blog-softwares-construtoras-og.jpg",
+      "previewVideo": "vid/blog-softwares-construtoras.8462219e.mp4"
+    },
+    {
+      "slug": "melhores-apps-diario-de-obra-rdo",
+      "reference": "melhores-apps-diario-de-obra-rdo.html",
+      "route": "/blog/melhores-apps-diario-de-obra-rdo",
+      "category": "comparativos",
+      "topic": "Diário de obra",
+      "title": "Os 10 melhores apps de diário de obra (RDO)",
+      "description": "O que cada app registra, quanto custa e se o diário fica solto ou ligado ao cronograma e à medição.",
+      "reading": "7 min · Atualizado em 18/12/2026",
+      "poster": "img/blog-diario-de-obra-og.jpg",
+      "previewVideo": "vid/blog-diario-de-obra.9358a597.mp4"
+    },
+    {
+      "slug": "melhores-sistemas-help-desk-manutencao",
+      "reference": "melhores-sistemas-help-desk-manutencao.html",
+      "route": "/blog/melhores-sistemas-help-desk-manutencao",
+      "category": "comparativos",
+      "topic": "Manutenção",
+      "title": "Os 10 melhores sistemas de help desk para manutenção",
+      "description": "Chamados, prazo por contrato, portal do cliente e preventiva: quem é cada sistema e para quem ele serve.",
+      "reading": "7 min · Atualizado em 18/12/2026",
+      "poster": "img/blog-help-desk-og.jpg",
+      "previewVideo": "vid/blog-help-desk.b3108cba.mp4"
+    },
+    {
+      "slug": "melhores-ferramentas-gestao-de-tarefas-construtoras",
+      "reference": "melhores-ferramentas-gestao-de-tarefas-construtoras.html",
+      "route": "/blog/melhores-ferramentas-gestao-de-tarefas-construtoras",
+      "category": "comparativos",
+      "topic": "Gestão de tarefas",
+      "title": "As 10 melhores ferramentas de gestão de tarefas para construtoras",
+      "description": "Trello, Asana, ClickUp, monday.com e outras: o preço da equipe inteira e o que cada uma resolve na obra.",
+      "reading": "8 min · Atualizado em 18/12/2026",
+      "poster": "img/blog-gestao-de-tarefas-og.jpg",
+      "previewVideo": "vid/blog-gestao-de-tarefas.e614556e.mp4"
+    },
+    {
+      "slug": "melhores-softwares-orcamento-de-obras",
+      "reference": "melhores-softwares-orcamento-de-obras.html",
+      "route": "/blog/melhores-softwares-orcamento-de-obras",
+      "category": "comparativos",
+      "topic": "Orçamento",
+      "title": "Os 9 melhores softwares de orçamento de obras",
+      "description": "Bases de preço, BDI e curva ABC: quanto custa cada um e se o orçamento segue com a obra até a medição.",
+      "reading": "7 min · Atualizado em 18/12/2026",
+      "poster": "img/blog-orcamento-de-obras-og.jpg",
+      "previewVideo": "vid/blog-orcamento-de-obras.05b03f4c.mp4"
+    },
+    {
+      "slug": "melhores-sistemas-financeiros-para-construtoras",
+      "reference": "melhores-sistemas-financeiros-para-construtoras.html",
+      "route": "/blog/melhores-sistemas-financeiros-para-construtoras",
+      "category": "comparativos",
+      "topic": "Financeiro",
+      "title": "Os 7 melhores sistemas financeiros para construtoras",
+      "description": "Fluxo de caixa, conciliação e resultado por obra: quem enxerga a margem de cada obra e quanto custa.",
+      "reading": "7 min · Atualizado em 18/12/2026",
+      "poster": "img/blog-financeiro-construtoras-og.jpg",
+      "previewVideo": "vid/blog-financeiro-construtoras.8f9ed116.mp4"
+    },
+    {
+      "slug": "melhores-softwares-cronograma-de-obra",
+      "reference": "melhores-softwares-cronograma-de-obra.html",
+      "route": "/blog/melhores-softwares-cronograma-de-obra",
+      "category": "comparativos",
+      "topic": "Cronograma",
+      "title": "Os 7 melhores softwares de cronograma de obra (Gantt)",
+      "description": "Gantt, curva S e linha de base: quem mostra o atraso cedo e quanto custa para a equipe inteira.",
+      "reading": "7 min · Atualizado em 18/12/2026",
+      "poster": "img/blog-cronograma-de-obra-og.jpg",
+      "previewVideo": "vid/blog-cronograma-de-obra.d04539b4.mp4"
+    },
+    {
+      "slug": "melhores-sistemas-compras-e-cotacao-construtoras",
+      "reference": "melhores-sistemas-compras-e-cotacao-construtoras.html",
+      "route": "/blog/melhores-sistemas-compras-e-cotacao-construtoras",
+      "category": "comparativos",
+      "topic": "Compras",
+      "title": "Os 6 melhores sistemas de compras e cotação para construtoras",
+      "description": "Como o fornecedor responde, quem monta o mapa comparativo e se a compra é acompanhada até o pagamento.",
+      "reading": "7 min · Atualizado em 18/12/2026",
+      "poster": "img/blog-compras-og.jpg",
+      "previewVideo": "vid/blog-compras.00cd003c.mp4"
+    },
+    {
+      "slug": "melhores-softwares-medicao-de-obra",
+      "reference": "melhores-softwares-medicao-de-obra.html",
+      "route": "/blog/melhores-softwares-medicao-de-obra",
+      "category": "comparativos",
+      "topic": "Medição",
+      "title": "Os 7 melhores softwares de medição de obra",
+      "description": "De onde vêm as quantidades, como sai o boletim e se a medição está no plano ou é paga à parte.",
+      "reading": "7 min · Atualizado em 18/12/2026",
+      "poster": "img/blog-medicao-de-obra-og.jpg",
+      "previewVideo": "vid/blog-medicao-de-obra.e35e293a.mp4"
+    },
+    {
+      "slug": "melhores-apps-apontamento-de-horas",
+      "reference": "melhores-apps-apontamento-de-horas.html",
+      "route": "/blog/melhores-apps-apontamento-de-horas",
+      "category": "comparativos",
+      "topic": "Apontamento de horas",
+      "title": "Os 7 melhores apps de apontamento de horas",
+      "description": "Cronômetro, horas por tarefa e por obra, relatório por pessoa e o preço por usuário.",
+      "reading": "6 min · Atualizado em 18/12/2026",
+      "poster": "img/blog-apontamento-de-horas-og.jpg",
+      "previewVideo": "vid/blog-apontamento-de-horas.36a70043.mp4"
+    },
+    {
+      "slug": "melhores-sistemas-gestao-de-documentos-de-obra",
+      "reference": "melhores-sistemas-gestao-de-documentos-de-obra.html",
+      "route": "/blog/melhores-sistemas-gestao-de-documentos-de-obra",
+      "category": "comparativos",
+      "topic": "Documentos",
+      "title": "Os 7 melhores sistemas de documentos de obra",
+      "description": "Pastas por obra, projetos no canteiro por QR code e o preço por usuário de cada um.",
+      "reading": "6 min · Atualizado em 18/12/2026",
+      "poster": "img/blog-documentos-og.jpg",
+      "previewVideo": "vid/blog-documentos.6b2b3222.mp4"
+    },
+    {
+      "slug": "melhores-ferramentas-comunicacao-equipe-de-obra",
+      "reference": "melhores-ferramentas-comunicacao-equipe-de-obra.html",
+      "route": "/blog/melhores-ferramentas-comunicacao-equipe-de-obra",
+      "category": "comparativos",
+      "topic": "Comunicação",
+      "title": "As 7 melhores ferramentas de comunicação com a equipe de obra",
+      "description": "Onde fica a conversa com o empreiteiro, se o combinado fica registrado e quanto custa.",
+      "reading": "6 min · Atualizado em 18/12/2026",
+      "poster": "img/blog-comunicacao-og.jpg",
+      "previewVideo": "vid/blog-comunicacao.11f09e11.mp4"
+    },
+    {
+      "slug": "diario-de-obra-o-que-registrar",
+      "reference": "diario-de-obra-o-que-registrar.html",
+      "route": "/blog/diario-de-obra-o-que-registrar",
+      "category": "engenheiros",
+      "topic": "Diário de obra",
+      "title": "Diário de obra completo: o que registrar todo dia e os erros que custam caro",
+      "description": "O guia prático do RDO: o que anotar em cada dia de obra, como escrever um registro que vale como prova e os erros que custam caro na medição.",
+      "reading": "9 min",
+      "poster": "img/guia-diario-de-obra-og.jpg",
+      "previewVideo": "vid/guia-diario-de-obra.7480b3dd.mp4"
+    },
+    {
+      "slug": "cronograma-fisico-financeiro-curva-s",
+      "reference": "cronograma-fisico-financeiro-curva-s.html",
+      "route": "/blog/cronograma-fisico-financeiro-curva-s",
+      "category": "engenheiros",
+      "topic": "Cronograma",
+      "title": "Cronograma físico-financeiro sem mistério: como montar, ler a curva S e usar na medição",
+      "description": "Como montar o cronograma físico-financeiro passo a passo, ler a curva S, comparar previsto e realizado e usar o cronograma na medição e no caixa.",
+      "reading": "10 min",
+      "poster": "img/guia-cronograma-og.jpg",
+      "previewVideo": "vid/guia-cronograma.7bdeab5d.mp4"
+    },
+    {
+      "slug": "medicao-de-obra-como-medir-e-conferir",
+      "reference": "medicao-de-obra-como-medir-e-conferir.html",
+      "route": "/blog/medicao-de-obra-como-medir-e-conferir",
+      "category": "engenheiros",
+      "topic": "Medição",
+      "title": "Medição de obra: como medir, conferir e não perder dinheiro no ateste",
+      "description": "Como fazer a medição de obra item a item, montar a memória de cálculo, conferir com o fiscal antes do ateste e evitar as glosas que tiram dinheiro do mês.",
+      "reading": "10 min",
+      "poster": "img/guia-medicao-og.jpg",
+      "previewVideo": "vid/guia-medicao.fceab130.mp4"
+    },
+    {
+      "slug": "orcamento-sinapi-levantamento-ao-bdi",
+      "reference": "orcamento-sinapi-levantamento-ao-bdi.html",
+      "route": "/blog/orcamento-sinapi-levantamento-ao-bdi",
+      "category": "engenheiros",
+      "topic": "Orçamento",
+      "title": "Orçamento com a base oficial de preços (SINAPI): do levantamento ao BDI explicado",
+      "description": "Como fazer orçamento de obra com a base oficial SINAPI: levantamento de quantitativos, composições, desonerado ou não, administração local e o cálculo do BDI pelo TCU.",
+      "reading": "12 min",
+      "poster": "img/guia-orcamento-sinapi-og.jpg",
+      "previewVideo": "vid/guia-orcamento-sinapi.54c441ed.mp4"
+    },
+    {
+      "slug": "como-gerenciar-varias-obras-ao-mesmo-tempo",
+      "reference": "como-gerenciar-varias-obras-ao-mesmo-tempo.html",
+      "route": "/blog/como-gerenciar-varias-obras-ao-mesmo-tempo",
+      "category": "engenheiros",
+      "topic": "Gestão de obras",
+      "title": "Como tocar várias obras ao mesmo tempo sem perder o controle",
+      "description": "Um método para gerenciar várias obras ao mesmo tempo: lista única, estágios padronizados, dono e próxima ação, revisão semanal por exceção e poucos indicadores.",
+      "reading": "9 min",
+      "poster": "img/guia-varias-obras-og.jpg",
+      "previewVideo": "vid/guia-varias-obras.6148b54e.mp4"
+    },
+    {
+      "slug": "compatibilizacao-de-projetos",
+      "reference": "compatibilizacao-de-projetos.html",
+      "route": "/blog/compatibilizacao-de-projetos",
+      "category": "arquitetos",
+      "topic": "Projetos",
+      "title": "Compatibilização de projetos: o retrabalho que nasce no papel e explode na obra",
+      "description": "O que é compatibilizar projetos, as interferências mais comuns entre arquitetura, estrutura e instalações, e um método para resolver antes da obra.",
+      "reading": "9 min",
+      "poster": "img/guia-compatibilizacao-og.jpg",
+      "previewVideo": "vid/guia-compatibilizacao.11502d60.mp4"
+    },
+    {
+      "slug": "acompanhamento-de-obra-para-arquitetos",
+      "reference": "acompanhamento-de-obra-para-arquitetos.html",
+      "route": "/blog/acompanhamento-de-obra-para-arquitetos",
+      "category": "arquitetos",
+      "topic": "Acompanhamento de obra",
+      "title": "Acompanhamento de obra para arquitetos: como fiscalizar seus projetos sem viver no WhatsApp",
+      "description": "Como o arquiteto acompanha a execução do seu projeto: escopo e RRT, roteiro de visita, relatório com fotos, pendências com prazo e um canal que não se perde.",
+      "reading": "9 min",
+      "poster": "img/guia-acompanhamento-og.jpg",
+      "previewVideo": "vid/guia-acompanhamento.214fccdd.mp4"
+    },
+    {
+      "slug": "orcamento-para-cliente-de-arquitetura",
+      "reference": "orcamento-para-cliente-de-arquitetura.html",
+      "route": "/blog/orcamento-para-cliente-de-arquitetura",
+      "category": "arquitetos",
+      "topic": "Orçamento",
+      "title": "Orçamento para o cliente de arquitetura: apresentar custo sem perder o projeto",
+      "description": "Como apresentar o custo da obra ao cliente em cada fase do projeto, do CUB ao orçamento executivo, e cortar custo sem descaracterizar o projeto.",
+      "reading": "9 min",
+      "poster": "img/guia-orcamento-cliente-og.jpg",
+      "previewVideo": "vid/guia-orcamento-cliente.e570c97e.mp4"
+    },
+    {
+      "slug": "registro-de-obra-que-protege-o-arquiteto",
+      "reference": "registro-de-obra-que-protege-o-arquiteto.html",
+      "route": "/blog/registro-de-obra-que-protege-o-arquiteto",
+      "category": "arquitetos",
+      "topic": "Registro de obra",
+      "title": "O registro de obra que protege o arquiteto: diário e foto como prova, não burocracia",
+      "description": "O que registrar durante a obra para proteger o arquiteto: escopo, versões do projeto, decisões e recusas do cliente, visitas e fotos que valem como prova.",
+      "reading": "8 min",
+      "poster": "img/guia-registro-de-obra-og.jpg",
+      "previewVideo": "vid/guia-registro-de-obra.78ee4744.mp4"
+    },
+    {
+      "slug": "o-que-faz-engenheiro-de-obra",
+      "reference": "o-que-faz-engenheiro-de-obra.html",
+      "route": "/blog/o-que-faz-engenheiro-de-obra",
+      "category": "estudantes",
+      "topic": "Carreira",
+      "title": "O que o engenheiro de obra faz no dia a dia (e a faculdade não mostra)",
+      "description": "Como é o dia de um engenheiro de obra, as funções que existem numa construtora e as habilidades que fazem diferença e quase não aparecem na faculdade.",
+      "reading": "8 min",
+      "poster": "img/guia-engenheiro-de-obra-og.jpg",
+      "previewVideo": "vid/guia-engenheiro-de-obra.5ced16f7.mp4"
+    },
+    {
+      "slug": "como-ler-cronograma-fisico-financeiro",
+      "reference": "como-ler-cronograma-fisico-financeiro.html",
+      "route": "/blog/como-ler-cronograma-fisico-financeiro",
+      "category": "estudantes",
+      "topic": "Cronograma",
+      "title": "Como ler um cronograma físico-financeiro: guia para estudantes e recém-formados",
+      "description": "Aprenda a ler um cronograma físico-financeiro: linhas, colunas, percentuais, desembolso, acumulado e curva S, com um exercício resolvido.",
+      "reading": "8 min",
+      "poster": "img/guia-ler-cronograma-og.jpg",
+      "previewVideo": "vid/guia-ler-cronograma.61af87bb.mp4"
+    },
+    {
+      "slug": "estagio-em-obra-o-que-observar",
+      "reference": "estagio-em-obra-o-que-observar.html",
+      "route": "/blog/estagio-em-obra-o-que-observar",
+      "category": "estudantes",
+      "topic": "Estágio",
+      "title": "Estágio em obra: o que observar, o que registrar e como se destacar",
+      "description": "Guia do estágio em obra: o que observar em cada fase, como manter um caderno de campo, as perguntas certas, seus direitos pela Lei do Estágio e como se destacar.",
+      "reading": "8 min",
+      "poster": "img/guia-estagio-og.jpg",
+      "previewVideo": "vid/guia-estagio.b74ac84d.mp4"
+    },
+    {
+      "slug": "planilha-de-orcamento-passo-a-passo",
+      "reference": "planilha-de-orcamento-passo-a-passo.html",
+      "route": "/blog/planilha-de-orcamento-passo-a-passo",
+      "category": "estudantes",
+      "topic": "Orçamento",
+      "title": "Planilha de orçamento explicada passo a passo — e onde ela para de dar conta",
+      "description": "Como funciona uma planilha de orçamento de obra: itens, unidades, quantidades, composição de custo unitário, BDI e curva ABC, com exemplos e os limites da planilha.",
+      "reading": "9 min",
+      "poster": "img/guia-planilha-orcamento-og.jpg",
+      "previewVideo": "vid/guia-planilha-orcamento.57b49605.mp4"
+    }
+  ],
+  "materials": [
+    {
+      "slug": "orcamento-de-obra",
+      "route": "/materiais-gratuitos/orcamento-de-obra",
+      "title": "Planilha de orçamento de obra explicada",
+      "category": "orcamentos",
+      "format": "guia",
+      "fileType": "PDF",
+      "cover": "img/capas/orcamento-de-obra.webp",
+      "related": [
+        "comparativo-cotacoes",
+        "cronograma-fisico-financeiro",
+        "dre-da-obra"
+      ],
+      "moduleLabel": "Orçamentos e base de preços",
+      "moduleReference": "func-orcamento.html",
+      "moduleText": "Você pode montar e revisar o orçamento numa planilha. O Dr. Tasks foi feito para que o orçamento, a base de preços, a compra e a medição usem os mesmos itens, sem redigitar."
+    },
+    {
+      "slug": "checklist-rdo",
+      "route": "/materiais-gratuitos/checklist-rdo",
+      "title": "Checklist do diário de obra (RDO)",
+      "category": "gestao",
+      "format": "checklist",
+      "fileType": "PDF imprimível e preenchível",
+      "cover": "img/capas/checklist-rdo.webp",
+      "related": [
+        "medicao-de-obra",
+        "cronograma-fisico-financeiro",
+        "varias-obras"
+      ],
+      "moduleLabel": "Diário de obra (RDO)",
+      "moduleReference": "func-diario-de-obra.html",
+      "moduleText": "Você pode fazer o diário no papel com este checklist. No Dr. Tasks, o RDO é preenchido pelo celular, com foto e localização, e o que foi registrado alimenta o cronograma e a medição."
+    },
+    {
+      "slug": "medicao-de-obra",
+      "route": "/materiais-gratuitos/medicao-de-obra",
+      "title": "Medição de obra sem perder dinheiro",
+      "category": "gestao",
+      "format": "guia",
+      "fileType": "PDF",
+      "cover": "img/capas/medicao-de-obra.webp",
+      "related": [
+        "checklist-rdo",
+        "cronograma-fisico-financeiro",
+        "dre-da-obra"
+      ],
+      "moduleLabel": "Medições",
+      "moduleReference": "func-medicoes.html",
+      "moduleText": "Você pode controlar medições numa planilha. No Dr. Tasks, a medição puxa o que foi registrado no diário, controla o saldo de cada item e segue para a nota fiscal sem redigitação."
+    },
+    {
+      "slug": "cronograma-fisico-financeiro",
+      "route": "/materiais-gratuitos/cronograma-fisico-financeiro",
+      "title": "Cronograma físico-financeiro sem mistério",
+      "category": "planejamento",
+      "format": "guia",
+      "fileType": "PDF",
+      "cover": "img/capas/cronograma-fisico-financeiro.webp",
+      "related": [
+        "medicao-de-obra",
+        "fluxo-de-caixa-construtora",
+        "varias-obras"
+      ],
+      "moduleLabel": "Cronograma",
+      "moduleReference": "func-cronograma.html",
+      "moduleText": "Você pode manter o cronograma numa planilha. No Dr. Tasks, o cronograma recebe o andamento do diário de obra e a curva S se atualiza com o que aconteceu no canteiro."
+    },
+    {
+      "slug": "comparativo-cotacoes",
+      "route": "/materiais-gratuitos/comparativo-cotacoes",
+      "title": "Comparativo de cotações de fornecedores",
+      "category": "orcamentos",
+      "format": "planilha",
+      "fileType": "XLSX (Excel)",
+      "cover": "img/capas/comparativo-cotacoes.webp",
+      "related": [
+        "orcamento-de-obra",
+        "fluxo-de-caixa-construtora",
+        "dre-da-obra"
+      ],
+      "moduleLabel": "Compras e cotações",
+      "moduleReference": "func-compras.html",
+      "moduleText": "Você pode comparar cotações nesta planilha. No Dr. Tasks, o fornecedor responde por um link, o mapa comparativo se monta sozinho e a compra aprovada segue para o pagamento com o registro de tudo."
+    },
+    {
+      "slug": "habilitacao-licitacao",
+      "route": "/materiais-gratuitos/habilitacao-licitacao",
+      "title": "Habilitação em dia: documentos para licitar",
+      "category": "licitacoes",
+      "format": "checklist",
+      "fileType": "PDF imprimível e preenchível",
+      "cover": "img/capas/habilitacao-licitacao.webp",
+      "related": [
+        "medicao-de-obra",
+        "ordem-de-servico",
+        "varias-obras"
+      ],
+      "moduleLabel": "Licitações e habilitação",
+      "moduleReference": "seg-obras-publicas-e-licitacoes.html",
+      "moduleText": "Você pode controlar a habilitação com este checklist. O módulo de Licitações do Dr. Tasks está em desenvolvimento. Hoje, o sistema já organiza obras públicas, contratos, medições e documentos da obra."
+    },
+    {
+      "slug": "fluxo-de-caixa-construtora",
+      "route": "/materiais-gratuitos/fluxo-de-caixa-construtora",
+      "title": "Fluxo de caixa da construtora",
+      "category": "financeiro",
+      "format": "planilha",
+      "fileType": "XLSX (Excel)",
+      "cover": "img/capas/fluxo-de-caixa-construtora.webp",
+      "related": [
+        "dre-da-obra",
+        "medicao-de-obra",
+        "comparativo-cotacoes"
+      ],
+      "moduleLabel": "Fluxo de caixa",
+      "moduleReference": "func-fluxo-de-caixa.html",
+      "moduleText": "Você pode controlar o caixa nesta planilha. No Dr. Tasks, o fluxo de caixa é montado com as medições, as compras e os pagamentos que já estão no sistema, por obra e por dia."
+    },
+    {
+      "slug": "varias-obras",
+      "route": "/materiais-gratuitos/varias-obras",
+      "title": "Como tocar várias obras ao mesmo tempo",
+      "category": "gestao",
+      "format": "guia",
+      "fileType": "PDF",
+      "cover": "img/capas/varias-obras.webp",
+      "related": [
+        "ordem-de-servico",
+        "checklist-rdo",
+        "cronograma-fisico-financeiro"
+      ],
+      "moduleLabel": "Obras e ordens de serviço",
+      "moduleReference": "func-obras.html",
+      "moduleText": "Você pode aplicar o método numa planilha. No Dr. Tasks, todas as obras ficam numa tela, com estágio, responsável, prazo e o dinheiro de cada uma."
+    },
+    {
+      "slug": "ordem-de-servico",
+      "route": "/materiais-gratuitos/ordem-de-servico",
+      "title": "Ordem de serviço comentada",
+      "category": "gestao",
+      "format": "modelo",
+      "fileType": "DOCX (Word) e PDF",
+      "cover": "img/capas/ordem-de-servico.webp",
+      "related": [
+        "varias-obras",
+        "checklist-rdo",
+        "medicao-de-obra"
+      ],
+      "moduleLabel": "FluxOs",
+      "moduleReference": "func-fluxos.html",
+      "moduleText": "Você pode usar este modelo em papel ou Word. No Dr. Tasks, cada ordem de serviço passa pelos estágios no FluxOs, do orçamento ao recebimento, com fotos, materiais e aceite registrados."
+    },
+    {
+      "slug": "dre-da-obra",
+      "route": "/materiais-gratuitos/dre-da-obra",
+      "title": "DRE da obra: faturamento não é lucro",
+      "category": "financeiro",
+      "format": "guia",
+      "fileType": "PDF",
+      "cover": "img/capas/dre-da-obra.webp",
+      "related": [
+        "fluxo-de-caixa-construtora",
+        "orcamento-de-obra",
+        "comparativo-cotacoes"
+      ],
+      "moduleLabel": "Resultado por obra e DRE gerencial",
+      "moduleReference": "func-resultado-por-obra.html",
+      "moduleText": "Você pode montar o resultado de cada obra numa planilha. No Dr. Tasks, receitas, despesas e rateio do escritório já estão ligados à obra, e o resultado aparece sem montar nada à parte."
+    },
+    {
+      "slug": "orcado-x-realizado",
+      "route": "/materiais-gratuitos/orcado-x-realizado",
+      "title": "Orçamento previsto x realizado",
+      "category": "financeiro",
+      "format": "planilha",
+      "fileType": "XLSX (Excel)",
+      "cover": "img/capas/orcado-x-realizado.webp",
+      "related": [
+        "dre-da-obra",
+        "medicoes-faturamento",
+        "orcamento-de-obra"
+      ],
+      "moduleLabel": "Resultado por obra e DRE gerencial",
+      "moduleReference": "func-resultado-por-obra.html",
+      "moduleText": "Você pode comparar orçado e realizado nesta planilha. No Dr. Tasks, cada compra e cada pagamento já nasce ligado à obra e à etapa, e o desvio aparece sem montar nada à parte."
+    },
+    {
+      "slug": "calculadora-bdi-planilha",
+      "route": "/materiais-gratuitos/calculadora-bdi-planilha",
+      "title": "Calculadora de BDI em Excel",
+      "category": "orcamentos",
+      "format": "planilha",
+      "fileType": "XLSX (Excel)",
+      "cover": "img/capas/calculadora-bdi-planilha.webp",
+      "related": [
+        "composicao-custos",
+        "orcamento-de-obra",
+        "orcado-x-realizado"
+      ],
+      "moduleLabel": "Orçamentos e base de preços",
+      "moduleReference": "func-orcamento.html",
+      "moduleText": "Você pode calcular o BDI nesta planilha. No Dr. Tasks, o BDI fica guardado no orçamento da obra e é aplicado igual em todos os itens."
+    },
+    {
+      "slug": "composicao-custos",
+      "route": "/materiais-gratuitos/composicao-custos",
+      "title": "Composição de custos unitários",
+      "category": "orcamentos",
+      "format": "planilha",
+      "fileType": "XLSX (Excel)",
+      "cover": "img/capas/composicao-custos.webp",
+      "related": [
+        "calculadora-bdi-planilha",
+        "orcamento-de-obra",
+        "produtividade-mao-de-obra"
+      ],
+      "moduleLabel": "Orçamentos e base de preços",
+      "moduleReference": "func-orcamento.html",
+      "moduleText": "Você pode montar composições nesta planilha. No Dr. Tasks, a base de preços e as composições ficam no sistema e alimentam orçamento, compra e medição."
+    },
+    {
+      "slug": "contratos-aditivos",
+      "route": "/materiais-gratuitos/contratos-aditivos",
+      "title": "Controle de contratos, aditivos e saldos",
+      "category": "licitacoes",
+      "format": "planilha",
+      "fileType": "XLSX (Excel)",
+      "cover": "img/capas/contratos-aditivos.webp",
+      "related": [
+        "medicoes-faturamento",
+        "medicao-de-obra",
+        "controle-licitacoes"
+      ],
+      "moduleLabel": "Medições",
+      "moduleReference": "func-medicoes.html",
+      "moduleText": "Você pode controlar contratos nesta planilha. No Dr. Tasks, cada medição abate o saldo do contrato automaticamente e o sistema avisa quando a vigência está acabando."
+    },
+    {
+      "slug": "empreiteiros-pagamentos",
+      "route": "/materiais-gratuitos/empreiteiros-pagamentos",
+      "title": "Controle de empreiteiros e pagamentos",
+      "category": "gestao",
+      "format": "planilha",
+      "fileType": "XLSX (Excel)",
+      "cover": "img/capas/empreiteiros-pagamentos.webp",
+      "related": [
+        "contratos-aditivos",
+        "medicoes-faturamento",
+        "comparativo-cotacoes"
+      ],
+      "moduleLabel": "Gestão de fornecedores",
+      "moduleReference": "func-fornecedores.html",
+      "moduleText": "Você pode controlar empreiteiros nesta planilha. No Dr. Tasks, o contrato do empreiteiro é assinado no próprio sistema e cada pagamento fica ligado à obra e à medição."
+    },
+    {
+      "slug": "relatorio-fotografico",
+      "route": "/materiais-gratuitos/relatorio-fotografico",
+      "title": "Relatório fotográfico de obra",
+      "category": "gestao",
+      "format": "modelo",
+      "fileType": "DOCX (Word) e PDF",
+      "cover": "img/capas/relatorio-fotografico.webp",
+      "related": [
+        "checklist-rdo",
+        "medicao-de-obra",
+        "pendencias-nao-conformidades"
+      ],
+      "moduleLabel": "Diário de obra (RDO)",
+      "moduleReference": "func-diario-de-obra.html",
+      "moduleText": "Você pode montar o relatório neste modelo. No Dr. Tasks, as fotos do diário já entram com data e local, e o relatório sai do sistema."
+    },
+    {
+      "slug": "medicoes-faturamento",
+      "route": "/materiais-gratuitos/medicoes-faturamento",
+      "title": "Controle de medições e faturamento",
+      "category": "financeiro",
+      "format": "planilha",
+      "fileType": "XLSX (Excel)",
+      "cover": "img/capas/medicoes-faturamento.webp",
+      "related": [
+        "medicao-de-obra",
+        "contratos-aditivos",
+        "fluxo-de-caixa-construtora"
+      ],
+      "moduleLabel": "Medições",
+      "moduleReference": "func-medicoes.html",
+      "moduleText": "Você pode acompanhar medições nesta planilha. No Dr. Tasks, a medição vira nota fiscal e conta a receber sem redigitação, e o sistema mostra o que está parado."
+    },
+    {
+      "slug": "vencimento-certidoes",
+      "route": "/materiais-gratuitos/vencimento-certidoes",
+      "title": "Controle de vencimento de certidões",
+      "category": "licitacoes",
+      "format": "planilha",
+      "fileType": "XLSX (Excel)",
+      "cover": "img/capas/vencimento-certidoes.webp",
+      "related": [
+        "habilitacao-licitacao",
+        "controle-licitacoes",
+        "contratos-aditivos"
+      ],
+      "moduleLabel": "Licitações e habilitação",
+      "moduleReference": "seg-obras-publicas-e-licitacoes.html",
+      "moduleText": "Você pode controlar certidões nesta planilha. O módulo de Licitações do Dr. Tasks está em desenvolvimento. Hoje, o sistema já organiza obras públicas, contratos, medições e documentos da obra."
+    },
+    {
+      "slug": "controle-licitacoes",
+      "route": "/materiais-gratuitos/controle-licitacoes",
+      "title": "Controle de licitações e resultados",
+      "category": "licitacoes",
+      "format": "planilha",
+      "fileType": "XLSX (Excel) com painel",
+      "cover": "img/capas/controle-licitacoes.webp",
+      "related": [
+        "vencimento-certidoes",
+        "habilitacao-licitacao",
+        "contratos-aditivos"
+      ],
+      "moduleLabel": "Licitações e habilitação",
+      "moduleReference": "seg-obras-publicas-e-licitacoes.html",
+      "moduleText": "Você pode acompanhar licitações nesta planilha. O módulo de Licitações do Dr. Tasks está em desenvolvimento. Hoje, o sistema já organiza obras públicas, contratos, medições e documentos da obra."
+    },
+    {
+      "slug": "planejamento-semanal",
+      "route": "/materiais-gratuitos/planejamento-semanal",
+      "title": "Planejamento semanal de obras",
+      "category": "planejamento",
+      "format": "planilha",
+      "fileType": "XLSX (Excel)",
+      "cover": "img/capas/planejamento-semanal.webp",
+      "related": [
+        "cronograma-fisico-financeiro",
+        "checklist-rdo",
+        "produtividade-mao-de-obra"
+      ],
+      "moduleLabel": "Tarefas",
+      "moduleReference": "func-tarefas.html",
+      "moduleText": "Você pode planejar a semana nesta planilha. No Dr. Tasks, o plano vira tarefas com responsável e prazo, e o andamento chega pelo diário de obra."
+    },
+    {
+      "slug": "produtividade-mao-de-obra",
+      "route": "/materiais-gratuitos/produtividade-mao-de-obra",
+      "title": "Controle de produtividade da mão de obra",
+      "category": "gestao",
+      "format": "planilha",
+      "fileType": "XLSX (Excel)",
+      "cover": "img/capas/produtividade-mao-de-obra.webp",
+      "related": [
+        "composicao-custos",
+        "planejamento-semanal",
+        "orcado-x-realizado"
+      ],
+      "moduleLabel": "Gestão de tempo",
+      "moduleReference": "func-gestao-de-tempo.html",
+      "moduleText": "Você pode medir a produtividade nesta planilha. No Dr. Tasks, as horas são apontadas nas tarefas e cruzadas com o que o diário registrou."
+    },
+    {
+      "slug": "mobilizacao-inicio-obra",
+      "route": "/materiais-gratuitos/mobilizacao-inicio-obra",
+      "title": "Checklist de mobilização e início de obra",
+      "category": "gestao",
+      "format": "checklist",
+      "fileType": "PDF imprimível e preenchível",
+      "cover": "img/capas/mobilizacao-inicio-obra.webp",
+      "related": [
+        "checklist-rdo",
+        "planejamento-semanal",
+        "contratos-aditivos"
+      ],
+      "moduleLabel": "Obras e ordens de serviço",
+      "moduleReference": "func-obras.html",
+      "moduleText": "Você pode conferir a mobilização com este checklist. No Dr. Tasks, cada obra nasce com suas etapas, documentos e responsáveis, e nada depende de memória."
+    },
+    {
+      "slug": "controle-estoque",
+      "route": "/materiais-gratuitos/controle-estoque",
+      "title": "Controle de estoque e materiais da obra",
+      "category": "orcamentos",
+      "format": "planilha",
+      "fileType": "XLSX (Excel)",
+      "cover": "img/capas/controle-estoque.webp",
+      "related": [
+        "comparativo-cotacoes",
+        "orcado-x-realizado",
+        "planejamento-semanal"
+      ],
+      "moduleLabel": "Compras e estoque",
+      "moduleReference": "func-compras.html",
+      "moduleText": "Você pode controlar o estoque nesta planilha. No Dr. Tasks, a compra aprovada entra no estoque da obra e cada saída fica registrada."
+    },
+    {
+      "slug": "pendencias-nao-conformidades",
+      "route": "/materiais-gratuitos/pendencias-nao-conformidades",
+      "title": "Serviços pendentes e não conformidades",
+      "category": "gestao",
+      "format": "planilha",
+      "fileType": "XLSX (Excel)",
+      "cover": "img/capas/pendencias-nao-conformidades.webp",
+      "related": [
+        "relatorio-fotografico",
+        "checklist-rdo",
+        "mobilizacao-inicio-obra"
+      ],
+      "moduleLabel": "Tarefas",
+      "moduleReference": "func-tarefas.html",
+      "moduleText": "Você pode controlar pendências nesta planilha. No Dr. Tasks, cada pendência vira uma tarefa da obra com responsável, prazo e foto, e ninguém esquece."
+    },
+    {
+      "slug": "raio-x-da-construtora",
+      "route": "/materiais-gratuitos/raio-x-da-construtora",
+      "title": "Raio-X da sua construtora",
+      "category": "gestao",
+      "format": "diagnostico",
+      "fileType": "Diagnóstico on-line",
+      "cover": "img/capas/raio-x-da-construtora.webp",
+      "related": [
+        "diagnostico-financeiro",
+        "varias-obras",
+        "fluxo-de-caixa-construtora"
+      ],
+      "moduleLabel": "Dr. Tasks",
+      "moduleReference": "index.html",
+      "moduleText": "O Raio-X mostra onde estão os gargalos. O Dr. Tasks reúne obras, compras, medições e financeiro num sistema só para resolvê-los."
+    },
+    {
+      "slug": "diagnostico-financeiro",
+      "route": "/materiais-gratuitos/diagnostico-financeiro",
+      "title": "Diagnóstico financeiro da sua construtora",
+      "category": "financeiro",
+      "format": "diagnostico",
+      "fileType": "Diagnóstico on-line",
+      "cover": "img/capas/diagnostico-financeiro.webp",
+      "related": [
+        "raio-x-da-construtora",
+        "fluxo-de-caixa-construtora",
+        "dre-da-obra"
+      ],
+      "moduleLabel": "Financeiro",
+      "moduleReference": "func-financeiro.html",
+      "moduleText": "O diagnóstico mostra o que falta no controle financeiro. No Dr. Tasks, caixa, contas, medições e resultado por obra estão ligados num sistema só."
+    },
+    {
+      "slug": "calculadora-bdi",
+      "route": "/materiais-gratuitos/calculadora-bdi",
+      "title": "Calculadora de BDI",
+      "category": "orcamentos",
+      "format": "calculadora",
+      "fileType": "Ferramenta on-line",
+      "cover": "img/capas/calculadora-bdi.webp",
+      "related": [
+        "calculadora-bdi-planilha",
+        "composicao-custos",
+        "calculadora-margem"
+      ],
+      "moduleLabel": "Orçamentos e base de preços",
+      "moduleReference": "func-orcamento.html",
+      "moduleText": "No Dr. Tasks, o BDI fica guardado no orçamento da obra e é aplicado igual em todos os itens."
+    },
+    {
+      "slug": "calculadora-margem",
+      "route": "/materiais-gratuitos/calculadora-margem",
+      "title": "Calculadora de margem da obra",
+      "category": "financeiro",
+      "format": "calculadora",
+      "fileType": "Ferramenta on-line",
+      "cover": "img/capas/calculadora-margem.webp",
+      "related": [
+        "dre-da-obra",
+        "calculadora-custos-indiretos",
+        "orcado-x-realizado"
+      ],
+      "moduleLabel": "Resultado por obra e DRE gerencial",
+      "moduleReference": "func-resultado-por-obra.html",
+      "moduleText": "No Dr. Tasks, receitas, custos e rateio já estão ligados à obra, e a margem real aparece sem calcular à parte."
+    },
+    {
+      "slug": "calculadora-mao-de-obra",
+      "route": "/materiais-gratuitos/calculadora-mao-de-obra",
+      "title": "Calculadora de custo da mão de obra",
+      "category": "gestao",
+      "format": "calculadora",
+      "fileType": "Ferramenta on-line",
+      "cover": "img/capas/calculadora-mao-de-obra.webp",
+      "related": [
+        "composicao-custos",
+        "produtividade-mao-de-obra",
+        "calculadora-produtividade"
+      ],
+      "moduleLabel": "Gestão de tempo",
+      "moduleReference": "func-gestao-de-tempo.html",
+      "moduleText": "No Dr. Tasks, as horas apontadas nas tarefas mostram quanto da equipe cada obra realmente consumiu."
+    },
+    {
+      "slug": "simulador-fluxo-de-caixa",
+      "route": "/materiais-gratuitos/simulador-fluxo-de-caixa",
+      "title": "Simulador de fluxo de caixa",
+      "category": "financeiro",
+      "format": "calculadora",
+      "fileType": "Ferramenta on-line",
+      "cover": "img/capas/simulador-fluxo-de-caixa.webp",
+      "related": [
+        "fluxo-de-caixa-construtora",
+        "medicoes-faturamento",
+        "calculadora-margem"
+      ],
+      "moduleLabel": "Fluxo de caixa",
+      "moduleReference": "func-fluxo-de-caixa.html",
+      "moduleText": "No Dr. Tasks, o fluxo de caixa é montado com as medições, as compras e os pagamentos que já estão no sistema."
+    },
+    {
+      "slug": "calculadora-produtividade",
+      "route": "/materiais-gratuitos/calculadora-produtividade",
+      "title": "Calculadora de produtividade",
+      "category": "gestao",
+      "format": "calculadora",
+      "fileType": "Ferramenta on-line",
+      "cover": "img/capas/calculadora-produtividade.webp",
+      "related": [
+        "produtividade-mao-de-obra",
+        "calculadora-mao-de-obra",
+        "planejamento-semanal"
+      ],
+      "moduleLabel": "Gestão de tempo",
+      "moduleReference": "func-gestao-de-tempo.html",
+      "moduleText": "No Dr. Tasks, as horas apontadas e o que o diário registrou mostram a produtividade de cada serviço sem planilha."
+    },
+    {
+      "slug": "simulador-desconto-licitacao",
+      "route": "/materiais-gratuitos/simulador-desconto-licitacao",
+      "title": "Simulador de desconto em licitações",
+      "category": "licitacoes",
+      "format": "calculadora",
+      "fileType": "Ferramenta on-line",
+      "cover": "img/capas/simulador-desconto-licitacao.webp",
+      "related": [
+        "controle-licitacoes",
+        "calculadora-bdi",
+        "calculadora-margem"
+      ],
+      "moduleLabel": "Licitações e habilitação",
+      "moduleReference": "seg-obras-publicas-e-licitacoes.html",
+      "moduleText": "O módulo de Licitações do Dr. Tasks está em desenvolvimento. Hoje, o sistema já organiza obras públicas, contratos, medições e documentos da obra."
+    },
+    {
+      "slug": "calculadora-custos-indiretos",
+      "route": "/materiais-gratuitos/calculadora-custos-indiretos",
+      "title": "Calculadora de custos indiretos",
+      "category": "financeiro",
+      "format": "calculadora",
+      "fileType": "Ferramenta on-line",
+      "cover": "img/capas/calculadora-custos-indiretos.webp",
+      "related": [
+        "dre-da-obra",
+        "calculadora-margem",
+        "calculadora-bdi"
+      ],
+      "moduleLabel": "Custo do escritório (overhead)",
+      "moduleReference": "func-overhead.html",
+      "moduleText": "No Dr. Tasks, o custo do escritório é rateado entre as obras pelo critério que você escolher, todo mês."
+    },
+    {
+      "slug": "calculadora-curva-abc",
+      "route": "/materiais-gratuitos/calculadora-curva-abc",
+      "title": "Calculadora de Curva ABC",
+      "category": "orcamentos",
+      "format": "calculadora",
+      "fileType": "Ferramenta on-line",
+      "cover": "img/capas/calculadora-curva-abc.webp",
+      "related": [
+        "orcamento-de-obra",
+        "composicao-custos",
+        "comparativo-cotacoes"
+      ],
+      "moduleLabel": "Orçamentos e base de preços",
+      "moduleReference": "func-orcamento.html",
+      "moduleText": "No Dr. Tasks, o orçamento da obra já traz a classificação dos itens para orientar compra e negociação."
+    },
+    {
+      "slug": "kit-sobrevivencia",
+      "route": "/materiais-gratuitos/kit-sobrevivencia",
+      "title": "Kit Sobrevivência da Construtora",
+      "category": "kits",
+      "format": "kit",
+      "fileType": "4 materiais (ZIP)",
+      "cover": "img/capas/kit-sobrevivencia.webp",
+      "related": [
+        "kit-gestor-de-obras",
+        "kit-licitacoes",
+        "kit-engenharia-financeira"
+      ],
+      "moduleLabel": "Financeiro",
+      "moduleReference": "func-financeiro.html",
+      "moduleText": "No Dr. Tasks, caixa, custos e resultado por obra estão num sistema só."
+    },
+    {
+      "slug": "kit-gestor-de-obras",
+      "route": "/materiais-gratuitos/kit-gestor-de-obras",
+      "title": "Kit Gestor de Obras",
+      "category": "kits",
+      "format": "kit",
+      "fileType": "4 materiais (ZIP)",
+      "cover": "img/capas/kit-gestor-de-obras.webp",
+      "related": [
+        "kit-sobrevivencia",
+        "kit-licitacoes",
+        "kit-engenharia-financeira"
+      ],
+      "moduleLabel": "Obras e ordens de serviço",
+      "moduleReference": "func-obras.html",
+      "moduleText": "No Dr. Tasks, diário, cronograma e tarefas da obra conversam entre si."
+    },
+    {
+      "slug": "kit-licitacoes",
+      "route": "/materiais-gratuitos/kit-licitacoes",
+      "title": "Kit Licitações Públicas",
+      "category": "kits",
+      "format": "kit",
+      "fileType": "4 materiais (ZIP)",
+      "cover": "img/capas/kit-licitacoes.webp",
+      "related": [
+        "kit-sobrevivencia",
+        "kit-gestor-de-obras",
+        "kit-engenharia-financeira"
+      ],
+      "moduleLabel": "Obras públicas e licitações",
+      "moduleReference": "seg-obras-publicas-e-licitacoes.html",
+      "moduleText": "O módulo de Licitações do Dr. Tasks está em desenvolvimento. Hoje, o sistema já organiza obras públicas, contratos, medições e documentos."
+    },
+    {
+      "slug": "kit-engenharia-financeira",
+      "route": "/materiais-gratuitos/kit-engenharia-financeira",
+      "title": "Kit Engenharia Financeira",
+      "category": "kits",
+      "format": "kit",
+      "fileType": "4 materiais (ZIP)",
+      "cover": "img/capas/kit-engenharia-financeira.webp",
+      "related": [
+        "kit-sobrevivencia",
+        "kit-gestor-de-obras",
+        "kit-licitacoes"
+      ],
+      "moduleLabel": "Orçamentos e base de preços",
+      "moduleReference": "func-orcamento.html",
+      "moduleText": "No Dr. Tasks, orçamento, base de preços, compra e medição usam os mesmos itens."
+    },
+    {
+      "slug": "kit-compras",
+      "route": "/materiais-gratuitos/kit-compras",
+      "title": "Kit Compras Inteligentes",
+      "category": "kits",
+      "format": "kit",
+      "fileType": "3 materiais (ZIP)",
+      "cover": "img/capas/kit-compras.webp",
+      "related": [
+        "kit-sobrevivencia",
+        "kit-gestor-de-obras",
+        "kit-licitacoes"
+      ],
+      "moduleLabel": "Compras e estoque",
+      "moduleReference": "func-compras.html",
+      "moduleText": "No Dr. Tasks, cotação, compra aprovada e estoque da obra ficam ligados."
+    },
+    {
+      "slug": "kit-obras-lucrativas",
+      "route": "/materiais-gratuitos/kit-obras-lucrativas",
+      "title": "Kit Obras Lucrativas",
+      "category": "kits",
+      "format": "kit",
+      "fileType": "4 materiais (ZIP)",
+      "cover": "img/capas/kit-obras-lucrativas.webp",
+      "related": [
+        "kit-sobrevivencia",
+        "kit-gestor-de-obras",
+        "kit-licitacoes"
+      ],
+      "moduleLabel": "Resultado por obra e DRE gerencial",
+      "moduleReference": "func-resultado-por-obra.html",
+      "moduleText": "No Dr. Tasks, o resultado de cada obra aparece com o que já está registrado."
+    }
+  ],
+  "episodes": [
+    {
+      "slug": "lucro",
+      "number": 1,
+      "season": 1,
+      "guest": "Renata",
+      "role": "Gestora financeira",
+      "category": "Finanças",
+      "title": "EVA, por que uma obra dá prejuízo mesmo quando fatura bem?",
+      "description": "Custos invisíveis, margem real, medições atrasadas e a diferença entre receita e resultado.",
+      "cover": "img/podcast/fin.webp",
+      "audio": "vid/podcast-temporada-1.mp3",
+      "startSeconds": 0.0,
+      "endSeconds": 452.32,
+      "partial": false,
+      "relatedReference": "func-resultado-por-obra.html"
+    },
+    {
+      "slug": "rdo",
+      "number": 2,
+      "season": 1,
+      "guest": "Mestre Zé",
+      "role": "Pedreiro experiente",
+      "category": "Gestão de obras",
+      "title": "RDO: o diário que ninguém quer preencher até dar problema",
+      "description": "Registros de execução, fotos e ocorrências: por que a memória da equipe não substitui o diário de obra.",
+      "cover": "img/podcast/rdo.webp",
+      "audio": "vid/podcast-temporada-1.mp3",
+      "startSeconds": 453.32,
+      "endSeconds": 776.676,
+      "partial": true,
+      "relatedReference": "func-diario-de-obra.html"
+    },
+    {
+      "slug": "ia",
+      "number": 3,
+      "season": 1,
+      "guest": "Camila",
+      "role": "Engenheira civil",
+      "category": "IA e tecnologia",
+      "title": "EVA, a inteligência artificial vai substituir o engenheiro?",
+      "description": "O que a IA pode automatizar, onde ainda exige revisão humana e como pode ajudar no trabalho diário.",
+      "cover": "img/podcast/tech.webp",
+      "audio": "vid/podcast-temporada-1.mp3",
+      "startSeconds": 777.676,
+      "endSeconds": 1130.916,
+      "partial": false,
+      "relatedReference": "ia.html"
+    },
+    {
+      "slug": "multiplas",
+      "number": 4,
+      "season": 1,
+      "guest": "Marcos",
+      "role": "Encarregado de obras",
+      "category": "Gestão de obras",
+      "title": "Como controlar várias obras sem virar refém do WhatsApp?",
+      "description": "Informação dispersa, prioridades conflitantes e a importância de acompanhar cada frente de serviço.",
+      "cover": "img/podcast/works.webp",
+      "audio": "vid/podcast-temporada-1.mp3",
+      "startSeconds": 1131.916,
+      "endSeconds": 1487.716,
+      "partial": false,
+      "relatedReference": "func-obras.html"
+    },
+    {
+      "slug": "compras",
+      "number": 5,
+      "season": 1,
+      "guest": "Diego",
+      "role": "Comprador",
+      "category": "Compras",
+      "title": "Comprar pelo menor preço pode sair mais caro?",
+      "description": "Como comparar fornecedores, prazo de entrega, condições comerciais e impacto no planejamento.",
+      "cover": "img/podcast/buy.webp",
+      "audio": "vid/podcast-temporada-1.mp3",
+      "startSeconds": 1488.716,
+      "endSeconds": 1855.956,
+      "partial": false,
+      "relatedReference": "func-compras.html"
+    },
+    {
+      "slug": "licitacoes",
+      "number": 6,
+      "season": 1,
+      "guest": "Paula",
+      "role": "Analista de licitações",
+      "category": "Licitações",
+      "title": "O desafio começa depois de ganhar uma licitação",
+      "description": "Da habilitação ao acompanhamento de contratos, documentos, prazos e execução de obras públicas.",
+      "cover": "img/podcast/docs.webp",
+      "audio": "vid/podcast-temporada-1.mp3",
+      "startSeconds": 1856.956,
+      "endSeconds": 2227.796,
+      "partial": false,
+      "relatedReference": "seg-obras-publicas-e-licitacoes.html"
+    },
+    {
+      "slug": "medicao",
+      "number": 7,
+      "season": 1,
+      "guest": "André",
+      "role": "Servente de obra",
+      "category": "Finanças",
+      "title": "Medição atrasada: quando a obra financia o cliente",
+      "description": "A relação entre serviço executado, medição aprovada, emissão de nota e recebimento.",
+      "cover": "img/podcast/measure.webp",
+      "audio": "vid/podcast-temporada-1.mp3",
+      "startSeconds": 2228.796,
+      "endSeconds": 2604.756,
+      "partial": false,
+      "relatedReference": "func-medicoes.html"
+    },
+    {
+      "slug": "orcamento",
+      "number": 8,
+      "season": 1,
+      "guest": "Ricardo",
+      "role": "Orçamentista",
+      "category": "Finanças",
+      "title": "Orçamento previsto x realizado: a diferença que ninguém quer ver",
+      "description": "Como acompanhar desvios de quantidade, preços, mão de obra e custos indiretos durante a execução.",
+      "cover": "img/podcast/budget.webp",
+      "audio": "vid/podcast-temporada-1.mp3",
+      "startSeconds": 2605.756,
+      "endSeconds": 2994.436,
+      "partial": false,
+      "relatedReference": "func-orcamento.html"
+    },
+    {
+      "slug": "planejamento",
+      "number": 9,
+      "season": 1,
+      "guest": "Juliana",
+      "role": "Engenheira de planejamento",
+      "category": "Gestão de obras",
+      "title": "Por que a obra atrasa mesmo quando o cronograma está pronto?",
+      "description": "O cronograma não executa a obra sozinho. Juliana e EVA conversam sobre dependências, disponibilidade de equipe, materiais e o acompanhamento semanal que transforma planejamento em ação.",
+      "cover": "img/podcast/planning.webp",
+      "audio": "vid/podcast-temporada-1.mp3",
+      "startSeconds": 2995.436,
+      "endSeconds": 3427.156,
+      "partial": false,
+      "relatedReference": "func-obras.html"
+    },
+    {
+      "slug": "especial",
+      "number": 10,
+      "season": 1,
+      "guest": "Helena",
+      "role": "Empresária da construção civil",
+      "category": "Gestão de obras",
+      "title": "A construtora do futuro: como crescer sem depender do dono?",
+      "description": "Especial de encerramento da primeira temporada. Helena e EVA conectam os aprendizados sobre obras, pessoas, dinheiro, processos e tecnologia para discutir como construir uma empresa organizada, rentável e capaz de crescer.",
+      "cover": "img/podcast/finale.webp",
+      "audio": "vid/podcast-temporada-1.mp3",
+      "startSeconds": 3428.156,
+      "endSeconds": 3887.396,
+      "partial": false,
+      "relatedReference": null
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "key": "404",
+  "path": "/404",
+  "title": "Página não encontrada",
+  "description": "Esta página não existe. Volte ao início do Dr. Tasks ou veja as funcionalidades e os preços.",
+  "html": "<section class=\"nf\"><div class=\"wrap\"><small>Erro 404</small><h1>Esta página não existe.</h1>\n<p>O endereço pode ter mudado ou sido digitado errado. Estes caminhos levam ao que você procura.</p>\n<div class=\"ctas\"><a class=\"btn btn-p\" href=\"/\">Voltar ao início</a><a class=\"btn btn-wa\" data-pendente=\"número do WhatsApp\" href=\"/contato\" rel=\"noopener\">Falar com a equipe</a></div>\n<nav aria-label=\"Atalhos\"><a href=\"/#modulos\">Funcionalidades</a><a href=\"/planos\">Preço</a><a href=\"/demo\">Agendar demonstração</a></nav>\n</div></section>",
+  "draft": true
+}

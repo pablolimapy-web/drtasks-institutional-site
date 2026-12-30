@@ -1,0 +1,114 @@
+{
+  "lucro": {
+    "coverHeadline": "Fatura muito. Lucra pouco?",
+    "topics": [
+      "Faturamento não é lucro",
+      "Custos diretos, indiretos e margem",
+      "A diferença entre resultado e caixa",
+      "O que acompanhar antes de aceitar a próxima obra"
+    ],
+    "openingQuestion": "EVA, o dinheiro entra, mas o saldo não melhora. O problema está na obra ou na forma de gerir?",
+    "special": false
+  },
+  "rdo": {
+    "coverHeadline": "Fez a obra. Cadê o registro?",
+    "topics": [
+      "O papel do RDO na rotina",
+      "Erros recorrentes no registro",
+      "Fotos, ocorrências e responsáveis",
+      "Como organizar um diário digital"
+    ],
+    "openingQuestion": "EVA, se a obra tem diário e ninguém preenche, isso é gestão ou decoração?",
+    "special": false
+  },
+  "ia": {
+    "coverHeadline": "IA no canteiro?",
+    "topics": [
+      "O que já pode ser automatizado",
+      "IA para consultar informações e gerar rascunhos",
+      "Erros e verificação de respostas",
+      "O papel do responsável técnico"
+    ],
+    "openingQuestion": "Se eu pedir à IA para desenhar um projeto, já posso mandar construir? O que ela realmente consegue fazer?",
+    "special": false
+  },
+  "multiplas": {
+    "coverHeadline": "Cinco obras. Um gestor.",
+    "topics": [
+      "A mudança de escala de uma para várias obras",
+      "Centralização de responsáveis e prazos",
+      "Rotina semanal de acompanhamento",
+      "Comunicação vinculada às obras"
+    ],
+    "openingQuestion": "EVA, quando todas as obras são urgentes, qual delas eu resolvo primeiro?",
+    "special": false
+  },
+  "compras": {
+    "coverHeadline": "Barato que sai caro.",
+    "topics": [
+      "Preço unitário versus custo total",
+      "Comparação de condições comerciais",
+      "Prazo e risco de atraso",
+      "Aprovações e histórico de compra"
+    ],
+    "openingQuestion": "EVA, consegui economizar no material. Só que ele chega depois que a equipe foi embora. Ganhei ou perdi?",
+    "special": false
+  },
+  "licitacoes": {
+    "coverHeadline": "Ganhou a licitação. E agora?",
+    "topics": [
+      "Organização das informações do processo",
+      "Documentos e responsabilidades",
+      "Controle de execução e medições",
+      "Acompanhamento de obrigações contratuais"
+    ],
+    "openingQuestion": "EVA, ganhei o contrato. Mas cadê o planejamento para executar, medir e receber?",
+    "special": false
+  },
+  "medicao": {
+    "coverHeadline": "Executou. Mediu. Recebeu?",
+    "topics": [
+      "Do serviço executado à medição",
+      "Memória de cálculo e conferência",
+      "Acompanhamento de aprovações",
+      "Planejamento dos recebimentos"
+    ],
+    "openingQuestion": "EVA, por que a equipe recebe toda semana e a obra só recebe depois da medição?",
+    "special": false
+  },
+  "orcamento": {
+    "coverHeadline": "O orçamento ficou no papel?",
+    "topics": [
+      "O orçamento como referência",
+      "Desvios de quantidade e preço",
+      "Custo comprometido e realizado",
+      "Revisão periódica das projeções"
+    ],
+    "openingQuestion": "EVA, o orçamento parecia perfeito até a obra começar. Em qual momento perdemos o controle?",
+    "special": false
+  },
+  "planejamento": {
+    "coverHeadline": "Planejamento sem atrasos",
+    "topics": [
+      "O que o cronograma não consegue prever sozinho",
+      "Dependências, restrições e frentes liberadas",
+      "Planejamento semanal com responsáveis",
+      "Como identificar desvios antes que virem atrasos"
+    ],
+    "openingQuestion": "EVA, temos um cronograma impecável no papel. Por que, na segunda-feira, ninguém sabe por onde começar?",
+    "special": false
+  },
+  "especial": {
+    "coverHeadline": "A construtora do futuro",
+    "topics": [
+      "A armadilha do dono que resolve tudo",
+      "Como transformar conhecimento em processos replicáveis",
+      "Liderança, autonomia e responsabilidade da equipe",
+      "Gestão integrada: obra, compras, orçamento e financeiro",
+      "Tecnologia e inteligência artificial como apoio à decisão",
+      "O que colocar em prática na próxima segunda-feira"
+    ],
+    "openingQuestion": "EVA, se eu precisar me afastar por um mês, minha empresa continua funcionando ou para comigo?",
+    "special": true
+  }
+}

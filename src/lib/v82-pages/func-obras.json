@@ -1,0 +1,383 @@
+{
+  "key": "func-obras",
+  "path": "/funcionalidades/obras",
+  "title": "Gestão de obras: etapa, prazo, custo e saúde de cada obra",
+  "description": "Obras no Dr. Tasks: lista de todas as obras com etapa, situação e valor, nota de saúde e a ficha completa de cada obra.",
+  "night": true,
+  "sections": [
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "fh",
+      "id": null,
+      "html": "<div class=\"wrap\">\n <p class=\"crumb\"><a href=\"/#modulos\">Funcionalidades</a> / Obras <span class=\"tg\">Obras</span></p>\n <div class=\"fh-top\"><div><h1>Saiba como está cada obra sem ligar para ninguém.</h1><p class=\"lead\">Etapa, prazo, custo e saúde de todas as obras. E a ficha completa de cada uma.</p><p class=\"fh-pv\">Feito dentro de uma construtora com mais de mil obras executadas.</p></div>\n <div class=\"ctas\"><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a><a class=\"lk\" href=\"/planos\">Ver preço <svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a></div></div>\n <div aria-label=\"Animação interativa: Obras\" class=\"dp paused hv\" id=\"dp\">\n  <div class=\"dp-tabs tx-h\"><div aria-label=\"Passos da animação\" class=\"dp-tl\" role=\"tablist\"><button aria-selected=\"true\" class=\"dp-tab\" role=\"tab\" type=\"button\">Todas as obras<i></i></button><button aria-selected=\"false\" class=\"dp-tab\" role=\"tab\" type=\"button\">A ficha<i></i></button><button aria-selected=\"false\" class=\"dp-tab\" role=\"tab\" type=\"button\">Saúde<i></i></button><button aria-selected=\"false\" class=\"dp-tab\" role=\"tab\" type=\"button\">Próximo passo<i></i></button></div>\n   <button aria-label=\"Continuar a animação\" class=\"dp-pp\" type=\"button\"><svg aria-hidden=\"true\" class=\"ic-pause\" fill=\"currentColor\" viewBox=\"0 0 24 24\"><rect height=\"16\" rx=\"1.5\" width=\"5\" x=\"5\" y=\"4\"></rect><rect height=\"16\" rx=\"1.5\" width=\"5\" x=\"14\" y=\"4\"></rect></svg><svg aria-hidden=\"true\" class=\"ic-play\" fill=\"currentColor\" viewBox=\"0 0 24 24\"><path d=\"M7 4.5v15l12-7.5z\"></path></svg><span>Continuar</span></button></div>\n  <div class=\"dp-win\"><div class=\"dp-bar\"><i></i><i></i><i></i><span>Dr. Tasks · Obras</span></div>\n   <div class=\"dp-view\" style=\"aspect-ratio:1440/900\"><div class=\"dp-cam\"><img alt=\"Tela real de Obras no Dr. Tasks\" class=\"on\" decoding=\"async\" height=\"1800\" src=\"/v82-1222/img/obr-p-lista-n.webp\" width=\"2880\"><img alt=\"\" aria-hidden=\"true\" data-src=\"/v82-1222/img/site13/f9d17f40535dade3b677.webp\" decoding=\"async\" height=\"1800\" width=\"2880\"><span aria-hidden=\"true\" class=\"dp-hl\"></span><span aria-hidden=\"true\" class=\"dp-note\"><span><b></b></span></span><span aria-hidden=\"true\" class=\"dp-cur dp-cur1\"><span><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M4 2.5l15.5 8.2-6.6 1.9-2.6 6.6z\" fill=\"#2563EB\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-width=\"1.6\"></path></svg><b>Renato</b><em></em></span></span><span aria-hidden=\"true\" class=\"dp-cur dp-cur2\"><span><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M4 2.5l15.5 8.2-6.6 1.9-2.6 6.6z\" fill=\"#2563EB\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-width=\"1.6\"></path></svg><b>Ana Beatriz</b><em></em></span></span></div>\n    <div aria-hidden=\"true\" class=\"dp-hook\"><p>Como está cada obra?<br><em>Sem ligar para ninguém.</em></p></div>\n    <div class=\"dp-end\"><div><span class=\"lg2\">Dr.<span>Tasks</span></span><p>Feito por quem constrói, <em>para quem constrói.</em></p><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a></div></div></div></div>\n  <div aria-live=\"polite\" class=\"dp-cap\"><b></b><span></span><small>Tela real do sistema · dados de exemplo</small></div>\n <details class=\"site13-narration\"><summary>Ouvir a explicação e ler a transcrição</summary><p class=\"site13-audio-label\">Demonstração do sistema</p><audio aria-label=\"Narração da demonstração de telas\" controls=\"controls\" data-site13-audio=\"desktop\" data-site13-durations=\"[9.17,6.19,6.4,7.0,5.29]\" preload=\"none\" src=\"/v82-1222/vid/obras-voz-ap.mp3\"></audio><p class=\"site13-transcript\">Como está cada obra? Sem ligar para ninguém. Todas as obras numa lista só. Etapa, situação e valor de cada uma. Um clique abre a ficha da obra. Etapa, prazo, execução e medição. Uma nota de saúde para cada obra. Ela cai quando algo atrasa. O que falta para a obra avançar. Marcos da etapa e o resumo do que fazer. Dr. Tasks. Feito por quem constrói, para quem constrói.</p></details></div>\n \n \n</div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "pn vb",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>A obra que você só conhece por telefone</h2></div>\n <div class=\"pnx\"><div aria-hidden=\"true\" class=\"pnx-hd\"><span class=\"h\">Hoje</span><span></span><span class=\"c\">Com o Dr. Tasks</span></div><ol class=\"pnx-l\"><li><div class=\"pnx-a\"><i class=\"pnx-x\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M7 7l10 10M17 7L7 17\"></path></svg></i><div><small>Hoje</small><p>Para saber de uma obra, você liga para o engenheiro.</p></div></div><i class=\"pnx-ar\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12h13M13 6l6 6-6 6\"></path></svg></i><div class=\"pnx-b\"><i class=\"pnx-v\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg></i><div><small>Com o Dr. Tasks</small><b>Todas as obras numa lista</b><p>A lista mostra a etapa, a situação e o valor de cada obra.</p></div></div></li><li><div class=\"pnx-a\"><i class=\"pnx-x\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M7 7l10 10M17 7L7 17\"></path></svg></i><div><small>Hoje</small><p>O problema na obra só aparece quando já é tarde.</p></div></div><i class=\"pnx-ar\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12h13M13 6l6 6-6 6\"></path></svg></i><div class=\"pnx-b\"><i class=\"pnx-v\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg></i><div><small>Com o Dr. Tasks</small><b>A nota de saúde avisa</b><p>A nota de saúde cai quando há tarefa vencida ou marco atrasado.</p></div></div></li><li><div class=\"pnx-a\"><i class=\"pnx-x\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M7 7l10 10M17 7L7 17\"></path></svg></i><div><small>Hoje</small><p>Orçamento num lugar, diário em outro, medição em outro.</p></div></div><i class=\"pnx-ar\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12h13M13 6l6 6-6 6\"></path></svg></i><div class=\"pnx-b\"><i class=\"pnx-v\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg></i><div><small>Com o Dr. Tasks</small><b>A ficha completa da obra</b><p>A ficha da obra reúne orçamento, cronograma, tarefas, diário, compras e medições.</p></div></div></li></ol></div>\n <div class=\"vq\"><h3>Para quem serve</h3><div class=\"vq-g\"><div><b>Dono</b><span>sabe como está cada obra sem ligar para ninguém.</span></div><div><b>Engenheiro</b><span>abre a ficha e vê o que falta para a obra avançar.</span></div><div><b>Gestor</b><span>olha primeiro as obras com a saúde em queda.</span></div></div></div>\n <div class=\"c1\"><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a><span>Ao vivo, com quem usa o sistema numa construtora.</span></div></div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "vc",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>Quanto custa, hoje, perguntar o andamento de cada obra?</h2><p>Faça a conta com os números da sua empresa.</p></div>\n <div class=\"vc-b\" data-t=\"r\" id=\"vc\">\n  <div class=\"vc-i\"><p class=\"ex\">Números de exemplo. Troque pelos seus.</p><label class=\"f\"><span>Obras em andamento</span><input id=\"vc0\" inputmode=\"decimal\" min=\"1\" step=\"1\" type=\"number\" value=\"8\"></label><label class=\"f\"><span>Minutos por dia para saber de cada uma</span><input id=\"vc1\" inputmode=\"decimal\" min=\"0\" step=\"1\" type=\"number\" value=\"10\"></label><label class=\"f\"><span>Custo da hora de quem pergunta e de quem responde (R$)</span><input id=\"vc2\" inputmode=\"decimal\" min=\"0\" step=\"1\" type=\"number\" value=\"35\"></label><p class=\"nt\">Conta: obras × minutos por dia ÷ 60 × 22 dias úteis × custo da hora. É uma estimativa com os números informados, não uma promessa de resultado.</p></div>\n  <div aria-live=\"polite\" class=\"vc-r\">\n   <div><small>Por mês</small><b><i>R$</i><span id=\"vcA\">0,00</span></b></div><hr>\n   <div class=\"tot\"><small>Por ano</small><b><i>R$</i><span id=\"vcB\">0,00</span></b></div>\n   <p>Na demonstração você vê quanto dessa rotina o Dr. Tasks tira.</p><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a>\n  </div>\n </div></div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "kp",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>O que a ficha da obra mostra</h2><p>Etapa, dias na etapa, execução, medição, fim previsto e saúde ficam no topo.</p></div>\n <figure aria-label=\"Reprodução dos indicadores da ficha da obra: etapa, dias na etapa, execução das tarefas, medição, fim previsto e saúde, com dados de exemplo\" class=\"win sx\"><div aria-hidden=\"true\" class=\"sx-w\"><i></i><i></i><i></i><span><b>Dr. Tasks</b> · Obras › Ficha da obra</span><u></u></div><div class=\"sx-k sx-k6\"><div class=\"sx-c\" style=\"--c:#6B7BF0\"><small><span class=\"fxw\">Etapa <span class=\"fxn\">FluxOs</span></span></small><span class=\"sx-tg\">EM OBRA</span></div><div class=\"sx-c\" style=\"--c:#E0A23B\"><small>Dias na etapa</small><b>52<span class=\"u\">d</span></b><em>SLA 30 · <span class=\"rd\">estourado</span></em></div><div class=\"sx-c\" style=\"--c:#36B3C9\"><small>Execução das tarefas</small><b>49%</b><em>ponderada por peso</em></div><div class=\"sx-c\" style=\"--c:#7C8CF5\"><small>Medição da OS</small><b>40%</b><em>tarefas 49% · 9 pp a medir</em></div><div class=\"sx-c\" style=\"--c:#8A6BF0\"><small>Fim previsto</small><b>18/06/2026</b><em><span class=\"gr\">12 dias de folga</span></em></div><div class=\"sx-c\" style=\"--c:#3FB47C\"><small>Saúde</small><b><span class=\"gr\">Saudável · 80</span></b><em>nota de 0 a 100</em></div></div></figure>\n <div class=\"bl\"><article class=\"bk\"><div class=\"bk-t\"><h3>Todas as obras, com os números no topo</h3><p>A lista traz a obra, o cliente, a região, a etapa, a situação e o valor. Os indicadores somam o que está em andamento, paralisado e concluído.</p><ul><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Filtro por cliente, região e situação</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Valor total das obras</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Tarefas abertas em todas as obras</span></li></ul></div>\n   <figure aria-label=\"Reprodução da tela da lista de obras com indicadores, com dados de exemplo\" class=\"win sx\"><div aria-hidden=\"true\" class=\"sx-w\"><i></i><i></i><i></i><span><b>Dr. Tasks</b> · Obras › Lista</span><u></u></div><div class=\"sx-k sx-k3\"><div class=\"sx-c\" style=\"--c:#6B7BF0\"><small>Obras na lista</small><b>7</b><em>5 clientes</em></div><div class=\"sx-c\" style=\"--c:#36B3C9\"><small>Em andamento</small><b>6</b><em>do orçamento à entrega</em></div><div class=\"sx-c\" style=\"--c:#EF6B61\"><small>Paralisadas</small><b>0</b><em>com motivo registrado</em></div><div class=\"sx-c\" style=\"--c:#3FB47C\"><small>Concluídas</small><b>1</b><em>serviço entregue</em></div><div class=\"sx-c\" style=\"--c:#8A6BF0\"><small>Valor das obras</small><b>R$ 730.700</b><em>2 sem valor informado</em></div><div class=\"sx-c\" style=\"--c:#E0A23B\"><small>Tarefas abertas</small><b>45</b><em>em todas as obras</em></div></div><div class=\"sx-bar\"><span class=\"q\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><circle cx=\"11\" cy=\"11\" r=\"7\"></circle><path d=\"m20 20-3.5-3.5\"></path></svg>Pesquisar obra, cliente ou região</span><span class=\"sg xm\"><em class=\"on\">Completo</em><em>Andamento</em></span><span class=\"ct\">7 obras</span></div><div class=\"sx-tw\"><table class=\"sx-t\"><thead><tr><th class=\"sx-ck hm nc\" scope=\"col\"><i></i></th><th class=\"hm\" scope=\"col\">OS</th><th scope=\"col\">Obra e cliente</th><th class=\"hm\" scope=\"col\">Etapa</th><th scope=\"col\">Situação</th><th class=\"r hm\" scope=\"col\">Valor</th></tr></thead><tbody><tr class=\"\"><td class=\"sx-ck hm\"><i></i></td><td class=\"hm\">OS #412</td><td class=\"ob\"><i>#</i>Reforma da portaria e guarita<span class=\"cl\">Condomínio Aurora · Obras 2026</span></td><td class=\"hm\"><span class=\"sx-et\">EM OBRA</span></td><td><span class=\"sx-st and\">Em andamento</span><span class=\"vm\">R$ 178.900,00</span></td><td class=\"r hm\">R$ 178.900,00</td></tr><tr class=\"\"><td class=\"sx-ck hm\"><i></i></td><td class=\"hm\">OS #415</td><td class=\"ob\"><i>#</i>Pintura das fachadas<span class=\"cl\">Condomínio Aurora · Obras 2026</span></td><td class=\"hm\"><span class=\"sx-et\">COTAÇÃO</span></td><td><span class=\"sx-st and\">Em andamento</span><span class=\"vm\">sem valor</span></td><td class=\"r hm\">—</td></tr><tr class=\"\"><td class=\"sx-ck hm\"><i></i></td><td class=\"hm\">OS #420</td><td class=\"ob\"><i>#</i>Troca do telhado do bloco B<span class=\"cl\">Colégio Horizonte · Manutenção 2026</span></td><td class=\"hm\"><span class=\"sx-et\">EM OBRA</span></td><td><span class=\"sx-st and\">Em andamento</span><span class=\"vm\">R$ 96.400,00</span></td><td class=\"r hm\">R$ 96.400,00</td></tr><tr class=\"\"><td class=\"sx-ck hm\"><i></i></td><td class=\"hm\">OS #423</td><td class=\"ob\"><i>#</i>Adequação elétrica do refeitório<span class=\"cl\">Colégio Horizonte · Manutenção 2026</span></td><td class=\"hm\"><span class=\"sx-et\">ORÇAMENTO</span></td><td><span class=\"sx-st and\">Em andamento</span><span class=\"vm\">sem valor</span></td><td class=\"r hm\">—</td></tr><tr class=\"hv\"><td class=\"sx-ck hm\"><i></i></td><td class=\"hm\">OS #431</td><td class=\"ob\"><i>#</i>Ampliação do galpão 2<span class=\"cl\">Transportadora Rota Sul · Obras 2026</span></td><td class=\"hm\"><span class=\"sx-et\">EM OBRA</span></td><td><span class=\"sx-st and\">Em andamento</span><span class=\"vm\">R$ 338.900,00</span></td><td class=\"r hm\">R$ 338.900,00</td></tr><tr class=\"\"><td class=\"sx-ck hm\"><i></i></td><td class=\"hm\">OS #436</td><td class=\"ob\"><i>#</i>Reforma da recepção<span class=\"cl\">Clínica Vida Plena · Obras 2026</span></td><td class=\"hm\"><span class=\"sx-et\">A FATURAR</span></td><td><span class=\"sx-st con\">Concluída</span><span class=\"vm\">R$ 64.200,00</span></td><td class=\"r hm\">R$ 64.200,00</td></tr><tr class=\"\"><td class=\"sx-ck hm\"><i></i></td><td class=\"hm\">OS #440</td><td class=\"ob\"><i>#</i>Impermeabilização da laje<span class=\"cl\">Edifício Monte Verde · Manutenção 2026</span></td><td class=\"hm\"><span class=\"sx-et\">EM OBRA</span></td><td><span class=\"sx-st and\">Em andamento</span><span class=\"vm\">R$ 52.300,00</span></td><td class=\"r hm\">R$ 52.300,00</td></tr></tbody></table></div></figure></article><article class=\"bk\"><div class=\"bk-t\"><h3>Em que etapa a obra está e o que falta</h3><p>A ficha mostra a linha de etapas, há quantos dias a obra está na etapa atual e os marcos obrigatórios para avançar.</p><ul><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Dias na etapa e saldo do prazo</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Fim previsto e folga</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Botão para avançar de etapa</span></li></ul></div>\n   <figure aria-label=\"Reprodução da tela do resumo da obra com etapa atual e marcos, com dados de exemplo\" class=\"win sx\"><div aria-hidden=\"true\" class=\"sx-w\"><i></i><i></i><i></i><span><b>Dr. Tasks</b> · Obras › Ficha › Resumo</span><u></u></div><div class=\"sx-h\"><h4>Estágio atual <span class=\"sx-pill-b\">EM OBRA</span></h4><small class=\"xm\"><span class=\"fxw\"><span class=\"fxn\">FluxOs</span> · 13 etapas · prazo em dias corridos</span></small></div><div class=\"sx-sg\"><i class=\"ok\"></i><i class=\"ok\"></i><i class=\"ok\"></i><i class=\"ok\"></i><i class=\"ok\"></i><i class=\"ok\"></i><i class=\"at\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i></div><div class=\"sx-sl\"><span class=\"mu\">Etapa 7 de 13</span> · <b class=\"sx-blu\">EM OBRA</b> · <span class=\"mu\">próxima:</span> RELATÓRIO</div><div class=\"sx-k sx-k2\" style=\"padding:6px 18px 4px\"><div class=\"sx-c\" style=\"--c:#6B7BF0\"><small>Na etapa há</small><b>52<span class=\"u\">d</span></b><em>desde 23/03</em></div><div class=\"sx-c\" style=\"--c:#EF6B61\"><small>Saldo do prazo</small><b><span class=\"rd\">−22</span><span class=\"u\">d</span></b><em>limite 30 d</em></div><div class=\"sx-c\" style=\"--c:#3FB47C\"><small>Fim previsto</small><b><span class=\"gr\">18/06</span></b><em>12 d de folga · limite 30/06</em></div><div class=\"sx-c\" style=\"--c:#7C8CF5\"><small>Execução × medição</small><b>49% · 40%</b><em>9 pp a medir na MED-043</em></div></div><div class=\"sx-m\"><h5>Marcos obrigatórios para avançar para “RELATÓRIO”</h5><div class=\"sx-li\"><span class=\"sx-tg g\">concluído</span><p>1.1 Contrato assinado · início da obra <small>· trava EM OBRA</small></p><span class=\"sx-btn\">Abrir</span></div><div class=\"sx-li\"><span class=\"sx-tg a\">previsto 08/06</span><p>9.1 Vistoria com o cliente <small>· trava RELATÓRIO</small></p><span class=\"sx-btn\">Abrir</span></div></div><div class=\"sx-f\"><b>Avançar para RELATÓRIO</b><span>1 marco em aberto: o avanço pede observação e fica registrado</span></div></figure></article><article class=\"bk\"><div class=\"bk-t\"><h3>Saúde da obra e resumo do que fazer</h3><p>A nota de saúde mostra de onde vieram os pontos perdidos. O resumo fixado diz, por escrito, a atenção do momento, a situação e o que fazer.</p><ul><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Pontos perdidos por tarefa vencida ou marco atrasado</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Resumo escrito pelo responsável</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Quem cuida de quê na obra</span></li></ul></div>\n   <figure aria-label=\"Reprodução da tela da saúde da obra e do resumo fixado, com dados de exemplo\" class=\"win sx\"><div aria-hidden=\"true\" class=\"sx-w\"><i></i><i></i><i></i><span><b>Dr. Tasks</b> · Obras › Ficha › Saúde</span><u></u></div><div class=\"sx-h\"><h4>Saúde <span class=\"sx-pill-g\">Saudável · 80</span></h4><small class=\"xm\">80 ou mais saudável · 55 a 79 atenção · abaixo de 55 crítica</small></div><div class=\"sx-s\"><div class=\"sx-pb\"><i></i></div><div class=\"sx-sr \"><span class=\"v\">85</span><span>Base da OS</span></div><div class=\"sx-sr \"><span class=\"v\"><span class=\"rd\">−5</span></span><span>Tarefas vencidas <b>1</b> <small class=\"mu\">· 4.2 Alvenaria do muro lateral</small></span></div><div class=\"sx-sr \"><span class=\"v\">—</span><span>Marcos atrasados <b>0</b></span></div><div class=\"sx-sr \"><span class=\"v\">—</span><span>Tarefas que deviam ter começado <b>0</b></span></div><div class=\"sx-sr tot\"><span class=\"v\">80</span><span>Pontuação</span></div></div><div class=\"sx-rs\"><div class=\"hd\"><b>Resumo fixado</b><small>Ana Beatriz · 13/05 · 17:40</small></div><div class=\"sx-q\"><small>ATENÇÃO</small>Medição de maio (MED-043) fecha em 29/05. O boletim precisa da assinatura do cliente até 27/05.</div><div class=\"sx-q\"><small>SITUAÇÃO</small>Estrutura e alvenaria da guarita concluídas; muro lateral em 80%; a elétrica começou.</div><div class=\"sx-q\"><small>O QUE FAZER</small>1) Aprovar a cotação das telhas · 2) Fechar a alteração de acabamento pedida pela síndica · 3) Preparar o boletim da MED-043 com fotos do RDO.</div><div class=\"sx-q\"><small>RESPONSÁVEL</small>Ana Beatriz (obra) · Renato (aprovações) · Rafael (compras)</div></div></figure></article></div>\n <div class=\"vp\"><div><small>Em qual plano entra</small><p>No plano Essencial, o de entrada. O Essencial custa R$ 399 por mês no plano anual, com 12 usuários e obras ilimitadas.</p></div><div class=\"vp-a\"><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a><a class=\"lk\" href=\"/planos\">Ver preços <svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a></div></div>\n</div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "lg-s",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>Ligado ao resto da obra</h2><p>A ficha da obra é a porta de entrada para todos os outros módulos.</p></div><div class=\"lg-g\"><a href=\"/funcionalidades/cronograma\"><b>Cronograma<svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></b><span>Gantt, curva S e linha de base da obra.</span></a><a href=\"/funcionalidades/fluxos\"><b><span class=\"fxn\">FluxOs</span><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></b><span>Estágios de todas as obras até a nota recebida.</span></a><a href=\"/funcionalidades/diario-de-obra\"><b>Diário de obra (RDO)<svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></b><span>Relato, clima e fotos direto do canteiro.</span></a></div></div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "fq",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>Perguntas frequentes</h2></div><div class=\"fq-l\"><details><summary>O que entra na nota de saúde?</summary><p>Ela parte de uma base e perde pontos por tarefas vencidas, marcos atrasados e tarefas que já deviam ter começado.</p></details><details><summary>O que tem dentro da ficha da obra?</summary><p>Resumo, orçamento, cronograma, calendário, tarefas, diário de obra, solicitações, compras, medições, financeiro, pós-obra, arquivos, e-mails e chat.</p></details><details><summary>Como a obra avança de etapa?</summary><p>Cada etapa tem marcos obrigatórios. Com eles cumpridos, o botão Avançar leva a obra para a etapa seguinte.</p></details><details><summary>Em qual plano vêm as Obras?</summary><p>No plano Essencial, o de entrada. Os planos estão na <a href=\"/planos\">página de preços</a>.</p></details><details><summary>Preciso trocar tudo de uma vez?</summary><p>Não. Depois da contratação, alguém da equipe do Dr. Tasks entra em contato para ajudar na implantação, na integração e no treinamento. Dá para começar pelas obras ativas e pela rotina que mais pesa.</p></details><details><summary>Como é a demonstração?</summary><p>É ao vivo, guiada por quem usa o sistema numa construtora. Você vê a tela funcionando e tira as dúvidas da sua operação.</p></details></div></div>"
+    },
+    {
+      "kind": "demo",
+      "html": "\n<span class=\"pill\"><b>Dr.</b><span>Tasks</span></span>\n<h2>Veja funcionando na sua operação.</h2>\n<ul><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Demonstração guiada, ao vivo</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Com quem usa o sistema numa construtora</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Tire as dúvidas da sua operação</span></li></ul>\n\n<p class=\"pv\">Feito dentro de uma construtora com mais de mil obras executadas.</p>\n"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "vn",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>Conheça a próxima ferramenta</h2><p>Cada uma tem a sua página, com as telas reais do sistema.</p></div>\n <div class=\"fl-g\"><a href=\"/funcionalidades/orcamento\"><b>Orçamento da obra</b><small>Composições e insumos com a base SINAPI.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/financeiro\"><b>Financeiro</b><small>Receitas, despesas e fluxo de caixa.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/compras\"><b>Compras</b><small>O que comprar, cotações e pedidos por obra.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/medicoes\"><b>Medições</b><small>Boletins de medição e saldo do contrato.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/tarefas\"><b>Tarefas</b><small>Quem faz o quê, e até quando.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/arquivos\"><b>Arquivos</b><small>Documentos da obra organizados.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a></div>\n <p class=\"vn-t\"><a class=\"lk\" href=\"/#modulos\">Ver todas as funcionalidades <svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a></p></div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "end",
+      "id": null,
+      "html": "<div class=\"wrap\"><h2>Feito por quem constrói, <em>para quem constrói.</em></h2></div>"
+    }
+  ],
+  "dpData": [
+    {
+      "cap": "Todas as obras numa lista só.",
+      "sub": "Etapa, situação e valor de cada uma.",
+      "dur": 7.4,
+      "beats": [
+        {
+          "t": 0,
+          "img": 0,
+          "cam": [
+            0,
+            0,
+            1440
+          ],
+          "cur": [
+            1100,
+            620
+          ]
+        },
+        {
+          "t": 0,
+          "hook": 1
+        },
+        {
+          "t": 2.4,
+          "hook": 0
+        },
+        {
+          "t": 3.3,
+          "cam": [
+            96,
+            110,
+            1040
+          ],
+          "cur": [
+            560,
+            330
+          ]
+        },
+        {
+          "t": 4.7,
+          "hl": [
+            100,
+            148,
+            1000,
+            72
+          ],
+          "cam": [
+            96,
+            110,
+            1040
+          ],
+          "fm": [
+            600.0,
+            184.0
+          ]
+        },
+        {
+          "t": 5.1,
+          "note": [
+            108,
+            144,
+            "13 obras, R$ 2,6 milhões em contratos"
+          ],
+          "cam": [
+            96,
+            110,
+            1040
+          ],
+          "fm": [
+            218,
+            144
+          ]
+        }
+      ]
+    },
+    {
+      "cap": "Um clique abre a ficha da obra.",
+      "sub": "Etapa, prazo, execução e medição.",
+      "dur": 5.8,
+      "beats": [
+        {
+          "t": 0,
+          "img": 0,
+          "cam": [
+            -130,
+            66,
+            900
+          ],
+          "cur": [
+            320,
+            347
+          ],
+          "f": [
+            320,
+            347
+          ]
+        },
+        {
+          "t": 1.2,
+          "click": 1,
+          "img": 1,
+          "cam": [
+            -130,
+            66,
+            900
+          ],
+          "f": [
+            320,
+            347
+          ]
+        },
+        {
+          "t": 1.8,
+          "cam": [
+            96,
+            130,
+            1040
+          ],
+          "cur": [
+            640,
+            330
+          ]
+        },
+        {
+          "t": 3.0,
+          "hl": [
+            100,
+            194,
+            1000,
+            72
+          ],
+          "cam": [
+            96,
+            130,
+            1040
+          ],
+          "fm": [
+            600.0,
+            230.0
+          ]
+        },
+        {
+          "t": 3.4,
+          "note": [
+            550,
+            190,
+            "49% executado, 40% medido"
+          ]
+        }
+      ]
+    },
+    {
+      "cap": "Uma nota de saúde para cada obra.",
+      "sub": "Ela cai quando algo atrasa.",
+      "dur": 6.4,
+      "beats": [
+        {
+          "t": 0,
+          "img": 1,
+          "cam": [
+            860,
+            150,
+            580
+          ],
+          "cur": [
+            1300,
+            330
+          ]
+        },
+        {
+          "t": 1.2,
+          "hl": [
+            1203,
+            194,
+            216,
+            72
+          ],
+          "cam": [
+            860,
+            150,
+            580
+          ],
+          "fm": [
+            1311.0,
+            230.0
+          ]
+        },
+        {
+          "t": 1.6,
+          "note": [
+            1412,
+            190,
+            "Saudável: nota 80",
+            "l"
+          ]
+        },
+        {
+          "t": 3.4,
+          "cam": [
+            900,
+            320,
+            540
+          ],
+          "cur": [
+            1180,
+            470
+          ],
+          "hl": [
+            930,
+            424,
+            490,
+            30
+          ],
+          "note": [
+            1416,
+            420,
+            "Perdeu 5 pontos: tarefa vencida",
+            "l"
+          ]
+        }
+      ]
+    },
+    {
+      "cap": "O que falta para a obra avançar.",
+      "sub": "Marcos da etapa e o resumo do que fazer.",
+      "dur": 7.0,
+      "beats": [
+        {
+          "t": 0,
+          "img": 1,
+          "cam": [
+            96,
+            480,
+            800
+          ],
+          "cur": [
+            198,
+            667
+          ]
+        },
+        {
+          "t": 1.2,
+          "hl": [
+            106,
+            504,
+            796,
+            142
+          ],
+          "cam": [
+            96,
+            480,
+            800
+          ],
+          "fm": [
+            504.0,
+            575.0
+          ]
+        },
+        {
+          "t": 1.6,
+          "note": [
+            114,
+            500,
+            "Os marcos que liberam a próxima etapa"
+          ],
+          "cam": [
+            96,
+            480,
+            800
+          ],
+          "fm": [
+            224,
+            500
+          ]
+        },
+        {
+          "t": 3.8,
+          "cam": [
+            900,
+            580,
+            540
+          ],
+          "cur": [
+            1180,
+            760
+          ],
+          "hl": [
+            934,
+            628,
+            486,
+            250
+          ],
+          "note": [
+            1416,
+            624,
+            "Atenção, situação e o que fazer",
+            "l"
+          ]
+        }
+      ]
+    },
+    {
+      "cap": "Feito por quem constrói, para quem constrói.",
+      "sub": "Veja funcionando numa demonstração.",
+      "dur": 3.4,
+      "beats": [
+        {
+          "t": 0,
+          "end": 1
+        }
+      ]
+    }
+  ]
+}

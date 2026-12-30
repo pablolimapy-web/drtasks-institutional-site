@@ -86,16 +86,19 @@
 
 @media (prefers-reduced-motion: no-preference) {
   [data-site-reveal] {
-    opacity: .001;
-    transform: translate3d(0, 18px, 0);
     transition:
       opacity .78s cubic-bezier(.18,.82,.22,1),
       transform .78s cubic-bezier(.18,.82,.22,1);
   }
-  [data-site-reveal="left"] { transform: translate3d(-24px, 0, 0); }
-  [data-site-reveal="right"] { transform: translate3d(24px, 0, 0); }
-  [data-site-reveal="scale"] { transform: scale(.986); }
-  [data-site-reveal-state="visible"] { opacity: 1; transform: none; }
+  [data-site-reveal-state="pending"] {
+    opacity: .001;
+    transform: translate3d(0, 18px, 0);
+  }
+  [data-site-reveal="left"][data-site-reveal-state="pending"] { transform: translate3d(-24px, 0, 0); }
+  [data-site-reveal="right"][data-site-reveal-state="pending"] { transform: translate3d(24px, 0, 0); }
+  [data-site-reveal="scale"][data-site-reveal-state="pending"] { transform: scale(.986); }
+  [data-site-reveal-state="visible"], [data-site-reveal-state="pending"]:focus-within { opacity: 1; transform: none; }
+  [data-site-reveal-state="pending"]:focus-within { transition: none; }
 }
 
 @media (max-width: 720px) {

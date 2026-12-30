@@ -24,7 +24,7 @@ export default function FluxosProductPage() {
   return (
     <>
       <Header />
-      <main className={styles.page}>
+      <main id="v82-main" tabIndex={-1} className={styles.page}>
         <section className={styles.hero} data-header-tone="dark">
           <div className={`container ${styles.heroGrid}`}>
             <div className={styles.heroCopy}>

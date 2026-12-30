@@ -1,0 +1,25 @@
+.s19-cookie-notice{position:fixed;z-index:65;left:20px;bottom:20px;max-width:min(460px,calc(100% - 40px));padding:19px 21px;background:#fff;color:#0b1f3a;border:1px solid #dce4ef;border-radius:16px;box-shadow:0 16px 50px #0b1f3a35;font:14px/1.55 Inter,system-ui,sans-serif}
+.s19-cookie-notice h2{font-size:17px;line-height:1.25;margin:0 0 6px;color:#0b1f3a}
+.s19-cookie-notice p{margin:0;color:#52647c}
+.s19-cookie-actions{display:flex;flex-wrap:wrap;gap:9px;justify-content:flex-end;margin-top:14px;align-items:center}
+.s19-cookie-primary,.s19-cookie-secondary{display:inline-flex;justify-content:center;align-items:center;min-height:44px;border-radius:10px;padding:9px 15px;font:700 13px/1.3 Inter,system-ui,sans-serif;text-align:center;cursor:pointer;text-decoration:none;border:1px solid #d5deeb}
+.s19-cookie-primary{background:#2563eb;border-color:#2563eb;color:#fff}
+.s19-cookie-secondary{background:#fff;color:#174da8}
+.s19-cookie-notice :focus-visible,.s19-cookie-preferences :focus-visible{outline:3px solid #2563eb;outline-offset:3px}
+.s19-cookie-page{padding:44px 0 80px;background:#f6f8fb;color:#0b1f3a;min-height:60vh;font:15px/1.65 Inter,system-ui,sans-serif}
+.s19-cookie-wrap{width:min(900px,calc(100% - 40px));margin:auto}
+.s19-cookie-page h1{font:780 clamp(32px,4vw,48px)/1.1 "Inter Tight",Inter,sans-serif;color:#0b1f3a;margin:0 0 18px;letter-spacing:-.035em}
+.s19-cookie-preferences section{background:white;border:1px solid #dce4ef;border-radius:14px;padding:20px;margin:14px 0}
+.s19-cookie-preferences h2{font-size:20px;margin:0 0 7px;color:#0b1f3a}
+.s19-cookie-preferences p{margin:0;color:#52647c}
+.s19-cookie-preferences .s19-cookie-actions{justify-content:flex-start}
+@media(max-width:600px){.s19-cookie-notice{left:10px;bottom:calc(100px + env(safe-area-inset-bottom,0px));max-width:calc(100% - 20px);padding:14px 15px}.s19-cookie-actions>*{flex:1 1 auto}}
+.site19-direct-intake .btn{display:inline-flex;margin:8px 8px 0 0;white-space:normal}
+
+/* SITE20 notice stays above the commercial bar and EVA launcher, including short screens. */
+.s19-cookie-notice{overflow:auto;overscroll-behavior:contain;max-height:calc(100dvh - var(--v82-header-height,76px) - 40px)}
+@media(max-width:760px){
+  .s19-cookie-notice{left:10px;bottom:calc(146px + env(safe-area-inset-bottom,0px));max-width:calc(100% - 20px);max-height:max(72px,calc(100dvh - var(--v82-header-height,76px) - 166px - env(safe-area-inset-bottom,0px)))}
+}
+body:has([data-site20-eva-mini]) .s19-cookie-notice,body:has(.v82-drawer:not([hidden])) .s19-cookie-notice{visibility:hidden}
+.s19-cookie-page{padding-top:calc(var(--v82-header-height,76px) + 44px)}

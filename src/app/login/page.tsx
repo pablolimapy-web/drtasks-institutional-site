@@ -1,9 +1,11 @@
 import { createPageMetadata } from "@/lib/seo";
-import { InstitutionalPlaceholder } from "@/components/InstitutionalPlaceholder";
-export const metadata = createPageMetadata(
-  'Entrar',
-  'Acesse o Dr. Tasks para entrar no ambiente da sua operação.',
-  '/login',
-);
+import { site } from "@/lib/site";
+import { configuredAppAccess } from "@/lib/appAccess";
+import { LoginAccess } from "@/components/login-v82/LoginAccess";
 
-export default function Page(){ return <InstitutionalPlaceholder eyebrow="Acesso" title="Entrar no Dr. Tasks" text="Esta rota já está separada do institucional e pronta para receber a integração com autenticação do sistema." primaryLabel="Ir para o app" primaryHref="/app"/> }
+export const dynamic="force-dynamic";
+export const metadata = {
+  ...createPageMetadata("Entrar", "Acesse o Dr. Tasks para entrar no ambiente da sua operação.", "/login"),
+  robots: { index: false, follow: false },
+};
+export default function Page(){return <LoginAccess links={configuredAppAccess(process.env,site.appUrl)}/>;}

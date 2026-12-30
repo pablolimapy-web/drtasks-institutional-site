@@ -7,15 +7,17 @@ const component = readFileSync(new URL("../components/home-commercial/CodropsRef
 const stylesheet = readFileSync(new URL("../components/home-commercial/CodropsReferenceHome.module.css", import.meta.url), "utf8");
 const overview = readFileSync(new URL("../components/home-commercial/HomeModulesOverview.tsx", import.meta.url), "utf8");
 
-test("Home opens with the product-led hero (real app window, no 3D landscape)", () => {
-  const hero = readFileSync(new URL("../components/home-commercial/ProductHero.tsx", import.meta.url), "utf8");
-  assert.match(page, /<ProductHero\s*\/>/);
-  assert.doesNotMatch(page, /<CodropsReferenceHome\s*\/>|<OperationalScrollFilm\s*\/>|<HomeCinematicJourney\s*\/>/);
-  for (const chapter of ["FluxOS", "Financeiro", "Solicitações", "Chat"]) assert.match(hero, new RegExp(`label: "${chapter}"`));
-  assert.match(hero, /useReducedMotion/);
-  assert.match(hero, /primaryCta\.href/);
-  assert.doesNotMatch(hero, /Demonstração com dados fictícios/);
-  assert.doesNotMatch(hero, /<Topography/);
+test("SITE12 opens with the 22/12 product-led hero, its FluxOS screen drawn in HTML", () => {
+  const content = readFileSync(new URL("../components/home-v82/HomeV82Content.tsx", import.meta.url), "utf8");
+  assert.match(page, /<HomeV82Content/);
+  assert.match(content, /Controle suas obras/);
+  assert.match(content, /Proteja sua margem/);
+  assert.match(content, /Acelere seus recebimentos/);
+  // The hero window is HTML (sharp at any size), not a screenshot.
+  assert.match(content, /<HeroFluxScreen \/>/);
+  assert.doesNotMatch(content, /flx-resumo-3x\.webp/);
+  assert.match(content, /<PhoneShowcase/);
+  assert.doesNotMatch(page, /<CodropsReferenceHome|<OperationalScrollFilm|<HomeCinematicJourney/);
 });
 
 test("one GSAP timeline maps native scrolling to entry, zoom, dispersion and reveal", () => {

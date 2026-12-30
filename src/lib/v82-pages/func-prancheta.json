@@ -1,0 +1,359 @@
+{
+  "key": "func-prancheta",
+  "path": "/funcionalidades/prancheta",
+  "title": "Prancheta: croqui e marcação sobre planta e foto da obra",
+  "description": "Prancheta do Dr. Tasks: página infinita para croqui à mão, planejamento da semana e marcação sobre planta e sobre foto de vistoria, guardada dentro da obra.",
+  "night": false,
+  "sections": [
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "fh",
+      "id": null,
+      "html": "<div class=\"wrap\">\n <p class=\"crumb\"><a href=\"/#modulos\">Funcionalidades</a> / Prancheta <span class=\"tg\">Obras</span></p>\n <div class=\"fh-top\"><div><h1>Desenhe sobre a planta e a foto. Fica guardado na obra.</h1><p class=\"lead\">Uma página infinita para croqui, reunião e vistoria, com caneta, notas e marcações.</p><p class=\"fh-pv\">Feito dentro de uma construtora com mais de mil obras executadas.</p></div>\n <div class=\"ctas\"><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a><a class=\"lk\" href=\"/planos\">Ver preço <svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a></div></div>\n <div aria-label=\"Animação interativa: Prancheta\" class=\"dp paused hv\" id=\"dp\">\n  <div class=\"dp-tabs tx-h\"><div aria-label=\"Passos da animação\" class=\"dp-tl\" role=\"tablist\"><button aria-selected=\"true\" class=\"dp-tab\" role=\"tab\" type=\"button\">Quadro<i></i></button><button aria-selected=\"false\" class=\"dp-tab\" role=\"tab\" type=\"button\">Croqui<i></i></button><button aria-selected=\"false\" class=\"dp-tab\" role=\"tab\" type=\"button\">Planta e foto<i></i></button><button aria-selected=\"false\" class=\"dp-tab\" role=\"tab\" type=\"button\">Apresentar<i></i></button></div>\n   <button aria-label=\"Continuar a animação\" class=\"dp-pp\" type=\"button\"><svg aria-hidden=\"true\" class=\"ic-pause\" fill=\"currentColor\" viewBox=\"0 0 24 24\"><rect height=\"16\" rx=\"1.5\" width=\"5\" x=\"5\" y=\"4\"></rect><rect height=\"16\" rx=\"1.5\" width=\"5\" x=\"14\" y=\"4\"></rect></svg><svg aria-hidden=\"true\" class=\"ic-play\" fill=\"currentColor\" viewBox=\"0 0 24 24\"><path d=\"M7 4.5v15l12-7.5z\"></path></svg><span>Continuar</span></button></div>\n  <div class=\"dp-win\"><div class=\"dp-bar\"><i></i><i></i><i></i><span>Dr. Tasks · Prancheta</span></div>\n   <div class=\"dp-view\" style=\"aspect-ratio:1700/900\"><div class=\"dp-cam\"><img alt=\"Tela real de Prancheta no Dr. Tasks\" class=\"on\" decoding=\"async\" height=\"1800\" src=\"/v82/img/prc-p-a.webp\" width=\"3400\"><img alt=\"\" aria-hidden=\"true\" data-src=\"/v82/img/prc-p-croqui.webp\" decoding=\"async\" height=\"1800\" width=\"3400\"><img alt=\"\" aria-hidden=\"true\" data-src=\"/v82/img/prc-p-cad.webp\" decoding=\"async\" height=\"1800\" width=\"3400\"><img alt=\"\" aria-hidden=\"true\" data-src=\"/v82/img/prc-p-foto.webp\" decoding=\"async\" height=\"1800\" width=\"3400\"><img alt=\"\" aria-hidden=\"true\" data-src=\"/v82/img/prc-p-apres.webp\" decoding=\"async\" height=\"1800\" width=\"3400\"><span aria-hidden=\"true\" class=\"dp-hl\"></span><span aria-hidden=\"true\" class=\"dp-note\"><span><b></b></span></span><span aria-hidden=\"true\" class=\"dp-cur dp-cur1\"><span><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M4 2.5l15.5 8.2-6.6 1.9-2.6 6.6z\" fill=\"#2563EB\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-width=\"1.6\"></path></svg><b>Rita</b><em></em></span></span><span aria-hidden=\"true\" class=\"dp-cur dp-cur2\"><span><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M4 2.5l15.5 8.2-6.6 1.9-2.6 6.6z\" fill=\"#2563EB\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-width=\"1.6\"></path></svg><b>Caio</b><em></em></span></span></div>\n    <div aria-hidden=\"true\" class=\"dp-hook\"><p>Aquele croqui do canteiro<br><em>ficou no caderno de quem?</em></p></div>\n    <div class=\"dp-end\"><div><span class=\"lg2\">Dr.<span>Tasks</span></span><p>Feito por quem constrói, <em>para quem constrói.</em></p><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a></div></div></div></div>\n  <div aria-live=\"polite\" class=\"dp-cap\"><b></b><span></span><small>Tela real do sistema · dados de exemplo</small></div>\n <details class=\"site13-narration\"><summary>Ouvir a explicação e ler a transcrição</summary><p class=\"site13-audio-label\">Demonstração do sistema</p><audio aria-label=\"Narração da demonstração de telas\" controls=\"controls\" data-site13-audio=\"desktop\" data-site13-durations=\"[9.72,6.6,7.4,6.2,5.29]\" preload=\"none\" src=\"/v82-1222/vid/prancheta-voz-ap.mp3\"></audio><p class=\"site13-transcript\">Aquele croqui do canteiro ficou no caderno de quem? O planejamento da semana num quadro. Notas, gráfico e pendências na mesma página. Croqui à mão, direto na tela. Com caneta, marca-texto e cotas. Marque sobre a planta e sobre a foto. A vistoria fica registrada na imagem. Apresente na reunião, em tela cheia. E exporte em PDF. Dr. Tasks. Feito por quem constrói, para quem constrói.</p></details></div>\n \n \n</div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "pn vb",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>O desenho que some junto com o caderno</h2></div>\n <div class=\"pnx\"><div aria-hidden=\"true\" class=\"pnx-hd\"><span class=\"h\">Hoje</span><span></span><span class=\"c\">Com o Dr. Tasks</span></div><ol class=\"pnx-l\"><li><div class=\"pnx-a\"><i class=\"pnx-x\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M7 7l10 10M17 7L7 17\"></path></svg></i><div><small>Hoje</small><p>O croqui fica no caderno de quem desenhou.</p></div></div><i class=\"pnx-ar\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12h13M13 6l6 6-6 6\"></path></svg></i><div class=\"pnx-b\"><i class=\"pnx-v\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg></i><div><small>Com o Dr. Tasks</small><b>O desenho fica na obra</b><p>O desenho fica na obra, à vista de toda a equipe.</p></div></div></li><li><div class=\"pnx-a\"><i class=\"pnx-x\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M7 7l10 10M17 7L7 17\"></path></svg></i><div><small>Hoje</small><p>A foto da vistoria vai sem explicação.</p></div></div><i class=\"pnx-ar\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12h13M13 6l6 6-6 6\"></path></svg></i><div class=\"pnx-b\"><i class=\"pnx-v\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg></i><div><small>Com o Dr. Tasks</small><b>Marcação sobre a foto</b><p>Você marca o problema em cima da foto.</p></div></div></li><li><div class=\"pnx-a\"><i class=\"pnx-x\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M7 7l10 10M17 7L7 17\"></path></svg></i><div><small>Hoje</small><p>A reunião termina e o quadro é apagado.</p></div></div><i class=\"pnx-ar\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12h13M13 6l6 6-6 6\"></path></svg></i><div class=\"pnx-b\"><i class=\"pnx-v\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg></i><div><small>Com o Dr. Tasks</small><b>Nada se perde</b><p>A prancheta fica salva, com as versões.</p></div></div></li></ol></div>\n <div class=\"vq\"><h3>Para quem serve</h3><div class=\"vq-g\"><div><b>Engenheiro e arquiteto</b><span>explica a pendência desenhando, não por áudio.</span></div><div><b>Mestre</b><span>vê a marcação no ponto exato.</span></div><div><b>Dono</b><span>acompanha o que foi combinado na reunião de obra.</span></div></div></div>\n <div class=\"c1\"><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a><span>Ao vivo, com quem usa o sistema numa construtora.</span></div></div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "vc",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>Quanto custa, hoje, refazer um serviço por instrução mal entendida?</h2><p>Faça a conta com os números da sua empresa.</p></div>\n <div class=\"vc-b\" data-t=\"q\" id=\"vc\">\n  <div class=\"vc-i\"><p class=\"ex\">Números de exemplo. Troque pelos seus.</p><label class=\"f\"><span>Serviços refeitos por mês</span><input id=\"vc0\" inputmode=\"decimal\" min=\"0\" step=\"1\" type=\"number\" value=\"3\"></label><label class=\"f\"><span>Custo de refazer cada um (R$)</span><input id=\"vc1\" inputmode=\"decimal\" min=\"0\" step=\"50\" type=\"number\" value=\"700\"></label><p class=\"nt\">Conta: serviços refeitos por mês × custo de refazer cada um. É uma estimativa com os números informados, não uma promessa de resultado.</p></div>\n  <div aria-live=\"polite\" class=\"vc-r\">\n   <div><small>Por mês</small><b><i>R$</i><span id=\"vcA\">0,00</span></b></div><hr>\n   <div class=\"tot\"><small>Por ano</small><b><i>R$</i><span id=\"vcB\">0,00</span></b></div>\n   <p>Na demonstração você vê como o Dr. Tasks trata esse ponto.</p><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a>\n  </div>\n </div></div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "kp",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>O que a Prancheta faz por você</h2><p>Caneta, marcador, marca-texto, borracha, formas, notas e cores, numa página sem fim.</p></div>\n <div class=\"win\"><img alt=\"Barra real de ferramentas da Prancheta: canetas, borracha, cores e espessuras\" decoding=\"async\" height=\"128\" loading=\"lazy\" src=\"/v82/img/prc-b-kpi.webp\" width=\"1760\"></div>\n <div class=\"bl\"><article class=\"bk\"><div class=\"bk-t\"><h3>O quadro da reunião de obra</h3><p>Notas por frente de serviço, um gráfico, a lista de pendências e o avanço por etapa na mesma página. Cada pessoa aparece com o seu cursor.</p><ul><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Notas coloridas e figuras</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Pendências com responsável</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Várias pessoas na mesma página</span></li></ul></div>\n   <div class=\"win\"><img alt=\"Tela real de uma prancheta com o planejamento da semana\" decoding=\"async\" height=\"1260\" loading=\"lazy\" src=\"/v82/img/prc-b-quadro.webp\" width=\"1800\"></div></article><article class=\"bk\"><div class=\"bk-t\"><h3>Croqui à mão</h3><p>Você desenha a fachada, o detalhe ou o layout do canteiro com a caneta, no mouse ou no toque, e anota as cotas por cima.</p><ul><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Caneta, marcador e marca-texto</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Notas e setas</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Funciona com mouse e com toque</span></li></ul></div>\n   <div class=\"win\"><img alt=\"Tela real de um croqui de fachada desenhado à mão\" decoding=\"async\" height=\"1180\" loading=\"lazy\" src=\"/v82/img/prc-b-croqui.webp\" width=\"2360\"></div></article><article class=\"bk\"><div class=\"bk-t\"><h3>Marcação sobre a foto da vistoria</h3><p>A foto entra na página e você circula o problema, escreve a observação e deixa a pendência ao lado.</p><ul><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Marcar e anotar sobre a foto</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Marcar sobre a planta</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Exportar em PDF</span></li></ul></div>\n   <div class=\"win\"><img alt=\"Tela real de uma foto de vistoria com as marcações por cima\" decoding=\"async\" height=\"1140\" loading=\"lazy\" src=\"/v82/img/prc-b-foto.webp\" width=\"2400\"></div></article></div>\n <div class=\"vp\"><div><small>Em qual plano entra</small><p>No plano Gestão. Quem contrata o Essencial pode incluir a Prancheta como módulo extra. O valor desse plano é apresentado na demonstração.</p></div><div class=\"vp-a\"><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a><a class=\"lk\" href=\"/planos\">Ver preços <svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a></div></div>\n</div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "lg-s",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>Ligado ao resto da obra</h2><p>A prancheta fica dentro da obra, ao lado do resto.</p></div><div class=\"lg-g\"><a href=\"/funcionalidades/obras\"><b>Obras<svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></b><span>Cada obra com as suas pranchetas.</span></a><a href=\"/funcionalidades/diario-de-obra\"><b>Diário de obra (RDO)<svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></b><span>O que aconteceu no canteiro, com fotos.</span></a><a href=\"/funcionalidades/arquivos\"><b>Arquivos<svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></b><span>Os documentos da obra, na pasta certa.</span></a></div></div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "fq",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>Perguntas frequentes</h2></div><div class=\"fq-l\"><details><summary>Funciona no tablet?</summary><p>Sim. A prancheta foi feita para mouse e para toque, com botões maiores no tablet.</p></details><details><summary>Dá para desenhar sobre uma planta ou uma foto?</summary><p>Sim. A planta ou a foto entra na página, e você desenha, marca e anota por cima.</p></details><details><summary>O desenho fica guardado onde?</summary><p>Dentro da obra, na aba Prancheta, com as versões salvas.</p></details><details><summary>Em qual plano vem a Prancheta?</summary><p>No plano Gestão. Quem contrata o Essencial pode incluir a Prancheta como módulo extra. Os planos estão na <a href=\"/planos\">página de preços</a>.</p></details><details><summary>Preciso trocar tudo de uma vez?</summary><p>Não. Depois da contratação, alguém da equipe do Dr. Tasks entra em contato para ajudar na implantação, na integração e no treinamento. Dá para começar pelas obras ativas e pela rotina que mais pesa.</p></details><details><summary>Como é a demonstração?</summary><p>É ao vivo, guiada por quem usa o sistema numa construtora. Você vê a tela funcionando e tira as dúvidas da sua operação.</p></details></div></div>"
+    },
+    {
+      "kind": "demo",
+      "html": "\n<span class=\"pill\"><b>Dr.</b><span>Tasks</span></span>\n<h2>Veja funcionando na sua operação.</h2>\n<ul><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Demonstração guiada, ao vivo</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Com quem usa o sistema numa construtora</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Tire as dúvidas da sua operação</span></li></ul>\n\n<p class=\"pv\">Feito dentro de uma construtora com mais de mil obras executadas.</p>\n"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "vn",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>Conheça a próxima ferramenta</h2><p>Cada uma tem a sua página, com as telas reais do sistema.</p></div>\n <div class=\"fl-g\"><a href=\"/funcionalidades/gestao-de-tempo\"><b>Gestão de tempo</b><small>Cronômetro e horas por obra e por pessoa.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/fornecedores\"><b>Gestão de fornecedores</b><small>Contratos, certidões e assinatura por link.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/receitas\"><b>Receitas</b><small>O que foi emitido, recebido e o que falta receber.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/despesas\"><b>Despesas</b><small>Cada gasto ligado à obra ou ao escritório.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/fluxo-de-caixa\"><b>Fluxo de caixa</b><small>O caixa de hoje e o projetado em 90 dias.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/solicitacoes-e-aprovacoes\"><b>Solicitações e aprovações</b><small>O pagamento aprovado por alçada.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a></div>\n <p class=\"vn-t\"><a class=\"lk\" href=\"/#modulos\">Ver todas as funcionalidades <svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a></p></div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "end",
+      "id": null,
+      "html": "<div class=\"wrap\"><h2>Feito por quem constrói, <em>para quem constrói.</em></h2></div>"
+    }
+  ],
+  "dpData": [
+    {
+      "cap": "O planejamento da semana num quadro.",
+      "sub": "Notas, gráfico e pendências na mesma página.",
+      "dur": 8.0,
+      "beats": [
+        {
+          "t": 0,
+          "img": 0,
+          "cam": [
+            0,
+            0,
+            1700
+          ],
+          "cur": [
+            1100,
+            620
+          ]
+        },
+        {
+          "t": 0,
+          "hook": 1
+        },
+        {
+          "t": 2.4,
+          "hook": 0
+        },
+        {
+          "t": 3.3,
+          "cam": [
+            520,
+            200,
+            1000
+          ],
+          "cur": [
+            900,
+            520
+          ]
+        },
+        {
+          "t": 4.6,
+          "hl": [
+            575,
+            270,
+            484,
+            322
+          ],
+          "cam": [
+            520,
+            200,
+            1000
+          ],
+          "fm": [
+            817.0,
+            431.0
+          ]
+        },
+        {
+          "t": 5.0,
+          "note": [
+            583,
+            266,
+            "Uma nota para cada frente da semana"
+          ]
+        }
+      ]
+    },
+    {
+      "cap": "Croqui à mão, direto na tela.",
+      "sub": "Com caneta, marca-texto e cotas.",
+      "dur": 6.6,
+      "beats": [
+        {
+          "t": 0,
+          "img": 0,
+          "cam": [
+            60,
+            150,
+            900
+          ],
+          "cur": [
+            600,
+            500
+          ]
+        },
+        {
+          "t": 0.9,
+          "cur": [
+            235,
+            358
+          ],
+          "cam": [
+            -215,
+            120,
+            900
+          ],
+          "f": [
+            235,
+            358
+          ]
+        },
+        {
+          "t": 1.7,
+          "click": 1,
+          "img": 1,
+          "cam": [
+            -215,
+            120,
+            900
+          ],
+          "f": [
+            235,
+            358
+          ]
+        },
+        {
+          "t": 2.3,
+          "cam": [
+            440,
+            200,
+            1240
+          ],
+          "cur": [
+            1100,
+            640
+          ]
+        },
+        {
+          "t": 3.6,
+          "note": [
+            620,
+            300,
+            "Desenhado à mão, com as cotas"
+          ]
+        }
+      ]
+    },
+    {
+      "cap": "Marque sobre a planta e sobre a foto.",
+      "sub": "A vistoria fica registrada na imagem.",
+      "dur": 7.4,
+      "beats": [
+        {
+          "t": 0,
+          "img": 2,
+          "cam": [
+            440,
+            200,
+            1240
+          ],
+          "cur": [
+            1100,
+            640
+          ]
+        },
+        {
+          "t": 1.4,
+          "note": [
+            640,
+            300,
+            "Anotações sobre a planta"
+          ]
+        },
+        {
+          "t": 3.0,
+          "note": null,
+          "img": 3
+        },
+        {
+          "t": 3.6,
+          "cam": [
+            460,
+            210,
+            1000
+          ],
+          "cur": [
+            980,
+            600
+          ]
+        },
+        {
+          "t": 4.6,
+          "hl": [
+            768,
+            458,
+            114,
+            214
+          ],
+          "cam": [
+            460,
+            210,
+            1000
+          ],
+          "fm": [
+            825.0,
+            565.0
+          ]
+        },
+        {
+          "t": 4.9,
+          "note": [
+            776,
+            454,
+            "O problema marcado na foto"
+          ]
+        }
+      ]
+    },
+    {
+      "cap": "Apresente na reunião, em tela cheia.",
+      "sub": "E exporte em PDF.",
+      "dur": 6.2,
+      "beats": [
+        {
+          "t": 0,
+          "img": 3,
+          "cam": [
+            900,
+            60,
+            800
+          ],
+          "cur": [
+            1400,
+            400
+          ]
+        },
+        {
+          "t": 0.9,
+          "cur": [
+            1282,
+            154
+          ],
+          "cam": [
+            882,
+            -58,
+            800
+          ],
+          "f": [
+            1282,
+            154
+          ]
+        },
+        {
+          "t": 1.7,
+          "click": 1,
+          "img": 4,
+          "cam": [
+            882,
+            -58,
+            800
+          ],
+          "f": [
+            1282,
+            154
+          ]
+        },
+        {
+          "t": 2.3,
+          "cam": [
+            0,
+            0,
+            1700
+          ],
+          "cur": [
+            1500,
+            700
+          ]
+        },
+        {
+          "t": 3.4,
+          "note": [
+            262,
+            110,
+            "A prancheta vira apresentação"
+          ]
+        }
+      ]
+    },
+    {
+      "cap": "Feito por quem constrói, para quem constrói.",
+      "sub": "Veja funcionando numa demonstração.",
+      "dur": 3.4,
+      "beats": [
+        {
+          "t": 0,
+          "end": 1
+        }
+      ]
+    }
+  ]
+}

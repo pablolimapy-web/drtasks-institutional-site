@@ -5,8 +5,7 @@ import { readFileSync } from "node:fs";
 const read = (path: string) => readFileSync(new URL(path, import.meta.url), "utf8");
 
 const home = read("../app/home.css");
-const header = read("../components/Header.module.css");
-const menu = read("../components/StaggeredMegaMenu.module.css");
+const header = read("../app/site-v82.css");
 
 test("hero CTA hover has lift, light sweep, arrow travel and tactile press", () => {
   assert.match(home, /\/\* v41 — hero CTA interaction \*\/[\s\S]*?\.hero-commercial \.hero-actions \.button\s*\{[\s\S]*?position:\s*relative[\s\S]*?overflow:\s*hidden/);
@@ -17,10 +16,8 @@ test("hero CTA hover has lift, light sweep, arrow travel and tactile press", () 
   assert.match(home, /\.hero-commercial \.hero-actions \.button:active\s*\{[\s\S]*?scale\(\.98\)/);
 });
 
-test("header CTA and plus trigger use richer matching hover motion", () => {
-  assert.match(header, /\/\* v41 — header CTA interaction \*\/[\s\S]*?\.demoButton:hover\s*\{[\s\S]*?translateY\(-2px\)[\s\S]*?scale\(1\.015\)/);
-  assert.match(header, /\.demoButton::before\s*\{[\s\S]*?translateX\(-145%\)/);
-  assert.match(header, /\.demoButton:hover::before\s*\{[\s\S]*?translateX\(145%\)/);
-  assert.match(menu, /\/\* v41 — menu trigger interaction \*\/[\s\S]*?\.trigger:hover \.icon\s*\{[\s\S]*?rotate\(18deg\)[\s\S]*?scale\(1\.08\)/);
-  assert.match(menu, /\.trigger:active\s*\{[\s\S]*?scale\(\.94\)/);
+test("SITE01 header CTA and burger use the v82 motion", () => {
+  assert.match(header, /\.v82-cta:hover\{[^}]*translateY\(-1px\)/);
+  assert.match(header, /\.v82-cta:active\{transform:scale\(\.98\)/);
+  assert.match(header, /\.v82-burger\[aria-expanded=true\] span:first-child\{[^}]*rotate\(45deg\)/);
 });

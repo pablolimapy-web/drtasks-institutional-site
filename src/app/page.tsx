@@ -1,36 +1,17 @@
 import { createPageMetadata } from "@/lib/seo";
-import { homeHeroNarrative } from "@/lib/homeCommercialNarrative";
-import { ProductHero } from "@/components/home-commercial/ProductHero";
+import { pageSummary } from "@/lib/site13Narration";
 import { Header } from "@/components/Header";
-import { HomeModulesOverview } from "@/components/home-commercial/HomeModulesOverview";
-import { HomeModuleDetails } from "@/components/home-commercial/HomeModuleDetails";
-import { OperationalEfficiencyStory } from "@/components/home-commercial/OperationalEfficiencyStory";
-import { OperationalProof } from "@/components/home-commercial/OperationalProof";
-import { CompetitiveDifference } from "@/components/home-commercial/CompetitiveDifference";
-import { AIPositioning } from "@/components/home-commercial/AIPositioning";
-import { OriginStory } from "@/components/OriginStory";
-import { FinalCTA } from "@/components/FinalCTA";
 import { Footer } from "@/components/Footer";
-import editorial from "@/components/home-commercial/HomeEditorialSystem.module.css";
+import { HomeV82Content } from "@/components/home-v82/HomeV82Content";
+import { HomeV82Experience } from "@/components/home-v82/HomeV82Interactions";
+import "@/components/home-v82/home-v82.css";
 
-export const metadata = createPageMetadata("Gestão operacional conectada", homeHeroNarrative.metadataDescription, "/");
+export const metadata = createPageMetadata(
+  "Sistema de gestão de obras para construtoras",
+  "Sistema de gestão de obras para construtoras: orçamento, cronograma, diário de obra, medições, compras e financeiro num só fluxo. Feito dentro de uma construtora.",
+  "/",
+);
 
 export default function HomePage() {
-  return (
-    <>
-      <div className={editorial.homeHeader}><Header /></div>
-      <main className={editorial.home}>
-        <ProductHero />
-        <HomeModulesOverview />
-        <OperationalEfficiencyStory />
-        <HomeModuleDetails />
-        <OperationalProof />
-        <CompetitiveDifference />
-        <AIPositioning />
-        <OriginStory />
-        <FinalCTA />
-      </main>
-      <Footer />
-    </>
-  );
+  return <HomeV82Experience header={<Header summary={pageSummary("home")} />} footer={<Footer />}><HomeV82Content /></HomeV82Experience>;
 }

@@ -1,0 +1,4939 @@
+{
+  "version": "2026-12-22",
+  "archive": {
+    "name": "Site_Dr_Tasks_completo_2026-12-22.zip",
+    "sha256": "3217e11c1b1d4ad135e85d10a43dd180d3b7ece20bf67f6cf772f68ef7851ffa"
+  },
+  "assets": {
+    "img/agd-b-dia.webp": {
+      "target": "v82/img/agd-b-dia.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/agd-b-dia.webp"
+      },
+      "sha256": "bb4694c9ec236755b879fc955eb980277bcc460b8c8aab44ed939a067e21ef1d",
+      "bytes": 80478,
+      "change": "same"
+    },
+    "img/agd-b-plano.webp": {
+      "target": "v82/img/agd-b-plano.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/agd-b-plano.webp"
+      },
+      "sha256": "09e51a6c64485f067fceaea28cc97ee747014097001da19368768a1d1398e63d",
+      "bytes": 77088,
+      "change": "same"
+    },
+    "img/agd-p-a.webp": {
+      "target": "v82/img/agd-p-a.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/agd-p-a.webp"
+      },
+      "sha256": "bc7073e4f0d04d0c197536b3d6dbd0f14e60b015ffeca29ab00ea7330f64617e",
+      "bytes": 212436,
+      "change": "same"
+    },
+    "img/agd-p-eq.webp": {
+      "target": "v82/img/agd-p-eq.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/agd-p-eq.webp"
+      },
+      "sha256": "2e220ed7ae2057fba3fa4580910c241a9347d74a94b33a08e779e73037efbac1",
+      "bytes": 169630,
+      "change": "same"
+    },
+    "img/agd-p-ok.webp": {
+      "target": "v82/img/agd-p-ok.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/agd-p-ok.webp"
+      },
+      "sha256": "3057899df25b1bffd295590f3a3525d9336fadecfb3c15c9e7a06cb04377eaec",
+      "bytes": 210108,
+      "change": "same"
+    },
+    "img/agd-p-plano.webp": {
+      "target": "v82/img/agd-p-plano.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/agd-p-plano.webp"
+      },
+      "sha256": "be9656001b4c726bcec8988ae0042e046fa7c071e1215d714013f3a93dfef1ca",
+      "bytes": 134888,
+      "change": "same"
+    },
+    "img/app-ativ1.webp": {
+      "target": "v82/img/app-ativ1.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/app-ativ1.webp"
+      },
+      "sha256": "5a48f617473f11804aeda29a6879a581c6c5144b2303e8703db4f2c548855085",
+      "bytes": 50872,
+      "change": "same"
+    },
+    "img/app-ativ2.webp": {
+      "target": "v82/img/app-ativ2.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/app-ativ2.webp"
+      },
+      "sha256": "3ba8dca7c5bf637bd886b4d49a9150b21565eebf76f98c5bf79c8a5dc80dd7be",
+      "bytes": 50968,
+      "change": "same"
+    },
+    "img/app-clima1.webp": {
+      "target": "v82/img/app-clima1.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/app-clima1.webp"
+      },
+      "sha256": "1820926273809eb615cb3f83971729be7d2dc129099d390fa4f9045c422aa918",
+      "bytes": 46450,
+      "change": "same"
+    },
+    "img/app-clima2.webp": {
+      "target": "v82/img/app-clima2.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/app-clima2.webp"
+      },
+      "sha256": "20d840b4564161aaf109df05e1fd31e71d2d943982124cc2f21626893dca8166",
+      "bytes": 47968,
+      "change": "same"
+    },
+    "img/app-clima3.webp": {
+      "target": "v82/img/app-clima3.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/app-clima3.webp"
+      },
+      "sha256": "c5afebafdfcc1520bfc20953d19edc042e5548f0841890cfeae85a64463ffdac",
+      "bytes": 48164,
+      "change": "same"
+    },
+    "img/app-conf0.webp": {
+      "target": "v82/img/app-conf0.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/app-conf0.webp"
+      },
+      "sha256": "523c813a613268fd5921a0b9ee19802e7c2c10f202e9b9210e0a99c8c889423a",
+      "bytes": 52356,
+      "change": "same"
+    },
+    "img/app-conf1.webp": {
+      "target": "v82/img/app-conf1.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/app-conf1.webp"
+      },
+      "sha256": "f5a0a58c812a366b65e4e00690d1b1295db2edf359b1ba0db783fce8dc1806bb",
+      "bytes": 54692,
+      "change": "same"
+    },
+    "img/app-diario.webp": {
+      "target": "v82/img/app-diario.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/app-diario.webp"
+      },
+      "sha256": "ddf45610f137950f55f0b415941c4f662cf62b4c2c854e9aff8470b74d3bead7",
+      "bytes": 80416,
+      "change": "same"
+    },
+    "img/app-form.webp": {
+      "target": "v82/img/app-form.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/app-form.webp"
+      },
+      "sha256": "50503e37d9ac7ecc081132ebe55989ac69bc6c61dbb663b19a80381359a54b7d",
+      "bytes": 46606,
+      "change": "same"
+    },
+    "img/app-fotos.webp": {
+      "target": "v82/img/app-fotos.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/app-fotos.webp"
+      },
+      "sha256": "5b766e3ca9aba7784866279efb4074e6e7acd89ddc206d4bf40ba65b3106abf2",
+      "bytes": 56080,
+      "change": "same"
+    },
+    "img/app-home-160.webp": {
+      "target": "v82/img/app-home-160.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/app-home-160.webp"
+      },
+      "sha256": "d9664a32605e25986cbcd72a05f27df03506895a104e8063413e894cc3b15daa",
+      "bytes": 11674,
+      "change": "same"
+    },
+    "img/app-home-215.webp": {
+      "target": "v82/img/app-home-215.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/app-home-215.webp"
+      },
+      "sha256": "ec3e68187769474fb400beadbf1f513fc25c8730b92a3b42e4881d78e22ff65b",
+      "bytes": 18330,
+      "change": "same"
+    },
+    "img/app-home-265.webp": {
+      "target": "v82/img/app-home-265.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/app-home-265.webp"
+      },
+      "sha256": "08694152aa8b7eadeef0360b636648f82f4b7341d61818d7587b35394d83cca1",
+      "bytes": 23848,
+      "change": "same"
+    },
+    "img/app-home-320.webp": {
+      "target": "v82/img/app-home-320.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/app-home-320.webp"
+      },
+      "sha256": "0f96d691f9369131fcc8973c4bf46489ddab316a373fe5fe2cacac8c32e7694b",
+      "bytes": 30694,
+      "change": "same"
+    },
+    "img/app-home-430.webp": {
+      "target": "v82/img/app-home-430.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/app-home-430.webp"
+      },
+      "sha256": "dabddb5a195c4a56cbe4bd400be6bd036ff36f4748476fc8a672c55dad3b5459",
+      "bytes": 46410,
+      "change": "same"
+    },
+    "img/app-home-530.webp": {
+      "target": "v82/img/app-home-530.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/app-home-530.webp"
+      },
+      "sha256": "a89881326b1097280a8bde3647a490ce0844b723d89661b99ecf48a9f50982dd",
+      "bytes": 59744,
+      "change": "same"
+    },
+    "img/app-home-640.webp": {
+      "target": "v82/img/app-home-640.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/app-home-640.webp"
+      },
+      "sha256": "a4da8d880d68cc2839d1cfd8e3a642f66a9e9651dbe889b330723ff153358dbc",
+      "bytes": 76840,
+      "change": "same"
+    },
+    "img/app-home-780.webp": {
+      "target": "v82/img/app-home-780.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/app-home-780.webp"
+      },
+      "sha256": "53efd85ad4574a51d09d2b84bc47c650d2c604169d72891c73aa867dd42a8d67",
+      "bytes": 96256,
+      "change": "same"
+    },
+    "img/app-home.webp": {
+      "target": "v82/img/app-home.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/app-home.webp"
+      },
+      "sha256": "18d2da9cba073b56b8ab61fafbd127e2ac909c52a3526fd1a2e041088ef09a15",
+      "bytes": 63430,
+      "change": "same"
+    },
+    "img/app-picker.webp": {
+      "target": "v82/img/app-picker.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/app-picker.webp"
+      },
+      "sha256": "ce8ca13903f2ecfee033794ab1ab23080b5b655b20447b73b3199244c2b34a92",
+      "bytes": 65824,
+      "change": "same"
+    },
+    "img/app-relato.webp": {
+      "target": "v82/img/app-relato.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/app-relato.webp"
+      },
+      "sha256": "25626a8dd1b6f67334b7136564127a51a8d7d6eb3b4f9fd0060c9ba8f077faa7",
+      "bytes": 55326,
+      "change": "same"
+    },
+    "img/app-sent.webp": {
+      "target": "v82/img/app-sent.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/app-sent.webp"
+      },
+      "sha256": "a9eae7db5c4e326b6e9565701a1d67f2245a582e28818971b397996155b2a258",
+      "bytes": 57000,
+      "change": "same"
+    },
+    "img/apple-touch-icon.png": {
+      "target": "v82/img/apple-touch-icon.png",
+      "source": {
+        "kind": "zip",
+        "member": "img/apple-touch-icon.png"
+      },
+      "sha256": "6a95faaa0cd10057727b2b311cf0476ddb282fd0f1faef650695e95f87b96866",
+      "bytes": 3938,
+      "change": "same"
+    },
+    "img/arq-b-modal.webp": {
+      "target": "v82/img/arq-b-modal.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/arq-b-modal.webp"
+      },
+      "sha256": "6ee989631af3b3e00e2d226bd0090431d4ff1cb57d7edbbf30c76226504e44ca",
+      "bytes": 23316,
+      "change": "same"
+    },
+    "img/arq-p-ass.webp": {
+      "target": "v82/img/arq-p-ass.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/arq-p-ass.webp"
+      },
+      "sha256": "3538fd8826c8f81786831e8fa4ac5f69e44ffc98cca9d584b23ecb27e549d374",
+      "bytes": 92932,
+      "change": "same"
+    },
+    "img/arq-p-enviado.webp": {
+      "target": "v82/img/arq-p-enviado.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/arq-p-enviado.webp"
+      },
+      "sha256": "bda40e4ce8d965e36a1b88b2df736c754ab7bbfd03ac5b40d9e43383d245bd17",
+      "bytes": 120438,
+      "change": "same"
+    },
+    "img/arq-p-files.webp": {
+      "target": "v82/img/arq-p-files.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/arq-p-files.webp"
+      },
+      "sha256": "590d5595d77d0b6925d268a362c18a8657a095c2f62a7d643bb2221cec81c60d",
+      "bytes": 118022,
+      "change": "same"
+    },
+    "img/arq-p-modal.webp": {
+      "target": "v82/img/arq-p-modal.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/arq-p-modal.webp"
+      },
+      "sha256": "ca91840d7978b8affbc726c91b76cd5dd2f5fb808c127e7cba96b8a55bd674db",
+      "bytes": 86188,
+      "change": "same"
+    },
+    "img/arq-p-pastas.webp": {
+      "target": "v82/img/arq-p-pastas.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/arq-p-pastas.webp"
+      },
+      "sha256": "c21206f305cda5f9a93e6cc140e3a67786b17a8fad19d2e0bbca920714c36c0a",
+      "bytes": 133726,
+      "change": "same"
+    },
+    "img/arq-p-view.webp": {
+      "target": "v82/img/arq-p-view.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/arq-p-view.webp"
+      },
+      "sha256": "20408a95be060f6c23842d6dd1b522744a0a425b265a3a0fdd638f0a4d3ea7e9",
+      "bytes": 109114,
+      "change": "same"
+    },
+    "img/blog-apontamento-de-horas-og.jpg": {
+      "target": "v82-1222/img/blog-apontamento-de-horas-og.jpg",
+      "source": {
+        "kind": "zip",
+        "member": "img/blog-apontamento-de-horas-og.jpg"
+      },
+      "sha256": "9dd1a6c2eb6ce1fa073da848d936267605fcd1e2113eb93221dac784a31478b2",
+      "bytes": 197591,
+      "change": "new"
+    },
+    "img/blog-compras-og.jpg": {
+      "target": "v82-1222/img/blog-compras-og.jpg",
+      "source": {
+        "kind": "zip",
+        "member": "img/blog-compras-og.jpg"
+      },
+      "sha256": "cc9b12776e3012aa3d833dfde7037b70c5034ba79cb098272955bfd4a397526a",
+      "bytes": 211086,
+      "change": "new"
+    },
+    "img/blog-comunicacao-og.jpg": {
+      "target": "v82-1222/img/blog-comunicacao-og.jpg",
+      "source": {
+        "kind": "zip",
+        "member": "img/blog-comunicacao-og.jpg"
+      },
+      "sha256": "de3bc8f291522ac5b37e843cc2b867e91f3be956fa050ad3b20f041b6d6f13f1",
+      "bytes": 193909,
+      "change": "new"
+    },
+    "img/blog-cronograma-de-obra-og.jpg": {
+      "target": "v82-1222/img/blog-cronograma-de-obra-og.jpg",
+      "source": {
+        "kind": "zip",
+        "member": "img/blog-cronograma-de-obra-og.jpg"
+      },
+      "sha256": "bc0f6b42b81f1014b3c117cb6cc781cfbf7cd1626c9d71a8b6fa4f40a9a4f9be",
+      "bytes": 134137,
+      "change": "new"
+    },
+    "img/blog-diario-de-obra-og.jpg": {
+      "target": "v82-1222/img/blog-diario-de-obra-og.jpg",
+      "source": {
+        "kind": "zip",
+        "member": "img/blog-diario-de-obra-og.jpg"
+      },
+      "sha256": "7f95bbbac5aa85f375aacad45a2d055f7970b4c42de0f7f8e8f1046d329c5380",
+      "bytes": 154973,
+      "change": "new"
+    },
+    "img/blog-documentos-og.jpg": {
+      "target": "v82-1222/img/blog-documentos-og.jpg",
+      "source": {
+        "kind": "zip",
+        "member": "img/blog-documentos-og.jpg"
+      },
+      "sha256": "6482aecb26e1fe931e132baa6fd159c3e636df2e82e76041d0d3a90322e022fe",
+      "bytes": 166137,
+      "change": "new"
+    },
+    "img/blog-financeiro-construtoras-og.jpg": {
+      "target": "v82-1222/img/blog-financeiro-construtoras-og.jpg",
+      "source": {
+        "kind": "zip",
+        "member": "img/blog-financeiro-construtoras-og.jpg"
+      },
+      "sha256": "283315084b8a1cbf948c0781866eaba9813ac70388dcffbea4422c2178e2917b",
+      "bytes": 127131,
+      "change": "new"
+    },
+    "img/blog-gestao-de-tarefas-og.jpg": {
+      "target": "v82-1222/img/blog-gestao-de-tarefas-og.jpg",
+      "source": {
+        "kind": "zip",
+        "member": "img/blog-gestao-de-tarefas-og.jpg"
+      },
+      "sha256": "ff74e701bda541004958312011b303d9fb29151e6234f30eb16b33f14a9a7d0b",
+      "bytes": 171974,
+      "change": "new"
+    },
+    "img/blog-help-desk-og.jpg": {
+      "target": "v82-1222/img/blog-help-desk-og.jpg",
+      "source": {
+        "kind": "zip",
+        "member": "img/blog-help-desk-og.jpg"
+      },
+      "sha256": "873a24f824ea875237d50bdb834bfdf5e07532531368dab8def472dddabaacfa",
+      "bytes": 124339,
+      "change": "new"
+    },
+    "img/blog-medicao-de-obra-og.jpg": {
+      "target": "v82-1222/img/blog-medicao-de-obra-og.jpg",
+      "source": {
+        "kind": "zip",
+        "member": "img/blog-medicao-de-obra-og.jpg"
+      },
+      "sha256": "b1ba309ee9f0de1127a6380dd6c2794afa74606c03fbe51facd62883efbeb41c",
+      "bytes": 158769,
+      "change": "new"
+    },
+    "img/blog-orcamento-de-obras-og.jpg": {
+      "target": "v82-1222/img/blog-orcamento-de-obras-og.jpg",
+      "source": {
+        "kind": "zip",
+        "member": "img/blog-orcamento-de-obras-og.jpg"
+      },
+      "sha256": "dfd2bc470e4833266c3090c44c3cdfccb115318e2f39be643c3f5f6109b99850",
+      "bytes": 118452,
+      "change": "new"
+    },
+    "img/blog-softwares-construtoras-og.jpg": {
+      "target": "v82-1222/img/blog-softwares-construtoras-og.jpg",
+      "source": {
+        "kind": "zip",
+        "member": "img/blog-softwares-construtoras-og.jpg"
+      },
+      "sha256": "b67247fb88ac4428582359be7239448554f6d1e09be18b191a3582f153b1eafe",
+      "bytes": 147449,
+      "change": "new"
+    },
+    "img/canteiro.webp": {
+      "target": "v82/img/canteiro.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/canteiro.webp"
+      },
+      "sha256": "190e5f903736d87a73426e1b1478d38093c8536ee5aaea9a6cd4464b5540c416",
+      "bytes": 110530,
+      "change": "same"
+    },
+    "img/cdc-app-ch1.webp": {
+      "target": "v82/img/cdc-app-ch1.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/cdc-app-ch1.webp"
+      },
+      "sha256": "1c1cc32b5f9e9da25b470f44d01c5a86cb75f583d14030568a3fe43e07701bba",
+      "bytes": 56160,
+      "change": "same"
+    },
+    "img/cdc-app-ch2.webp": {
+      "target": "v82/img/cdc-app-ch2.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/cdc-app-ch2.webp"
+      },
+      "sha256": "60ba1f8a3cf1b8e0d8f8dbe2614ce93579fae0e6cd989dd72d965faec9192bf5",
+      "bytes": 51024,
+      "change": "same"
+    },
+    "img/cdc-app-ch3.webp": {
+      "target": "v82/img/cdc-app-ch3.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/cdc-app-ch3.webp"
+      },
+      "sha256": "605f271ce1072dd0049e8edefe704f251d64809bf7ecc6c0836802375d7d604b",
+      "bytes": 57300,
+      "change": "same"
+    },
+    "img/cdc-app-ch4.webp": {
+      "target": "v82/img/cdc-app-ch4.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/cdc-app-ch4.webp"
+      },
+      "sha256": "dbb4a4fc4cf1832f80a4bbae1407ecb8f5c90df6742e1d70cc68d7de647f99ef",
+      "bytes": 56866,
+      "change": "same"
+    },
+    "img/cdc-app-co2.webp": {
+      "target": "v82/img/cdc-app-co2.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/cdc-app-co2.webp"
+      },
+      "sha256": "0572d5752bae416516ccbce9f6eeb1a9b352cd004e12c911d608869cbf1a019d",
+      "bytes": 51302,
+      "change": "same"
+    },
+    "img/cdc-app-co3.webp": {
+      "target": "v82/img/cdc-app-co3.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/cdc-app-co3.webp"
+      },
+      "sha256": "26ef186019dd6f25164f54aaedcbd5fd37ca533e5506483548360f6a938b56dd",
+      "bytes": 51298,
+      "change": "same"
+    },
+    "img/cdc-app-fim.webp": {
+      "target": "v82/img/cdc-app-fim.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/cdc-app-fim.webp"
+      },
+      "sha256": "9e740cefa807036877cce93a18bae56c302f48f9f0a4575b4fed27d50972e82d",
+      "bytes": 60854,
+      "change": "same"
+    },
+    "img/cdc-app-hoje.webp": {
+      "target": "v82/img/cdc-app-hoje.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/cdc-app-hoje.webp"
+      },
+      "sha256": "0faf3aea07ec698147b7a723b9f420175a8ee8d4ca69843813d3977378830221",
+      "bytes": 64738,
+      "change": "same"
+    },
+    "img/cdc-app-prev.webp": {
+      "target": "v82/img/cdc-app-prev.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/cdc-app-prev.webp"
+      },
+      "sha256": "053dc5ec388bf35261014c7bf7a353973ff8069ef407bc0a04af99790ba1cba3",
+      "bytes": 82680,
+      "change": "same"
+    },
+    "img/cdc-app-scan.webp": {
+      "target": "v82/img/cdc-app-scan.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/cdc-app-scan.webp"
+      },
+      "sha256": "a7205c46bd762225fba71fc477828724a1068568973f6ee274fa1b4a17f8cea4",
+      "bytes": 51800,
+      "change": "same"
+    },
+    "img/cdc-b-ch.webp": {
+      "target": "v82/img/cdc-b-ch.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/cdc-b-ch.webp"
+      },
+      "sha256": "55a12dc583e99c2c5e431d576cc2613b9493e4c1582db63576bfb2c63d673e0f",
+      "bytes": 96396,
+      "change": "same"
+    },
+    "img/cdc-b-cli.webp": {
+      "target": "v82/img/cdc-b-cli.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/cdc-b-cli.webp"
+      },
+      "sha256": "2751e5d26ca558a273a488f88254d94237cbc2ca23700b661714b486c410d084",
+      "bytes": 109044,
+      "change": "same"
+    },
+    "img/cdc-b-fila.webp": {
+      "target": "v82/img/cdc-b-fila.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/cdc-b-fila.webp"
+      },
+      "sha256": "20446b3ef6a007560859876488ef06c7bef171318c14d525a237733e46b9ee86",
+      "bytes": 103320,
+      "change": "same"
+    },
+    "img/cdc-b-imr.webp": {
+      "target": "v82/img/cdc-b-imr.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/cdc-b-imr.webp"
+      },
+      "sha256": "c046da62d57dbd87a29c2eabf17c90a13233a08da28b3c53e1a7d04c7260dd50",
+      "bytes": 92944,
+      "change": "same"
+    },
+    "img/cdc-p-a.webp": {
+      "target": "v82/img/cdc-p-a.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/cdc-p-a.webp"
+      },
+      "sha256": "951ac48ef2439b1c0bfec95fc0ce8b938da55e9c095e1c0d80a8310374bb0ba9",
+      "bytes": 249528,
+      "change": "same"
+    },
+    "img/cdc-p-ch.webp": {
+      "target": "v82/img/cdc-p-ch.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/cdc-p-ch.webp"
+      },
+      "sha256": "2e771963706c030212db5494b5f256be0649ea641856368cc1911bd8c2cd7856",
+      "bytes": 158666,
+      "change": "same"
+    },
+    "img/cdc-p-cli.webp": {
+      "target": "v82/img/cdc-p-cli.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/cdc-p-cli.webp"
+      },
+      "sha256": "d01bcf3d717e400884c6dc0a1877c15831a76c6cf9ca36901ae2c08b1e7c1286",
+      "bytes": 191650,
+      "change": "same"
+    },
+    "img/cdc-p-prev.webp": {
+      "target": "v82/img/cdc-p-prev.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/cdc-p-prev.webp"
+      },
+      "sha256": "a4a3a8590e18289c06c2214697e61ef13be206f506caf959e4b799ba5dede139",
+      "bytes": 253938,
+      "change": "same"
+    },
+    "img/cht-b-comb.webp": {
+      "target": "v82-1222/img/cht-b-comb.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/cht-b-comb.webp"
+      },
+      "sha256": "740fe4a9a889133f72e493f12effc2a55d957bf1290448d0d8a0b60fbb04ae6e",
+      "bytes": 50998,
+      "change": "new"
+    },
+    "img/cht-b-conv.webp": {
+      "target": "v82-1222/img/cht-b-conv.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/cht-b-conv.webp"
+      },
+      "sha256": "b28ace62623dc6065ed7356895c8723e3c442131d3a5b1192259f486a2f4328b",
+      "bytes": 119082,
+      "change": "new"
+    },
+    "img/cht-b-prova.webp": {
+      "target": "v82-1222/img/cht-b-prova.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/cht-b-prova.webp"
+      },
+      "sha256": "37a318be55aab9bcd4b6192ce365b275286c930c7fc25d7955ed134af5ffe375",
+      "bytes": 149204,
+      "change": "new"
+    },
+    "img/cht-b-zap.webp": {
+      "target": "v82-1222/img/cht-b-zap.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/cht-b-zap.webp"
+      },
+      "sha256": "4f53ceab0b92bac0d1295cde5496cd5633a0dff35c3098a9fcca85a61b7b7cfc",
+      "bytes": 115390,
+      "change": "new"
+    },
+    "img/cht-x-a.webp": {
+      "target": "v82-1222/img/cht-x-a.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/cht-x-a.webp"
+      },
+      "sha256": "4757705121044b10e87f574e346ebe455cd174d7e587a364b01777dbedc9cbca",
+      "bytes": 259834,
+      "change": "new"
+    },
+    "img/cht-x-b.webp": {
+      "target": "v82-1222/img/cht-x-b.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/cht-x-b.webp"
+      },
+      "sha256": "17da7ff818cad43c54a180dc6bb6a2163cf66467391355e6b0b33dbd8b3d1e17",
+      "bytes": 152046,
+      "change": "new"
+    },
+    "img/cht-x-c.webp": {
+      "target": "v82-1222/img/cht-x-c.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/cht-x-c.webp"
+      },
+      "sha256": "8806f2843abc5117b64955313df4c70e5db9f385edac3fd40aaf5ecb52adddd3",
+      "bytes": 228116,
+      "change": "new"
+    },
+    "img/cht-x-d.webp": {
+      "target": "v82-1222/img/cht-x-d.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/cht-x-d.webp"
+      },
+      "sha256": "1650b6314a2b57d974943e4cf8097fb2e6ba2d876bd0624cc1b45fe4b5ebe164",
+      "bytes": 295094,
+      "change": "new"
+    },
+    "img/cht-x-e.webp": {
+      "target": "v82-1222/img/cht-x-e.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/cht-x-e.webp"
+      },
+      "sha256": "8d040526f3c77e4fc9c63dbcd7eb15320b51f0ffb5a0e3958783a2b69739488b",
+      "bytes": 158026,
+      "change": "new"
+    },
+    "img/cht-x-f.webp": {
+      "target": "v82-1222/img/cht-x-f.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/cht-x-f.webp"
+      },
+      "sha256": "1ca54ec609b0e702d43bbba83be2870a3d70211fc03b7d76f02d747a83ab3389",
+      "bytes": 298360,
+      "change": "new"
+    },
+    "img/cht-x-g.webp": {
+      "target": "v82-1222/img/cht-x-g.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/cht-x-g.webp"
+      },
+      "sha256": "56932f6e6793a4634c2626fb3b2323a0d2607e46ba8da5b9dcc07c9c202a996c",
+      "bytes": 283668,
+      "change": "new"
+    },
+    "img/cht-x-h.webp": {
+      "target": "v82-1222/img/cht-x-h.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/cht-x-h.webp"
+      },
+      "sha256": "2fcd1b2fc90edf9a5e64bb9112db2ef6914858f5a1dac3b119a31a232deacb90",
+      "bytes": 295950,
+      "change": "new"
+    },
+    "img/cht-x-i.webp": {
+      "target": "v82-1222/img/cht-x-i.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/cht-x-i.webp"
+      },
+      "sha256": "2acd814a6e4361ef2eb9687108fedb77b0132b83fa7f0f77470a78c1ad96278f",
+      "bytes": 312086,
+      "change": "new"
+    },
+    "img/cht-x-j.webp": {
+      "target": "v82-1222/img/cht-x-j.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/cht-x-j.webp"
+      },
+      "sha256": "4895627e4c5eaaafe8217c460131fb1d4d1f0224968b5a0f5b728ab603699525",
+      "bytes": 248668,
+      "change": "new"
+    },
+    "img/chx-comb1.webp": {
+      "target": "v82-1222/img/chx-comb1.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/chx-comb1.webp"
+      },
+      "sha256": "d1a1f49e75d154e5cfae1d7ca07d452e1fc0277c465d0f6f5a6c38e6d5bd054d",
+      "bytes": 80130,
+      "change": "new"
+    },
+    "img/chx-comb2.webp": {
+      "target": "v82-1222/img/chx-comb2.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/chx-comb2.webp"
+      },
+      "sha256": "f1e0981f1d4f809a232ca26d30f1fa8748f4eccebbcdf8b40ec4f1efbcdf0d23",
+      "bytes": 61438,
+      "change": "new"
+    },
+    "img/chx-comb3.webp": {
+      "target": "v82-1222/img/chx-comb3.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/chx-comb3.webp"
+      },
+      "sha256": "985126916cff6019bd908a86c6a9f32657e74426caf1c19d2a3aff26de81251b",
+      "bytes": 80294,
+      "change": "new"
+    },
+    "img/chx-conv0.webp": {
+      "target": "v82-1222/img/chx-conv0.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/chx-conv0.webp"
+      },
+      "sha256": "d6a3e6d0e0af5ad1bdb5ff5b7a783800a4bc2d74739fe5ea8a7196ff149753a9",
+      "bytes": 77764,
+      "change": "new"
+    },
+    "img/chx-inv1.webp": {
+      "target": "v82-1222/img/chx-inv1.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/chx-inv1.webp"
+      },
+      "sha256": "2eb97c4cc17953dae7dd85c6e083dd8c9c960fe0f29bc97218648472ff15cae8",
+      "bytes": 55842,
+      "change": "new"
+    },
+    "img/chx-inv2.webp": {
+      "target": "v82-1222/img/chx-inv2.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/chx-inv2.webp"
+      },
+      "sha256": "d0466bb44bb89abdfef018bb9e14b4d2620708040287567e144af8e7cb4ec4d0",
+      "bytes": 47378,
+      "change": "new"
+    },
+    "img/chx-lst.webp": {
+      "target": "v82-1222/img/chx-lst.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/chx-lst.webp"
+      },
+      "sha256": "b59cb4d40e98c385d5d6ead86e9cec55aa996bccf4d72fa61003188c054dd914",
+      "bytes": 59414,
+      "change": "new"
+    },
+    "img/chx-lst2.webp": {
+      "target": "v82-1222/img/chx-lst2.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/chx-lst2.webp"
+      },
+      "sha256": "d5f2dda5ea54c7f69c825ea48c19d6b4c7be46629442df76520021ae6442c9e4",
+      "bytes": 61510,
+      "change": "new"
+    },
+    "img/com-b-links.webp": {
+      "target": "v82/img/com-b-links.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/com-b-links.webp"
+      },
+      "sha256": "8dd034b09e5a0bafc3ff22a79bc821bacdcabe1d70a3ed14b014e54f14cd6b04",
+      "bytes": 54982,
+      "change": "same"
+    },
+    "img/com-b-mapa.webp": {
+      "target": "v82/img/com-b-mapa.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/com-b-mapa.webp"
+      },
+      "sha256": "f44eace2b680d52acf37c504b85588e0206c870eada777a6ccc2ecebdf5f0492",
+      "bytes": 64330,
+      "change": "same"
+    },
+    "img/com-p-links.webp": {
+      "target": "v82/img/com-p-links.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/com-p-links.webp"
+      },
+      "sha256": "e7b4dbb708146ecce76b0caae34eac0dd3a6f1334267e1f17820f1dd815b9a00",
+      "bytes": 161582,
+      "change": "same"
+    },
+    "img/com-p-mapa.webp": {
+      "target": "v82/img/com-p-mapa.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/com-p-mapa.webp"
+      },
+      "sha256": "5f97446efcfd932133852220c11028639ee18c00b358406b1e4d8fc232548d11",
+      "bytes": 180010,
+      "change": "same"
+    },
+    "img/com-p-mapa2.webp": {
+      "target": "v82/img/com-p-mapa2.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/com-p-mapa2.webp"
+      },
+      "sha256": "2242b797a172a7407c1785f2d06553f734f2e97d9276c4645ba8982ed31f0ee2",
+      "bytes": 189972,
+      "change": "same"
+    },
+    "img/com-p-oc.webp": {
+      "target": "v82/img/com-p-oc.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/com-p-oc.webp"
+      },
+      "sha256": "1e3bdc56f42d1fb1980e2201f70f6705665c7f7e7a46e5ab1b51ad9a38b0cd56",
+      "bytes": 115082,
+      "change": "same"
+    },
+    "img/cotacao.webp": {
+      "target": "v82-1222/img/cotacao.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/cotacao.webp"
+      },
+      "sha256": "a82a7916f4637e36ba02a41c7abf9646f2cbc9fb8a141edb155dbb68dc21377f",
+      "bytes": 26790,
+      "change": "new"
+    },
+    "img/cro-ativ.webp": {
+      "target": "v82/img/cro-ativ.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/cro-ativ.webp"
+      },
+      "sha256": "e4a60169864d96b88e5c86a02684ce65f752f9b5424cf363b5a72ee83cd1d8e5",
+      "bytes": 240594,
+      "change": "same"
+    },
+    "img/cro-b-comp.webp": {
+      "target": "v82/img/cro-b-comp.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/cro-b-comp.webp"
+      },
+      "sha256": "9a1a90afcd4e1f0752f39f9d1fc6e1a171f10d64fd491efb937d66f626dd3a74",
+      "bytes": 58798,
+      "change": "same"
+    },
+    "img/cro-b-gantt.webp": {
+      "target": "v82/img/cro-b-gantt.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/cro-b-gantt.webp"
+      },
+      "sha256": "202ee897657ee01920797772263de7c0d5bc06dfb1cbba118e4da276ac5b8550",
+      "bytes": 69318,
+      "change": "same"
+    },
+    "img/cro-comp.webp": {
+      "target": "v82/img/cro-comp.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/cro-comp.webp"
+      },
+      "sha256": "3095daadc7c6ae208db8d0d07d35f56dfd7169ac6213fdd4c004c3d2fa7dce36",
+      "bytes": 201172,
+      "change": "same"
+    },
+    "img/cro-curva.webp": {
+      "target": "v82/img/cro-curva.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/cro-curva.webp"
+      },
+      "sha256": "df017a99de4b7627b421933578a494e3f115ea35b795970f3c666a9444f03dff",
+      "bytes": 163666,
+      "change": "same"
+    },
+    "img/cro-gantt.webp": {
+      "target": "v82/img/cro-gantt.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/cro-gantt.webp"
+      },
+      "sha256": "e02543d563b8b83aeb5f15950d2359e267da6a38b9c1974dd48445b666b8e3af",
+      "bytes": 217258,
+      "change": "same"
+    },
+    "img/eml-b-vinc.webp": {
+      "target": "v82/img/eml-b-vinc.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/eml-b-vinc.webp"
+      },
+      "sha256": "c5ac769419413a417b5aeeb66d1ff7b1004d0aa4c19a68b62ffe6939760a2760",
+      "bytes": 53570,
+      "change": "same"
+    },
+    "img/eml-p-a.webp": {
+      "target": "v82/img/eml-p-a.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/eml-p-a.webp"
+      },
+      "sha256": "e6abd2dee014464db69e8286efcd42937c521ca68156962eda7a3d1eca89b75c",
+      "bytes": 265728,
+      "change": "same"
+    },
+    "img/eml-p-ok.webp": {
+      "target": "v82/img/eml-p-ok.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/eml-p-ok.webp"
+      },
+      "sha256": "d4cd1f2b273196e93761f275e86d0fdbac5a265e65d6977e71f40461cc188f13",
+      "bytes": 267270,
+      "change": "same"
+    },
+    "img/eml-p-tri.webp": {
+      "target": "v82/img/eml-p-tri.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/eml-p-tri.webp"
+      },
+      "sha256": "687fd7acc4594100d0e8855e3cdfd4221844556cb448db714aa082fc974f4880",
+      "bytes": 267306,
+      "change": "same"
+    },
+    "img/eml-p-vinc.webp": {
+      "target": "v82/img/eml-p-vinc.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/eml-p-vinc.webp"
+      },
+      "sha256": "89b194b0496b6e418c1828a29f137c8c8e74e387ec95648a815fdf0adb5bf368",
+      "bytes": 174300,
+      "change": "same"
+    },
+    "img/eml-p-vinc2.webp": {
+      "target": "v82/img/eml-p-vinc2.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/eml-p-vinc2.webp"
+      },
+      "sha256": "e4f4d78b17308eecb82ebeb029ffc2928663c0c0ed84ca2facabf1cc658d7c21",
+      "bytes": 177346,
+      "change": "same"
+    },
+    "img/eva-av.webp": {
+      "target": "v82/img/eva-av.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/eva-av.webp"
+      },
+      "sha256": "300f08a00d226105a763ba991425df0199c93dfb3bef68423ca3562b786d07f2",
+      "bytes": 5632,
+      "change": "same"
+    },
+    "img/eva.webp": {
+      "target": "v82/img/eva.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/eva.webp"
+      },
+      "sha256": "f2b94e72550125a2afbf1abff03441e6d5d6eaa839668280a43a54ba63d6fd48",
+      "bytes": 57480,
+      "change": "same"
+    },
+    "img/f3-1.webp": {
+      "target": "v82-1222/img/f3-1.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/f3-1.webp"
+      },
+      "sha256": "6f425f5ba71d0d3dc9085388ff8e1bdcaae51ca98219cf1582373d66984d6c5a",
+      "bytes": 94600,
+      "change": "new"
+    },
+    "img/f3-2.webp": {
+      "target": "v82-1222/img/f3-2.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/f3-2.webp"
+      },
+      "sha256": "e8a03a826d02db5493238b4e236ff0235e6aaf371dbb874e8164b17f22fd7990",
+      "bytes": 78018,
+      "change": "new"
+    },
+    "img/f3-3.webp": {
+      "target": "v82-1222/img/f3-3.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/f3-3.webp"
+      },
+      "sha256": "15fcba5f48bf0a92359e57eccefa27b941cef7c362260d7a9b4f715c97b45159",
+      "bytes": 50382,
+      "change": "new"
+    },
+    "img/f3-4.webp": {
+      "target": "v82-1222/img/f3-4.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/f3-4.webp"
+      },
+      "sha256": "cce1771802bd1ee379ede449c76f68592a70caa1813a17b6333e66fcbb0a31c5",
+      "bytes": 88680,
+      "change": "new"
+    },
+    "img/f3-5.webp": {
+      "target": "v82-1222/img/f3-5.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/f3-5.webp"
+      },
+      "sha256": "59f13fe5931f3d629a14ad5c31e23c88077080ccacadc609c174a30a5ef6b551",
+      "bytes": 76710,
+      "change": "new"
+    },
+    "img/f3t-1.webp": {
+      "target": "v82-1222/img/f3t-1.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/f3t-1.webp"
+      },
+      "sha256": "1a98a0624a0ac95b8fce4d67dc7045e5852254b37c5cff3fed4f04c7d46c2e13",
+      "bytes": 62322,
+      "change": "new"
+    },
+    "img/f3t-2.webp": {
+      "target": "v82-1222/img/f3t-2.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/f3t-2.webp"
+      },
+      "sha256": "8d39c1d94214386b93ae91a908f234be2a74ed809502cefc3dc29e6ca096306e",
+      "bytes": 28072,
+      "change": "new"
+    },
+    "img/f3t-3.webp": {
+      "target": "v82-1222/img/f3t-3.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/f3t-3.webp"
+      },
+      "sha256": "220d3a25f4a788607142233b884a946428853f5a7e2d3370d2503cabe678e0b5",
+      "bytes": 29192,
+      "change": "new"
+    },
+    "img/f3t-4.webp": {
+      "target": "v82-1222/img/f3t-4.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/f3t-4.webp"
+      },
+      "sha256": "2cb1f2c4b7a025859523ae3b4c099f26a3aed6d7a3294dee7a8ad83c1a3e31f8",
+      "bytes": 24694,
+      "change": "new"
+    },
+    "img/f3t-5.webp": {
+      "target": "v82-1222/img/f3t-5.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/f3t-5.webp"
+      },
+      "sha256": "10d3ea222a9bf4e03cee4264af3a1f609542013f9651c910c021aaf83c1e38a3",
+      "bytes": 34654,
+      "change": "new"
+    },
+    "img/favicon.svg": {
+      "target": "v82/img/favicon.svg",
+      "source": {
+        "kind": "zip",
+        "member": "img/favicon.svg"
+      },
+      "sha256": "f5093c8f18c94b6d3fb24d2aabfbe8a6adf178fee88a601b4b5eb51affff4d1d",
+      "bytes": 312,
+      "change": "same"
+    },
+    "img/fin-b-nfs.webp": {
+      "target": "v82/img/fin-b-nfs.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/fin-b-nfs.webp"
+      },
+      "sha256": "a0cd782c56d1819213301f39b387b94e641591e72181c923fe732c54e74624ad",
+      "bytes": 80702,
+      "change": "same"
+    },
+    "img/fin-p-b1.webp": {
+      "target": "v82/img/fin-p-b1.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/fin-p-b1.webp"
+      },
+      "sha256": "8af095c549ed2b698d37d41cdd1e993335425a6d2445bb0195f84f1a95c908a5",
+      "bytes": 174248,
+      "change": "same"
+    },
+    "img/fin-p-b2.webp": {
+      "target": "v82/img/fin-p-b2.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/fin-p-b2.webp"
+      },
+      "sha256": "505b0304816a8eaf150737fd51b84fa29ca08b2cb2bea3e5e2e370bd6dc53707",
+      "bytes": 166078,
+      "change": "same"
+    },
+    "img/fin-p-fluxo.webp": {
+      "target": "v82/img/fin-p-fluxo.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/fin-p-fluxo.webp"
+      },
+      "sha256": "adf0a9724bddf0784133343f877d1d2180ab592aea8bfedc38ff4380000e3ff4",
+      "bytes": 143684,
+      "change": "same"
+    },
+    "img/fin-p-nfs.webp": {
+      "target": "v82/img/fin-p-nfs.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/fin-p-nfs.webp"
+      },
+      "sha256": "ab96c60b0290f79e06e70a09094722445fb3ffec3cecaa39a44fcd0bc658c5d3",
+      "bytes": 231300,
+      "change": "same"
+    },
+    "img/flx-b-est.webp": {
+      "target": "v82/img/flx-b-est.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/flx-b-est.webp"
+      },
+      "sha256": "7aa8e3d55179100fdab09246e00d4f67aeae915a80dea1763a008c3eae0b58e8",
+      "bytes": 25566,
+      "change": "same"
+    },
+    "img/flx-b-rec.webp": {
+      "target": "v82/img/flx-b-rec.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/flx-b-rec.webp"
+      },
+      "sha256": "cec2ad9a3c38bb4071de2ee3ed0266f2d97040380955640d1342351ca6bf413d",
+      "bytes": 56448,
+      "change": "same"
+    },
+    "img/flx-c-fim.webp": {
+      "target": "v82-1222/img/flx-c-fim.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/flx-c-fim.webp"
+      },
+      "sha256": "414b96dcaa8e9ad06776c33606561c84f94ffdbc713cfd7759b64c92f5f61f9b",
+      "bytes": 110486,
+      "change": "new"
+    },
+    "img/flx-m0.webp": {
+      "target": "v82/img/flx-m0.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/flx-m0.webp"
+      },
+      "sha256": "5e03a0953c73660bb09c125f0250ef96f6b452f1fdef6460f69a64c90b59c17a",
+      "bytes": 93608,
+      "change": "same"
+    },
+    "img/flx-m1.webp": {
+      "target": "v82/img/flx-m1.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/flx-m1.webp"
+      },
+      "sha256": "7688f0511a21d175c660ce211aa27d9a2a3c1727382eee9271976d94142989eb",
+      "bytes": 114632,
+      "change": "same"
+    },
+    "img/flx-m2.webp": {
+      "target": "v82/img/flx-m2.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/flx-m2.webp"
+      },
+      "sha256": "ed31557c12d1f788f6e4f3ae05922cfb72c30db518d9b8c6975968ecadbc9e06",
+      "bytes": 93206,
+      "change": "same"
+    },
+    "img/flx-m3.webp": {
+      "target": "v82/img/flx-m3.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/flx-m3.webp"
+      },
+      "sha256": "13f56c4d90af31906f630d51acc0a89645e3b8461c025675a2a138f7a5071824",
+      "bytes": 114182,
+      "change": "same"
+    },
+    "img/flx-m4.webp": {
+      "target": "v82/img/flx-m4.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/flx-m4.webp"
+      },
+      "sha256": "2217ceaefbde9272415070dc6107bf7da52657af967ad0d5ed00a47d48e44b3c",
+      "bytes": 93720,
+      "change": "same"
+    },
+    "img/flx-p-a.webp": {
+      "target": "v82/img/flx-p-a.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/flx-p-a.webp"
+      },
+      "sha256": "1848c75b081f642ee2b554012ba4170abcad902a18a944778c8ead9521b2bda2",
+      "bytes": 141994,
+      "change": "same"
+    },
+    "img/flx-p-b.webp": {
+      "target": "v82/img/flx-p-b.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/flx-p-b.webp"
+      },
+      "sha256": "4bd9141d703dcf92a4cc9d01451674c38b958f7148a65dcd469d835b39a54000",
+      "bytes": 176116,
+      "change": "same"
+    },
+    "img/flx-p-c0.webp": {
+      "target": "v82/img/flx-p-c0.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/flx-p-c0.webp"
+      },
+      "sha256": "6a0b0ca3372a51ceec6e0dec01f849de50db2d3d6e2b29c65ffd819fcb900aa2",
+      "bytes": 101842,
+      "change": "same"
+    },
+    "img/flx-p-c1.webp": {
+      "target": "v82/img/flx-p-c1.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/flx-p-c1.webp"
+      },
+      "sha256": "8962e3a77cfba45fb622979d1a8b74a83111c8e6f73456627412693dbe303ea1",
+      "bytes": 119224,
+      "change": "same"
+    },
+    "img/flx-p-c2.webp": {
+      "target": "v82/img/flx-p-c2.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/flx-p-c2.webp"
+      },
+      "sha256": "59e39fac867903acc1fb0b6831b200f9837676b855ea7aaea9ff0c4da5392504",
+      "bytes": 101370,
+      "change": "same"
+    },
+    "img/flx-resumo-3x.webp": {
+      "target": "v82/img/flx-resumo-3x.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/flx-resumo-3x.webp"
+      },
+      "sha256": "ecd91004f564d65015c26c90487c34577c664b027a0ba7a69701673c6c5f0eeb",
+      "bytes": 362246,
+      "change": "same"
+    },
+    "img/flx-resumo.webp": {
+      "target": "v82/img/flx-resumo.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/flx-resumo.webp"
+      },
+      "sha256": "aebc11520096cf8ae1af8ec01b29005ab994b50d0a737ef073e9d41efd79c93d",
+      "bytes": 218602,
+      "change": "same"
+    },
+    "img/for-b-ass.webp": {
+      "target": "v82/img/for-b-ass.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/for-b-ass.webp"
+      },
+      "sha256": "cb0b16092387ea9178b5b1e25eea610fafe85494ecc7eabe1caee5de8b54e942",
+      "bytes": 43562,
+      "change": "same"
+    },
+    "img/for-b-cad.webp": {
+      "target": "v82/img/for-b-cad.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/for-b-cad.webp"
+      },
+      "sha256": "7ef3bd60ef45fd40dacd8b7013a5274b0124d6885f745904acf07d02beb74e67",
+      "bytes": 98602,
+      "change": "same"
+    },
+    "img/for-b-log.webp": {
+      "target": "v82/img/for-b-log.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/for-b-log.webp"
+      },
+      "sha256": "e408d6d6d25a7c80851bfb337c12890cd34e2152f2d05f73823ab449d3f2c26b",
+      "bytes": 83160,
+      "change": "same"
+    },
+    "img/for-p-alt.webp": {
+      "target": "v82/img/for-p-alt.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/for-p-alt.webp"
+      },
+      "sha256": "af81d77a86f8d1ffc7c4fdd2c0b1792d947d734349ec9b88a371770ee24235ef",
+      "bytes": 219664,
+      "change": "same"
+    },
+    "img/for-p-ass.webp": {
+      "target": "v82/img/for-p-ass.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/for-p-ass.webp"
+      },
+      "sha256": "1c610df05829785b2cd759ff7ce88d22a222f8f117440ea57e8696fc9de19da2",
+      "bytes": 167210,
+      "change": "same"
+    },
+    "img/for-p-ctr.webp": {
+      "target": "v82/img/for-p-ctr.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/for-p-ctr.webp"
+      },
+      "sha256": "68a4eee2222e2a74a0bfb2584acf25b261ff9ad7a8594c56311ed3c4cad4379c",
+      "bytes": 240118,
+      "change": "same"
+    },
+    "img/for-p-det.webp": {
+      "target": "v82/img/for-p-det.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/for-p-det.webp"
+      },
+      "sha256": "5f82d5eeb1c93c599169ed35d6130c59c73edfbe4c355c6e6fd3d5a003d43ec1",
+      "bytes": 167442,
+      "change": "same"
+    },
+    "img/for-p-ok.webp": {
+      "target": "v82/img/for-p-ok.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/for-p-ok.webp"
+      },
+      "sha256": "96038cad1328119a62c830088316e8550f6aebb15735612006ca0150988f6ecc",
+      "bytes": 218856,
+      "change": "same"
+    },
+    "img/fx-b-des-1.webp": {
+      "target": "v82/img/fx-b-des-1.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/fx-b-des-1.webp"
+      },
+      "sha256": "849280f5e5ba2a5cf97a5d4111da851f65815a8de1b420b920170892c1adeb84",
+      "bytes": 129650,
+      "change": "same"
+    },
+    "img/fx-b-flu-1.webp": {
+      "target": "v82/img/fx-b-flu-1.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/fx-b-flu-1.webp"
+      },
+      "sha256": "3797f48ad8f10351d3219cfd0566ce71ec83b9cc5f79582d597ed2ab7f0de475",
+      "bytes": 73896,
+      "change": "same"
+    },
+    "img/fx-b-nfs-1.webp": {
+      "target": "v82/img/fx-b-nfs-1.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/fx-b-nfs-1.webp"
+      },
+      "sha256": "5385fde020fc8ed8a008fc1d756e565fb22e42d784b28f259e63bd0249332a7c",
+      "bytes": 128490,
+      "change": "same"
+    },
+    "img/fx-b-rec-1.webp": {
+      "target": "v82/img/fx-b-rec-1.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/fx-b-rec-1.webp"
+      },
+      "sha256": "840fb9d8403a3abbe0e6fbaaba4671921e57a7592a6665e257893fbb6c4839b3",
+      "bytes": 116948,
+      "change": "same"
+    },
+    "img/fx-b-res-1.webp": {
+      "target": "v82/img/fx-b-res-1.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/fx-b-res-1.webp"
+      },
+      "sha256": "454948b2c6fbff166b042124d83b72e26aa8d4401971240d05017633ff3b2896",
+      "bytes": 148138,
+      "change": "same"
+    },
+    "img/fx-b-sol-2.webp": {
+      "target": "v82/img/fx-b-sol-2.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/fx-b-sol-2.webp"
+      },
+      "sha256": "53a9f9a3abee88d26370d57164ff79e8f7f7f7a993bad578667c35bd48246a16",
+      "bytes": 70206,
+      "change": "same"
+    },
+    "img/fx-p-des.webp": {
+      "target": "v82/img/fx-p-des.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/fx-p-des.webp"
+      },
+      "sha256": "81d5c915584a00c9b3f76f20f5da78c555b9740eee5f2cb67f9b9ad1202b964b",
+      "bytes": 234406,
+      "change": "same"
+    },
+    "img/fx-p-flu.webp": {
+      "target": "v82/img/fx-p-flu.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/fx-p-flu.webp"
+      },
+      "sha256": "2fc22fc097a2ef782b57782b5ca570f116c4088fe4fa99637f2dac5c7c980672",
+      "bytes": 206998,
+      "change": "same"
+    },
+    "img/fx-p-nfs.webp": {
+      "target": "v82/img/fx-p-nfs.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/fx-p-nfs.webp"
+      },
+      "sha256": "4bdac7ec13a5b0298e6e6b152b2852ac8b33637f95410bccdce2aaae633ccff8",
+      "bytes": 231554,
+      "change": "same"
+    },
+    "img/fx-p-ovh.webp": {
+      "target": "v82/img/fx-p-ovh.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/fx-p-ovh.webp"
+      },
+      "sha256": "3cafc5ba14379805d0145a8bc7b35ff48d4546dbba703b144f66dcc714d37ec6",
+      "bytes": 175926,
+      "change": "same"
+    },
+    "img/fx-p-rec.webp": {
+      "target": "v82/img/fx-p-rec.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/fx-p-rec.webp"
+      },
+      "sha256": "fdbb3b297d9f0c5120c76cd60911a60a748db54491eee1c59e94c737d28d9026",
+      "bytes": 232040,
+      "change": "same"
+    },
+    "img/fx-p-rel.webp": {
+      "target": "v82/img/fx-p-rel.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/fx-p-rel.webp"
+      },
+      "sha256": "ef3ea11775be4363cb6d6017c6647f9a05c519e28d96d33d1f7d80663d6e563c",
+      "bytes": 197754,
+      "change": "same"
+    },
+    "img/fx-p-sol.webp": {
+      "target": "v82/img/fx-p-sol.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/fx-p-sol.webp"
+      },
+      "sha256": "ecb0dd1235d939d78d1b657d60480dc84f253915331698f73773a33d572c275e",
+      "bytes": 186994,
+      "change": "same"
+    },
+    "img/guia-acompanhamento-og.jpg": {
+      "target": "v82-1222/img/guia-acompanhamento-og.jpg",
+      "source": {
+        "kind": "zip",
+        "member": "img/guia-acompanhamento-og.jpg"
+      },
+      "sha256": "56d46486aaa14b8cfc20f78fce4f994eab4b8d4666df0660f3ac48574082c037",
+      "bytes": 179445,
+      "change": "new"
+    },
+    "img/guia-compatibilizacao-og.jpg": {
+      "target": "v82-1222/img/guia-compatibilizacao-og.jpg",
+      "source": {
+        "kind": "zip",
+        "member": "img/guia-compatibilizacao-og.jpg"
+      },
+      "sha256": "9bf087c0ff862e5a52c2272c8473cbaa5127a49c3e3e81f8e34f687d62e2b80c",
+      "bytes": 170582,
+      "change": "new"
+    },
+    "img/guia-cronograma-og.jpg": {
+      "target": "v82-1222/img/guia-cronograma-og.jpg",
+      "source": {
+        "kind": "zip",
+        "member": "img/guia-cronograma-og.jpg"
+      },
+      "sha256": "ca6cf05018530b67a5ea2a80eaa852bd042fd5e93f38f1b5379b50336f59108a",
+      "bytes": 159588,
+      "change": "new"
+    },
+    "img/guia-diario-de-obra-og.jpg": {
+      "target": "v82-1222/img/guia-diario-de-obra-og.jpg",
+      "source": {
+        "kind": "zip",
+        "member": "img/guia-diario-de-obra-og.jpg"
+      },
+      "sha256": "2a8e7f84a51708e8650808e2a4d5ddf1bbcd213e51adfccb730456d4db644f72",
+      "bytes": 198802,
+      "change": "new"
+    },
+    "img/guia-engenheiro-de-obra-og.jpg": {
+      "target": "v82-1222/img/guia-engenheiro-de-obra-og.jpg",
+      "source": {
+        "kind": "zip",
+        "member": "img/guia-engenheiro-de-obra-og.jpg"
+      },
+      "sha256": "8150f7f350eaff32fb911aa0ba62ddf43a8404b3f3013c2692045d053ce66ef2",
+      "bytes": 195818,
+      "change": "new"
+    },
+    "img/guia-estagio-og.jpg": {
+      "target": "v82-1222/img/guia-estagio-og.jpg",
+      "source": {
+        "kind": "zip",
+        "member": "img/guia-estagio-og.jpg"
+      },
+      "sha256": "896f0d6ef4a9f87bdb139508be2195ff7a55a275c343b484b1b93271434de75d",
+      "bytes": 223897,
+      "change": "new"
+    },
+    "img/guia-ler-cronograma-og.jpg": {
+      "target": "v82-1222/img/guia-ler-cronograma-og.jpg",
+      "source": {
+        "kind": "zip",
+        "member": "img/guia-ler-cronograma-og.jpg"
+      },
+      "sha256": "ab93103279b95ed1424ed836a214ced321f61c0ebefabd73b8c2a6c64d5ce365",
+      "bytes": 164220,
+      "change": "new"
+    },
+    "img/guia-medicao-og.jpg": {
+      "target": "v82-1222/img/guia-medicao-og.jpg",
+      "source": {
+        "kind": "zip",
+        "member": "img/guia-medicao-og.jpg"
+      },
+      "sha256": "6a716459a1e7d2c7165febca4f89681cbfd81090cf6f07e43555315a9bb4fd83",
+      "bytes": 185133,
+      "change": "new"
+    },
+    "img/guia-orcamento-cliente-og.jpg": {
+      "target": "v82-1222/img/guia-orcamento-cliente-og.jpg",
+      "source": {
+        "kind": "zip",
+        "member": "img/guia-orcamento-cliente-og.jpg"
+      },
+      "sha256": "caa553e44a767999e21c1ae4d2b34772e3d82e7cef34035f11d8aca461534f53",
+      "bytes": 138834,
+      "change": "new"
+    },
+    "img/guia-orcamento-sinapi-og.jpg": {
+      "target": "v82-1222/img/guia-orcamento-sinapi-og.jpg",
+      "source": {
+        "kind": "zip",
+        "member": "img/guia-orcamento-sinapi-og.jpg"
+      },
+      "sha256": "b3ef24d1eddae2530040bae70364932bf70c4d7d68820e8caa63ae5ea715b169",
+      "bytes": 163278,
+      "change": "new"
+    },
+    "img/guia-planilha-orcamento-og.jpg": {
+      "target": "v82-1222/img/guia-planilha-orcamento-og.jpg",
+      "source": {
+        "kind": "zip",
+        "member": "img/guia-planilha-orcamento-og.jpg"
+      },
+      "sha256": "660e0bbb7322ae4c39e5e9d62b3a6ff8bb8a5f63a992da89db7011f1419c5847",
+      "bytes": 143592,
+      "change": "new"
+    },
+    "img/guia-registro-de-obra-og.jpg": {
+      "target": "v82-1222/img/guia-registro-de-obra-og.jpg",
+      "source": {
+        "kind": "zip",
+        "member": "img/guia-registro-de-obra-og.jpg"
+      },
+      "sha256": "3693c1a8c69477ad53d8acd11922421fe453cdbfe9d963ee233257d854c88320",
+      "bytes": 180119,
+      "change": "new"
+    },
+    "img/guia-varias-obras-og.jpg": {
+      "target": "v82-1222/img/guia-varias-obras-og.jpg",
+      "source": {
+        "kind": "zip",
+        "member": "img/guia-varias-obras-og.jpg"
+      },
+      "sha256": "105d92387908b028413b354abda18d12075a61dacdf44bc6b1c41ff41eb8fd91",
+      "bytes": 191877,
+      "change": "new"
+    },
+    "img/ia-contrato.webp": {
+      "target": "v82-1222/img/ia-contrato.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/ia-contrato.webp"
+      },
+      "sha256": "7bd774b3fd43696a5fd0d808bdc130800c704263c4c16e70c5a21df5e4f86ef7",
+      "bytes": 77806,
+      "change": "new"
+    },
+    "img/ia-cotacao.webp": {
+      "target": "v82/img/ia-cotacao.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/ia-cotacao.webp"
+      },
+      "sha256": "4cb4e80b52d9691f1f4187aa776b7d32f838bb51e63a432e49085c45eedb43c7",
+      "bytes": 71874,
+      "change": "same"
+    },
+    "img/ia-emails.webp": {
+      "target": "v82-1222/img/ia-emails.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/ia-emails.webp"
+      },
+      "sha256": "aa4b2c1a34d76021e9dc1622cffa9601120d6239d6129b2d002883fadf818c39",
+      "bytes": 148156,
+      "change": "new"
+    },
+    "img/ia-medicoes.webp": {
+      "target": "v82/img/ia-medicoes.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/ia-medicoes.webp"
+      },
+      "sha256": "72ddb3ecfbfabcab2daa6629b569f717aaae31e517ea13efda2caab7b8bf0974",
+      "bytes": 95200,
+      "change": "same"
+    },
+    "img/ia-nfs.webp": {
+      "target": "v82/img/ia-nfs.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/ia-nfs.webp"
+      },
+      "sha256": "259fa2bf725552630a2287135d36e50a64de1f22576df79089c473d9ee6ff855",
+      "bytes": 106586,
+      "change": "same"
+    },
+    "img/ia-nfse.webp": {
+      "target": "v82-1222/img/ia-nfse.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/ia-nfse.webp"
+      },
+      "sha256": "8bfda5fa7e3f7bac088374d2f8efa30019623e85288547d7f7c4109f50d486d0",
+      "bytes": 130656,
+      "change": "new"
+    },
+    "img/kb-1100.webp": {
+      "target": "v82/img/kb-1100.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/kb-1100.webp"
+      },
+      "sha256": "0f1380c92bb83bd256c36883a5137d9112fd2912bc77ed654e5ddf1f07d0bab3",
+      "bytes": 74286,
+      "change": "same"
+    },
+    "img/kb-1200.webp": {
+      "target": "v82/img/kb-1200.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/kb-1200.webp"
+      },
+      "sha256": "ac36abe66748666345a7d04935fd0bfe27c191f778297e95b8e91ac99e12c7f5",
+      "bytes": 74122,
+      "change": "same"
+    },
+    "img/kb-1201.webp": {
+      "target": "v82/img/kb-1201.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/kb-1201.webp"
+      },
+      "sha256": "7361ef6a167e4c30266bdf0edca10e3a1bce3fd834a3b4fe4a0e01c6b5c43697",
+      "bytes": 78058,
+      "change": "same"
+    },
+    "img/kb-1202.webp": {
+      "target": "v82/img/kb-1202.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/kb-1202.webp"
+      },
+      "sha256": "7f1e5045ac3444ab6e3b025b565a8543366988f8f20a08e3e96de5a42899bffc",
+      "bytes": 77670,
+      "change": "same"
+    },
+    "img/kb-2100.webp": {
+      "target": "v82/img/kb-2100.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/kb-2100.webp"
+      },
+      "sha256": "e452ca68e8610be3481ae041834e0cb297d0feeaad06753a9ea9de111da2c4cb",
+      "bytes": 73706,
+      "change": "same"
+    },
+    "img/kb-2110.webp": {
+      "target": "v82/img/kb-2110.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/kb-2110.webp"
+      },
+      "sha256": "49f294916d79e1f0022106914b7481e3b807c3648b0493d7492738d84e065684",
+      "bytes": 77236,
+      "change": "same"
+    },
+    "img/kb-2120.webp": {
+      "target": "v82/img/kb-2120.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/kb-2120.webp"
+      },
+      "sha256": "9b28118527b7faef89ef9ab04278f090b3c0388569bc9ce813e0c4e7a9ab5f2b",
+      "bytes": 76864,
+      "change": "same"
+    },
+    "img/kb-2200.webp": {
+      "target": "v82/img/kb-2200.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/kb-2200.webp"
+      },
+      "sha256": "7d7e4fec07fc9800c1dba8ee6d510a1a49262524c47e78c0966fc9390aeb1fb0",
+      "bytes": 74048,
+      "change": "same"
+    },
+    "img/kb-2201.webp": {
+      "target": "v82/img/kb-2201.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/kb-2201.webp"
+      },
+      "sha256": "9f32973b1dd071a3638e26d752fca4da4fdb3ecd9f2ff8e3f6c916bbb83a585d",
+      "bytes": 76592,
+      "change": "same"
+    },
+    "img/kb-2202.webp": {
+      "target": "v82/img/kb-2202.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/kb-2202.webp"
+      },
+      "sha256": "d5c07f8a79aec5be56bc6d295110ed9b22094b5aa93ee92042808325a1d764ad",
+      "bytes": 77420,
+      "change": "same"
+    },
+    "img/kb-2210.webp": {
+      "target": "v82/img/kb-2210.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/kb-2210.webp"
+      },
+      "sha256": "3f63a45b844d5fd8daabd0cb568633a5e4145794f551b5692ac39721cecb4b69",
+      "bytes": 76746,
+      "change": "same"
+    },
+    "img/kb-2211.webp": {
+      "target": "v82/img/kb-2211.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/kb-2211.webp"
+      },
+      "sha256": "cf904572edad4a31eb64c7aabbec44ca4708e75ba59a37e8e3ac8f5bf362cabe",
+      "bytes": 81268,
+      "change": "same"
+    },
+    "img/kb-2212.webp": {
+      "target": "v82/img/kb-2212.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/kb-2212.webp"
+      },
+      "sha256": "f87821849f10219d1cf95c6d343bc6d1c65d617ad0bcf001886c40efce256777",
+      "bytes": 81426,
+      "change": "same"
+    },
+    "img/kb-2220.webp": {
+      "target": "v82/img/kb-2220.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/kb-2220.webp"
+      },
+      "sha256": "d1393e7e95585a3e94befb84221221eb2ecb01c970830b4ba4a27652b14a8593",
+      "bytes": 77412,
+      "change": "same"
+    },
+    "img/kb-2221.webp": {
+      "target": "v82/img/kb-2221.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/kb-2221.webp"
+      },
+      "sha256": "e0c9fe85f0ae7c24681e58a2b09cb5685096ea08bcbb3a8889637d438126e898",
+      "bytes": 81082,
+      "change": "same"
+    },
+    "img/kb-2222.webp": {
+      "target": "v82/img/kb-2222.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/kb-2222.webp"
+      },
+      "sha256": "bec8ddd96e3e14cefd7790e2839d168a2c3b2929452dea03465354eb04956ede",
+      "bytes": 77790,
+      "change": "same"
+    },
+    "img/m-arquivos.webp": {
+      "target": "v82-1222/img/m-arquivos.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/m-arquivos.webp"
+      },
+      "sha256": "3f7f2e8594ca55d76597cc8671ce81dfb097f8fe55267cdc41479b60945fef8e",
+      "bytes": 169926,
+      "change": "changed"
+    },
+    "img/m-assinatura.webp": {
+      "target": "v82-1222/img/m-assinatura.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/m-assinatura.webp"
+      },
+      "sha256": "cf863be9600e6a7b6eddb847a215a5fcc101eae3966942cf25168022a15697f1",
+      "bytes": 98596,
+      "change": "changed"
+    },
+    "img/m-bancos-n.webp": {
+      "target": "v82/img/m-bancos-n.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/m-bancos-n.webp"
+      },
+      "sha256": "4e26f3b869d7a5ebcc58d488c871f22934ef71438b6e9265d658c0b2aa848067",
+      "bytes": 161320,
+      "change": "same"
+    },
+    "img/m-bancos.webp": {
+      "target": "v82/img/m-bancos.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/m-bancos.webp"
+      },
+      "sha256": "324bc9075d5eb5e1c437ca3dcaeda124bce355fa7941a8aad136e448f674799f",
+      "bytes": 182106,
+      "change": "same"
+    },
+    "img/m-compras.webp": {
+      "target": "v82-1222/img/m-compras.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/m-compras.webp"
+      },
+      "sha256": "f31a9a2176326f2df41b280cbfbe5b4e867f947782453f4383cb18057ac414cb",
+      "bytes": 231260,
+      "change": "changed"
+    },
+    "img/m-cotacao-n.webp": {
+      "target": "v82/img/m-cotacao-n.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/m-cotacao-n.webp"
+      },
+      "sha256": "62043d36db72a28317dee355a3c1e3748668074c1a4903050931627c6b4c14f4",
+      "bytes": 176460,
+      "change": "same"
+    },
+    "img/m-cotacao.webp": {
+      "target": "v82/img/m-cotacao.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/m-cotacao.webp"
+      },
+      "sha256": "f7a8ce0e96cdcae5ddda549549275f9c68449f7799076ebf67107beab006caf1",
+      "bytes": 188810,
+      "change": "same"
+    },
+    "img/m-cronograma.webp": {
+      "target": "v82-1222/img/m-cronograma.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/m-cronograma.webp"
+      },
+      "sha256": "1ba88a9a143a2b68b541e2fc0e35af77d3ac8720b1d9224743c1c3325eb9479d",
+      "bytes": 187338,
+      "change": "changed"
+    },
+    "img/m-financeiro.webp": {
+      "target": "v82-1222/img/m-financeiro.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/m-financeiro.webp"
+      },
+      "sha256": "259274e9eebf5374538b6ae326ba1d7f89f2118c01daab4f2cd387d7579be43a",
+      "bytes": 155824,
+      "change": "changed"
+    },
+    "img/m-fluxos.webp": {
+      "target": "v82-1222/img/m-fluxos.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/m-fluxos.webp"
+      },
+      "sha256": "9ef1a2d4c8b1f85cd5921d766ba4002afe43b45666b284846ad3ceb6f891f7c7",
+      "bytes": 220798,
+      "change": "changed"
+    },
+    "img/m-medicoes.webp": {
+      "target": "v82-1222/img/m-medicoes.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/m-medicoes.webp"
+      },
+      "sha256": "87a957ddbb0f3d87f8e2b843b7587a72bf751109ce728c98eb74746d56135f02",
+      "bytes": 231450,
+      "change": "changed"
+    },
+    "img/m-nfs-n.webp": {
+      "target": "v82/img/m-nfs-n.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/m-nfs-n.webp"
+      },
+      "sha256": "fc42020faca3f3f23c3ac841ff92569ce9e6f4858450390b154ace169c5c87a9",
+      "bytes": 221616,
+      "change": "same"
+    },
+    "img/m-nfs.webp": {
+      "target": "v82/img/m-nfs.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/m-nfs.webp"
+      },
+      "sha256": "343a811970879d7a1e1ce74e59980708c2bee031227ec1e930386a48cd7b0d3b",
+      "bytes": 243280,
+      "change": "same"
+    },
+    "img/m-obras-n.webp": {
+      "target": "v82/img/m-obras-n.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/m-obras-n.webp"
+      },
+      "sha256": "fbb9552354522a895da0153e2b86dc4ab11cf96724679adcbaaeabe65dc41dcb",
+      "bytes": 184818,
+      "change": "same"
+    },
+    "img/m-obras.webp": {
+      "target": "v82-1222/img/m-obras.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/m-obras.webp"
+      },
+      "sha256": "5c01549a4bee18657e46e4b7152bbb752fa1731ae2970fa7fd7a0cc8c493de96",
+      "bytes": 199300,
+      "change": "changed"
+    },
+    "img/m-orcamento.webp": {
+      "target": "v82-1222/img/m-orcamento.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/m-orcamento.webp"
+      },
+      "sha256": "30f2eeb853092dd65663c4b9d2710421c154f5c86683653525492d8d100327c4",
+      "bytes": 255358,
+      "change": "changed"
+    },
+    "img/m-rdo.webp": {
+      "target": "v82-1222/img/m-rdo.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/m-rdo.webp"
+      },
+      "sha256": "9f94a0a934fedd92c2375beed8be6ab5cdc6a4a322094f4d6542d26d47562b60",
+      "bytes": 185844,
+      "change": "changed"
+    },
+    "img/m-tarefas.webp": {
+      "target": "v82-1222/img/m-tarefas.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/m-tarefas.webp"
+      },
+      "sha256": "00e984ba32bc9f9890762ef2f131ad6d1f872ddd0d0fd4f59d14f006dcb623d3",
+      "bytes": 184488,
+      "change": "changed"
+    },
+    "img/med-b-list.webp": {
+      "target": "v82/img/med-b-list.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/med-b-list.webp"
+      },
+      "sha256": "874f2b8f7b60af60d2b9b63055d6bcd7dca058744729cd00a577d8026f3af4ea",
+      "bytes": 57744,
+      "change": "same"
+    },
+    "img/med-p-a.webp": {
+      "target": "v82/img/med-p-a.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/med-p-a.webp"
+      },
+      "sha256": "dd2f066f4db9cbdcdd38a1e15e19e53bd089e205f616b75f182bef47962068cc",
+      "bytes": 231882,
+      "change": "same"
+    },
+    "img/med-p-bol.webp": {
+      "target": "v82/img/med-p-bol.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/med-p-bol.webp"
+      },
+      "sha256": "1cc73719da7dcd3cb3635861445566e06a41b169ec874a980c3da9cca436d4cb",
+      "bytes": 215328,
+      "change": "same"
+    },
+    "img/med-p-rdo.webp": {
+      "target": "v82/img/med-p-rdo.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/med-p-rdo.webp"
+      },
+      "sha256": "442a3a146a20c79b50b9c058130962727780728ee94aa8bcaa93f47f6f9e740d",
+      "bytes": 236906,
+      "change": "same"
+    },
+    "img/obr-p-lista-n.webp": {
+      "target": "v82-1222/img/obr-p-lista-n.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/obr-p-lista-n.webp"
+      },
+      "sha256": "71262adc6522b943c4a81c9491456eec9c2ca6d0b03ac4847db611b284e376bc",
+      "bytes": 225060,
+      "change": "changed"
+    },
+    "img/og-drtasks.jpg": {
+      "target": "v82/img/og-drtasks.jpg",
+      "source": {
+        "kind": "zip",
+        "member": "img/og-drtasks.jpg"
+      },
+      "sha256": "480d6fa512715aa464387fd788219f054be08040b243576fdef847a93fffee2f",
+      "bytes": 108189,
+      "change": "same"
+    },
+    "img/orc-b-abc.webp": {
+      "target": "v82/img/orc-b-abc.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/orc-b-abc.webp"
+      },
+      "sha256": "9ea8098815a3113695e5db694a6042b9e21fc83edb1b1f736ae71a6ffc45f736",
+      "bytes": 109526,
+      "change": "same"
+    },
+    "img/orc-b-ctl.webp": {
+      "target": "v82/img/orc-b-ctl.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/orc-b-ctl.webp"
+      },
+      "sha256": "570a2f7e4c2b072cf6e101cab5066e6f8ee2767f70094c4a36b3135c009f3dfa",
+      "bytes": 66878,
+      "change": "same"
+    },
+    "img/orc-b-plan.webp": {
+      "target": "v82/img/orc-b-plan.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/orc-b-plan.webp"
+      },
+      "sha256": "97e8bc5f7f83ab422db9c40c57944d2227a1fb57bd94084674a1e5a39a3519b6",
+      "bytes": 104276,
+      "change": "same"
+    },
+    "img/orc-p-abc.webp": {
+      "target": "v82/img/orc-p-abc.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/orc-p-abc.webp"
+      },
+      "sha256": "903704932338fa639632063408a53f5667daa18ee07fe215db68fb44dca13f11",
+      "bytes": 256284,
+      "change": "same"
+    },
+    "img/orc-p-ctl.webp": {
+      "target": "v82/img/orc-p-ctl.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/orc-p-ctl.webp"
+      },
+      "sha256": "4699ba0e8ee0e0f1995bc34dc7db698030adbd35e5ffb5a08aa9fb52d5891bce",
+      "bytes": 264168,
+      "change": "same"
+    },
+    "img/orc-p-plan.webp": {
+      "target": "v82/img/orc-p-plan.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/orc-p-plan.webp"
+      },
+      "sha256": "1d8d4552a4a4848215b7a52fad9e4361a3c434d89b802ce77e43b9a299414e7d",
+      "bytes": 246392,
+      "change": "same"
+    },
+    "img/orc-p-real.webp": {
+      "target": "v82/img/orc-p-real.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/orc-p-real.webp"
+      },
+      "sha256": "529c2f25a58ac8d3af01f066651a5638d5331780bcbdd5fa867cf544900bc4d1",
+      "bytes": 246526,
+      "change": "same"
+    },
+    "img/ph-obra-fundo.webp": {
+      "target": "v82/img/ph-obra-fundo.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/ph-obra-fundo.webp"
+      },
+      "sha256": "223b5b6ffb6ca380bfe31465acf7c185f36d0f18254d7fa37398caef70a985b9",
+      "bytes": 75034,
+      "change": "same"
+    },
+    "img/prc-b-foto.webp": {
+      "target": "v82/img/prc-b-foto.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/prc-b-foto.webp"
+      },
+      "sha256": "c558c1ca3f5056c7c4c1ff7824882467f545089463fecb78cbad139740c6f5c2",
+      "bytes": 153978,
+      "change": "same"
+    },
+    "img/prc-b-quadro.webp": {
+      "target": "v82/img/prc-b-quadro.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/prc-b-quadro.webp"
+      },
+      "sha256": "7348d5afefd7aae7bc4d1377e6c20d70c7bae29f4ddc481bd31ab5d3347fb546",
+      "bytes": 141226,
+      "change": "same"
+    },
+    "img/prc-p-a.webp": {
+      "target": "v82/img/prc-p-a.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/prc-p-a.webp"
+      },
+      "sha256": "8016d570c4fa6a82a77444dedddc7ba18b1d2ef6f5787c12fb99dcf7ffb9ebcb",
+      "bytes": 266682,
+      "change": "same"
+    },
+    "img/prc-p-apres.webp": {
+      "target": "v82/img/prc-p-apres.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/prc-p-apres.webp"
+      },
+      "sha256": "a8253f7d1554aa61981ff414ef6c78eec09287086200ec42532680dd17400558",
+      "bytes": 155370,
+      "change": "same"
+    },
+    "img/prc-p-cad.webp": {
+      "target": "v82/img/prc-p-cad.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/prc-p-cad.webp"
+      },
+      "sha256": "adb961c0b5bf902f670cf3f5a044f2ee5429ae9ea7f5bd0455cd516d8ef9f37f",
+      "bytes": 208274,
+      "change": "same"
+    },
+    "img/prc-p-croqui.webp": {
+      "target": "v82/img/prc-p-croqui.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/prc-p-croqui.webp"
+      },
+      "sha256": "a7bcc574f5e3c23387889b09f1d37bb9364990cceb0d464bf258914eab2e6c6a",
+      "bytes": 234804,
+      "change": "same"
+    },
+    "img/prc-p-foto.webp": {
+      "target": "v82/img/prc-p-foto.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/prc-p-foto.webp"
+      },
+      "sha256": "b421593fe5524ec65aa0666dbbcfab3b32581f05da3b752440ef56db497ed2a0",
+      "bytes": 245476,
+      "change": "same"
+    },
+    "img/quem-criou-capa.webp": {
+      "target": "v82/img/quem-criou-capa.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/quem-criou-capa.webp"
+      },
+      "sha256": "f75538ad89adc30ca7dbbcfd4310aa5e1e85ac51e39b7f081b75ecde3f19165f",
+      "bytes": 62940,
+      "change": "same"
+    },
+    "img/rdo-b-cel.webp": {
+      "target": "v82/img/rdo-b-cel.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/rdo-b-cel.webp"
+      },
+      "sha256": "7c2102070938195befc01c19f7a39f5d203539cb214ee5027c41d6da577b65d5",
+      "bytes": 68452,
+      "change": "same"
+    },
+    "img/rdo-b-det.webp": {
+      "target": "v82/img/rdo-b-det.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/rdo-b-det.webp"
+      },
+      "sha256": "3f28249842fa54a6e984e6b2653b00dd5cb0289365a6de169f5da3d9e68247f6",
+      "bytes": 46202,
+      "change": "same"
+    },
+    "img/rdo-b-list.webp": {
+      "target": "v82/img/rdo-b-list.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/rdo-b-list.webp"
+      },
+      "sha256": "18f1baad88c88b4554709ebee65e4922d391cffef36095484d268621e1e994e6",
+      "bytes": 53124,
+      "change": "same"
+    },
+    "img/rdo-p-cel.webp": {
+      "target": "v82/img/rdo-p-cel.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/rdo-p-cel.webp"
+      },
+      "sha256": "81cd4cd895082409d5d6e746c17a44802d3fcf8694ded0ff2128bcb21dc5a501",
+      "bytes": 179544,
+      "change": "same"
+    },
+    "img/rdo-p-det.webp": {
+      "target": "v82/img/rdo-p-det.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/rdo-p-det.webp"
+      },
+      "sha256": "73b33dc4f25a6378bd68d2acd5dbf548b8e555690055b0b500e29ff6ddf9ab6f",
+      "bytes": 135720,
+      "change": "same"
+    },
+    "img/rdo-p-list.webp": {
+      "target": "v82/img/rdo-p-list.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/rdo-p-list.webp"
+      },
+      "sha256": "3dcdead754aacc990e913eed2a175ea1fabc4a3ffae06241fe8db5c3ac07cd85",
+      "bytes": 179514,
+      "change": "same"
+    },
+    "img/sg-o-arq.webp": {
+      "target": "v82/img/sg-o-arq.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/sg-o-arq.webp"
+      },
+      "sha256": "c1081787ecdc2083835ac812628dd429f8528ce7e7a6498dba54eab3dfd94fc2",
+      "bytes": 144550,
+      "change": "same"
+    },
+    "img/sg-o-com.webp": {
+      "target": "v82/img/sg-o-com.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/sg-o-com.webp"
+      },
+      "sha256": "1787152578249375ac5bcb02d4171d9f28dc9a92dd72b86469e87046c821d3c7",
+      "bytes": 201946,
+      "change": "same"
+    },
+    "img/sg-o-cro.webp": {
+      "target": "v82/img/sg-o-cro.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/sg-o-cro.webp"
+      },
+      "sha256": "e4d4247e265f99c4ea37be1ed98d52ba66e99493ad575a9c2f46e5e1344bbcb2",
+      "bytes": 158654,
+      "change": "same"
+    },
+    "img/sg-o-fin.webp": {
+      "target": "v82/img/sg-o-fin.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/sg-o-fin.webp"
+      },
+      "sha256": "436dc0d5db5be8944ee070320e1639e7428ef126e5c70771354f4bb601cff21e",
+      "bytes": 183246,
+      "change": "same"
+    },
+    "img/sg-o-lista.webp": {
+      "target": "v82/img/sg-o-lista.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/sg-o-lista.webp"
+      },
+      "sha256": "ef9d5c600a06098214b5f04cc2e15b6de2d1283043bdc87d99aa47679ff3713b",
+      "bytes": 102328,
+      "change": "same"
+    },
+    "img/sg-o-med.webp": {
+      "target": "v82/img/sg-o-med.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/sg-o-med.webp"
+      },
+      "sha256": "9ee35a48d755fecd519771f73f0b22a98748a7d429084491adbca72796f20d69",
+      "bytes": 203548,
+      "change": "same"
+    },
+    "img/sg-o-orc.webp": {
+      "target": "v82/img/sg-o-orc.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/sg-o-orc.webp"
+      },
+      "sha256": "7a678888d5b3b749d22d5e689a23a1cad330fd7b23dbcc450bcd1ac6e6b1ee1d",
+      "bytes": 215854,
+      "change": "same"
+    },
+    "img/sg-o-rdo.webp": {
+      "target": "v82/img/sg-o-rdo.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/sg-o-rdo.webp"
+      },
+      "sha256": "b3b6fb70e44d95f912e5c9a3e2630d7746ab09461c3feb9f24a26bf04cf35af6",
+      "bytes": 156616,
+      "change": "same"
+    },
+    "img/sg-o-res.webp": {
+      "target": "v82/img/sg-o-res.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/sg-o-res.webp"
+      },
+      "sha256": "e6eedaa81bb783ef023dc631ca08e9d74ce9236e15a9e9631182da7d59fcaad1",
+      "bytes": 172598,
+      "change": "same"
+    },
+    "img/sg-o-tar.webp": {
+      "target": "v82/img/sg-o-tar.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/sg-o-tar.webp"
+      },
+      "sha256": "29739e2d4ca8d824b0377944b3eb9a08c0d190060f690c058bc493bf6a3a1215",
+      "bytes": 156958,
+      "change": "same"
+    },
+    "img/tar-b-kan.webp": {
+      "target": "v82/img/tar-b-kan.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/tar-b-kan.webp"
+      },
+      "sha256": "bfcd22927e67b55fa21d3810a68e5da30bc3d1d1482b9870a769e07364f6f29c",
+      "bytes": 49412,
+      "change": "same"
+    },
+    "img/tar-b-tab.webp": {
+      "target": "v82/img/tar-b-tab.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/tar-b-tab.webp"
+      },
+      "sha256": "b612c21c3361d38ecd05e208ceb1cfbc42826c2d7843e22ee64b870d786bfee8",
+      "bytes": 75954,
+      "change": "same"
+    },
+    "img/tar-p-card.webp": {
+      "target": "v82/img/tar-p-card.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/tar-p-card.webp"
+      },
+      "sha256": "cebf2d98769af06764c87ff8753fa995c0b88eef51298810504f411a80b2a8eb",
+      "bytes": 135774,
+      "change": "same"
+    },
+    "img/tar-p-kan.webp": {
+      "target": "v82/img/tar-p-kan.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/tar-p-kan.webp"
+      },
+      "sha256": "bdc36d16acb69a8126990babdf04b926ab491b548c3896e3c6c9aa88d327d3ec",
+      "bytes": 180174,
+      "change": "same"
+    },
+    "img/tar-p-tab.webp": {
+      "target": "v82/img/tar-p-tab.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/tar-p-tab.webp"
+      },
+      "sha256": "8b33c847b9d6d1fba2752ed170d5d9c410e983a74b9b71c02d04bca0c9a3afc5",
+      "bytes": 224974,
+      "change": "same"
+    },
+    "img/tmp-b-horas.webp": {
+      "target": "v82/img/tmp-b-horas.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/tmp-b-horas.webp"
+      },
+      "sha256": "012572507939094f7d4604bff387dbeed8aefbec933dc356809abb9efc933719",
+      "bytes": 72778,
+      "change": "same"
+    },
+    "img/tmp-p-47.webp": {
+      "target": "v82/img/tmp-p-47.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/tmp-p-47.webp"
+      },
+      "sha256": "1d39ddc53b42a291d1519ff289807334ab2ac0664b56566a8f459c116548c1f9",
+      "bytes": 237110,
+      "change": "same"
+    },
+    "img/tmp-p-a.webp": {
+      "target": "v82/img/tmp-p-a.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/tmp-p-a.webp"
+      },
+      "sha256": "f3c7d63e7b620fb5704150f34b421fad77fe9c3927b3c5369e3939647606ee29",
+      "bytes": 167614,
+      "change": "same"
+    },
+    "img/tmp-p-fim.webp": {
+      "target": "v82/img/tmp-p-fim.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/tmp-p-fim.webp"
+      },
+      "sha256": "d864186261c9e448e79df86fe3918b0f6ff98d888de1b77428fa91b65b5f7ef7",
+      "bytes": 239654,
+      "change": "same"
+    },
+    "img/tmp-p-flx.webp": {
+      "target": "v82/img/tmp-p-flx.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/tmp-p-flx.webp"
+      },
+      "sha256": "ba215a54925c774d11c5309a4268685e49b39b052e26e4457fcfa0435c54ed3a",
+      "bytes": 271882,
+      "change": "same"
+    },
+    "img/tmp-p-pes.webp": {
+      "target": "v82/img/tmp-p-pes.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/tmp-p-pes.webp"
+      },
+      "sha256": "5454dca44a741e48935739519c326c30600ed9afa55abf0d98e2b9558d69cffa",
+      "bytes": 175244,
+      "change": "same"
+    },
+    "img/tmp-p-pop.webp": {
+      "target": "v82/img/tmp-p-pop.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/tmp-p-pop.webp"
+      },
+      "sha256": "376b7ae8b68fb80e9e37de51ae2f718924136aba080e1ceeb3b30aa277ddc857",
+      "bytes": 257382,
+      "change": "same"
+    },
+    "img/tmp-p-r0.webp": {
+      "target": "v82/img/tmp-p-r0.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/tmp-p-r0.webp"
+      },
+      "sha256": "d8e007fd1133c12ece62c93e143d0c9af3531382eb14e4ecbe7bb8cc401a99da",
+      "bytes": 236580,
+      "change": "same"
+    },
+    "img/tmp-p-r1.webp": {
+      "target": "v82/img/tmp-p-r1.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/tmp-p-r1.webp"
+      },
+      "sha256": "9aaae9764d3271abf6b40681633a40bb40a0cc54e68c692dfcb123656d437e61",
+      "bytes": 236354,
+      "change": "same"
+    },
+    "img/tmp-p-r2.webp": {
+      "target": "v82/img/tmp-p-r2.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/tmp-p-r2.webp"
+      },
+      "sha256": "59fade8c57395c6bcda6d0d4f26b644ad2438a541fc266f791a8220fb42b7ccb",
+      "bytes": 236318,
+      "change": "same"
+    },
+    "img/tmp-p-r3.webp": {
+      "target": "v82/img/tmp-p-r3.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/tmp-p-r3.webp"
+      },
+      "sha256": "030fa097d5d60195238ab400b1fa1b079d5f75ead76e879ce76fe447878d512c",
+      "bytes": 236282,
+      "change": "same"
+    },
+    "img/v22-capa-2.webp": {
+      "target": "v82/img/v22-capa-2.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/v22-capa-2.webp"
+      },
+      "sha256": "09a1d50d11f2c952d4488aac161aebff3461b96a40db13a4c0023a3d4eeaf610",
+      "bytes": 84166,
+      "change": "same"
+    },
+    "img/vit-b-link.webp": {
+      "target": "v82/img/vit-b-link.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/vit-b-link.webp"
+      },
+      "sha256": "609f8da8f3659c68754b1bc33eb5ae669b45489ca0e89abce45dc02fce128cfb",
+      "bytes": 121710,
+      "change": "same"
+    },
+    "img/vit-b-modelo.webp": {
+      "target": "v82/img/vit-b-modelo.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/vit-b-modelo.webp"
+      },
+      "sha256": "a4d6b7d59208e6543d4068eb08354afa796344050e49456fb84178404df3925d",
+      "bytes": 149948,
+      "change": "same"
+    },
+    "img/vit-b-obras.webp": {
+      "target": "v82/img/vit-b-obras.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/vit-b-obras.webp"
+      },
+      "sha256": "2eccf670a1982de3896fc6b4e93a47dc2a9ad57ef046017a70d1437e0d0d5b62",
+      "bytes": 99280,
+      "change": "same"
+    },
+    "img/vit-c-desk.webp": {
+      "target": "v82/img/vit-c-desk.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/vit-c-desk.webp"
+      },
+      "sha256": "8fe903dd8d7c40c0550146bb8a712e250d4dce78dc09d50a3f825a390df15f44",
+      "bytes": 86856,
+      "change": "same"
+    },
+    "img/vit-c-s-galeria.webp": {
+      "target": "v82/img/vit-c-s-galeria.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/vit-c-s-galeria.webp"
+      },
+      "sha256": "a31597d1d6feda4d8b086ee55b29e6da6afb110481dcae4d39fdceab26382d72",
+      "bytes": 193844,
+      "change": "same"
+    },
+    "img/vit-c-s-prancha.webp": {
+      "target": "v82/img/vit-c-s-prancha.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/vit-c-s-prancha.webp"
+      },
+      "sha256": "a65aa660ce7ed27c9bc2c44b405f1314e82fd25f4ecfd431fb0daf2b1c687060",
+      "bytes": 247450,
+      "change": "same"
+    },
+    "img/vit-c-s-terracota.webp": {
+      "target": "v82/img/vit-c-s-terracota.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/vit-c-s-terracota.webp"
+      },
+      "sha256": "b1accdfc70cd29baf573a17fd3dc57acfacadb539669ea2485ec0e969d3a2c2f",
+      "bytes": 189510,
+      "change": "same"
+    },
+    "img/vit-p-0.webp": {
+      "target": "v82/img/vit-p-0.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/vit-p-0.webp"
+      },
+      "sha256": "bcee58a51435823502f81eff89af13093a675b37d41d533f54d11a55b86b9c18",
+      "bytes": 217912,
+      "change": "same"
+    },
+    "img/vit-p-1.webp": {
+      "target": "v82/img/vit-p-1.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/vit-p-1.webp"
+      },
+      "sha256": "535422309a137bbeaa1cb5be4eabe6581c4e72045b8805a1aab06c0e0f98682c",
+      "bytes": 214866,
+      "change": "same"
+    },
+    "img/vit-p-2.webp": {
+      "target": "v82/img/vit-p-2.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/vit-p-2.webp"
+      },
+      "sha256": "be7498e25f6e55921898b9cdb6a4f8e6177c1cbe082b796476041ea9e009cd01",
+      "bytes": 287592,
+      "change": "same"
+    },
+    "img/vit-p-3.webp": {
+      "target": "v82/img/vit-p-3.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/vit-p-3.webp"
+      },
+      "sha256": "73f4594286217b833e8e78bda1a4dc0a660a1cbd1b9c179b7cc6deaf4b924b39",
+      "bytes": 225190,
+      "change": "same"
+    },
+    "img/vit-p-4.webp": {
+      "target": "v82/img/vit-p-4.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/vit-p-4.webp"
+      },
+      "sha256": "89780beeace19980bc238b10340c6b367276b3ad93034e01dca26b8a02271496",
+      "bytes": 255662,
+      "change": "same"
+    },
+    "img/vit-p-5.webp": {
+      "target": "v82/img/vit-p-5.webp",
+      "source": {
+        "kind": "zip",
+        "member": "img/vit-p-5.webp"
+      },
+      "sha256": "2b3d1809d004530f8ba8700558914fc247016b19a5c691ea07b43b5e0feb9d0a",
+      "bytes": 128260,
+      "change": "same"
+    },
+    "vid/acompanhamento-de-obra-para-arquitetos-pitch.mp3": {
+      "target": "v82-1222/vid/acompanhamento-de-obra-para-arquitetos-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/acompanhamento-de-obra-para-arquitetos-pitch.mp3"
+      },
+      "sha256": "94e8ffbfd8d9e6a9f4aa32b4590f6e2dc8bdd9a10d9384652e237e417d66e0a2",
+      "bytes": 249983,
+      "change": "new"
+    },
+    "vid/agenda-pitch.mp3": {
+      "target": "v82-1222/vid/agenda-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/agenda-pitch.mp3"
+      },
+      "sha256": "b56c927f85d474d6e4d7a9fd1b99e72833c24545e176a3398126e4aeacb449ec",
+      "bytes": 264612,
+      "change": "new"
+    },
+    "vid/agenda-voz-ap.mp3": {
+      "target": "v82-1222/vid/agenda-voz-ap.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/agenda-voz-ap.mp3"
+      },
+      "sha256": "f2c13ff81c4798c969872bbfa466777af60035bb76fd4a220204b9d939080d1f",
+      "bytes": 338592,
+      "change": "new"
+    },
+    "vid/arquivos-pitch.mp3": {
+      "target": "v82-1222/vid/arquivos-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/arquivos-pitch.mp3"
+      },
+      "sha256": "bd0122476718f099c06e58cfabcb467ef41bf08c3b9614ee5923d70190aa3941",
+      "bytes": 348204,
+      "change": "new"
+    },
+    "vid/arquivos-voz-ap.mp3": {
+      "target": "v82-1222/vid/arquivos-voz-ap.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/arquivos-voz-ap.mp3"
+      },
+      "sha256": "6cb74e262efcbf551a6f1df2d58358f95d53baf7f387bffe4cd8f83c98d35eeb",
+      "bytes": 367065,
+      "change": "new"
+    },
+    "vid/blog-apontamento-de-horas.36a70043.mp4": {
+      "target": "v82-1222/vid/blog-apontamento-de-horas.36a70043.mp4",
+      "source": {
+        "kind": "zip",
+        "member": "vid/blog-apontamento-de-horas.36a70043.mp4"
+      },
+      "sha256": "d33e8a03a0afe18358f0bc71a88f460bf3ce82715d3f74e99d1a127cd2d715f8",
+      "bytes": 633365,
+      "change": "new"
+    },
+    "vid/blog-compras.00cd003c.mp4": {
+      "target": "v82-1222/vid/blog-compras.00cd003c.mp4",
+      "source": {
+        "kind": "zip",
+        "member": "vid/blog-compras.00cd003c.mp4"
+      },
+      "sha256": "6aee6a7e3e7d526cbf01af21a8943a97c34f1ea546767fc2c106c7a4293c21cc",
+      "bytes": 728690,
+      "change": "new"
+    },
+    "vid/blog-comunicacao.11f09e11.mp4": {
+      "target": "v82-1222/vid/blog-comunicacao.11f09e11.mp4",
+      "source": {
+        "kind": "zip",
+        "member": "vid/blog-comunicacao.11f09e11.mp4"
+      },
+      "sha256": "53c0e6e9e4eadfbe8b09a40f8eb0a6495190bb6e732ed89410fe5aeb97c81acb",
+      "bytes": 591908,
+      "change": "new"
+    },
+    "vid/blog-cronograma-de-obra.d04539b4.mp4": {
+      "target": "v82-1222/vid/blog-cronograma-de-obra.d04539b4.mp4",
+      "source": {
+        "kind": "zip",
+        "member": "vid/blog-cronograma-de-obra.d04539b4.mp4"
+      },
+      "sha256": "d04539b4be52c356b71b400290de654b985e45b17953dfdd54beb98101f6113d",
+      "bytes": 1344476,
+      "change": "new"
+    },
+    "vid/blog-diario-de-obra.9358a597.mp4": {
+      "target": "v82-1222/vid/blog-diario-de-obra.9358a597.mp4",
+      "source": {
+        "kind": "zip",
+        "member": "vid/blog-diario-de-obra.9358a597.mp4"
+      },
+      "sha256": "9358a59732fcebbc60856ed78453ae9a0e6265ba82e04881402c5606533b5b8d",
+      "bytes": 1399112,
+      "change": "new"
+    },
+    "vid/blog-documentos.6b2b3222.mp4": {
+      "target": "v82-1222/vid/blog-documentos.6b2b3222.mp4",
+      "source": {
+        "kind": "zip",
+        "member": "vid/blog-documentos.6b2b3222.mp4"
+      },
+      "sha256": "73c7aa988862736168a243660ded1438a1d8ee247a41be2864e427d71310c7ff",
+      "bytes": 490354,
+      "change": "new"
+    },
+    "vid/blog-financeiro-construtoras.8f9ed116.mp4": {
+      "target": "v82-1222/vid/blog-financeiro-construtoras.8f9ed116.mp4",
+      "source": {
+        "kind": "zip",
+        "member": "vid/blog-financeiro-construtoras.8f9ed116.mp4"
+      },
+      "sha256": "8f9ed116bdc974f6d50f915d55f449813d622e9ee49730e9464f448ff926d373",
+      "bytes": 1025849,
+      "change": "new"
+    },
+    "vid/blog-gestao-de-tarefas.e614556e.mp4": {
+      "target": "v82-1222/vid/blog-gestao-de-tarefas.e614556e.mp4",
+      "source": {
+        "kind": "zip",
+        "member": "vid/blog-gestao-de-tarefas.e614556e.mp4"
+      },
+      "sha256": "add00b51ae2e213902cdfc7dcf9f735829b13f6cd13fc88be0f1215aabfd9fda",
+      "bytes": 526545,
+      "change": "new"
+    },
+    "vid/blog-help-desk.b3108cba.mp4": {
+      "target": "v82-1222/vid/blog-help-desk.b3108cba.mp4",
+      "source": {
+        "kind": "zip",
+        "member": "vid/blog-help-desk.b3108cba.mp4"
+      },
+      "sha256": "b3108cba62d0bf604be03512f0767d55182b4f4eacb872120b03ec421a60f2e2",
+      "bytes": 612155,
+      "change": "new"
+    },
+    "vid/blog-medicao-de-obra.e35e293a.mp4": {
+      "target": "v82-1222/vid/blog-medicao-de-obra.e35e293a.mp4",
+      "source": {
+        "kind": "zip",
+        "member": "vid/blog-medicao-de-obra.e35e293a.mp4"
+      },
+      "sha256": "e35e293aaa241047dfa006df7d547f94afaf853a8bbe823aa4a95e73cdc27753",
+      "bytes": 1586473,
+      "change": "new"
+    },
+    "vid/blog-orcamento-de-obras.05b03f4c.mp4": {
+      "target": "v82-1222/vid/blog-orcamento-de-obras.05b03f4c.mp4",
+      "source": {
+        "kind": "zip",
+        "member": "vid/blog-orcamento-de-obras.05b03f4c.mp4"
+      },
+      "sha256": "05b03f4c5eaca0610c559bfe0dc3bfabd3060195c73ca89550a5fc80672358d2",
+      "bytes": 645383,
+      "change": "new"
+    },
+    "vid/blog-pitch.mp3": {
+      "target": "v82-1222/vid/blog-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/blog-pitch.mp3"
+      },
+      "sha256": "ea2748e9d53004e53fc562e62d9d5b98fca4fa87a8e7015d3b5c99c0228a670a",
+      "bytes": 300974,
+      "change": "new"
+    },
+    "vid/blog-softwares-construtoras.8462219e.mp4": {
+      "target": "v82-1222/vid/blog-softwares-construtoras.8462219e.mp4",
+      "source": {
+        "kind": "zip",
+        "member": "vid/blog-softwares-construtoras.8462219e.mp4"
+      },
+      "sha256": "8462219e13b4cf3778b1e23b2ca1dafed9ea0d1ee74eb666acd96a26d4f44c4a",
+      "bytes": 1445968,
+      "change": "new"
+    },
+    "vid/carreiras-equipe.mp4": {
+      "target": "v82/vid/carreiras-equipe.mp4",
+      "source": {
+        "kind": "zip",
+        "member": "vid/carreiras-equipe.mp4"
+      },
+      "sha256": "471a46519d9fdb43c70601d95195b22c425ff029e9946ac584c472c8dc82d962",
+      "bytes": 3213308,
+      "change": "same"
+    },
+    "vid/carreiras-pitch.mp3": {
+      "target": "v82-1222/vid/carreiras-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/carreiras-pitch.mp3"
+      },
+      "sha256": "665c55762d61c80dda0d79039e4ce805f17cdc8b4c2e466820ad2e9d3cc2f88d",
+      "bytes": 361996,
+      "change": "new"
+    },
+    "vid/chat-pitch.mp3": {
+      "target": "v82-1222/vid/chat-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/chat-pitch.mp3"
+      },
+      "sha256": "b6c30d71486d0d38f9d4b092c7dd12eb5110e97e1c3abf8bac8dd2f99a477574",
+      "bytes": 480070,
+      "change": "new"
+    },
+    "vid/chat-voz-ap.mp3": {
+      "target": "v82-1222/vid/chat-voz-ap.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/chat-voz-ap.mp3"
+      },
+      "sha256": "fb3f5f312d0b3f97fcb53958c2fb514004040d6159a3296b8460b8cd192f4283",
+      "bytes": 534510,
+      "change": "new"
+    },
+    "vid/como-gerenciar-varias-obras-ao-mesmo-tempo-pitch.mp3": {
+      "target": "v82-1222/vid/como-gerenciar-varias-obras-ao-mesmo-tempo-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/como-gerenciar-varias-obras-ao-mesmo-tempo-pitch.mp3"
+      },
+      "sha256": "44d4982d9b4fc6e2a28c9552cb4e0518bd254392f1adff66c75002f1cc3006fa",
+      "bytes": 266910,
+      "change": "new"
+    },
+    "vid/como-ler-cronograma-fisico-financeiro-pitch.mp3": {
+      "target": "v82-1222/vid/como-ler-cronograma-fisico-financeiro-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/como-ler-cronograma-fisico-financeiro-pitch.mp3"
+      },
+      "sha256": "e6e76660bb33ce57bb4e073778795e2fa2c4cfa4b6b098528663625f935c9a55",
+      "bytes": 242878,
+      "change": "new"
+    },
+    "vid/compatibilizacao-de-projetos-pitch.mp3": {
+      "target": "v82-1222/vid/compatibilizacao-de-projetos-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/compatibilizacao-de-projetos-pitch.mp3"
+      },
+      "sha256": "20254384c8e730ec5905abb25aaac96b6684d51fd3dcd8d5914676e7e0db896e",
+      "bytes": 267955,
+      "change": "new"
+    },
+    "vid/compras-pitch.mp3": {
+      "target": "v82-1222/vid/compras-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/compras-pitch.mp3"
+      },
+      "sha256": "692b614f090cb3e4393b2f83ea494f94e0a443f9d826864850c96d480471fc4d",
+      "bytes": 392507,
+      "change": "new"
+    },
+    "vid/compras-voz-ap.mp3": {
+      "target": "v82-1222/vid/compras-voz-ap.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/compras-voz-ap.mp3"
+      },
+      "sha256": "20866d1b67e19d89eda669a8bb702e059e04ebe98956fc03b11025aec346a3ef",
+      "bytes": 354004,
+      "change": "new"
+    },
+    "vid/construtora.mp4": {
+      "target": "v82/vid/construtora.mp4",
+      "source": {
+        "kind": "zip",
+        "member": "vid/construtora.mp4"
+      },
+      "sha256": "43533fffad175c1c4cec9f20bf4e3d9a94c6982c522d5ce20f31bcdc06204610",
+      "bytes": 441819,
+      "change": "same"
+    },
+    "vid/contratar-pitch.mp3": {
+      "target": "v82-1222/vid/contratar-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/contratar-pitch.mp3"
+      },
+      "sha256": "4e4dfdf61be0151e45e825c29719ae6c7ac7ee6e057c730f6be83473446ea62f",
+      "bytes": 218218,
+      "change": "new"
+    },
+    "vid/cronograma-fisico-financeiro-curva-s-pitch.mp3": {
+      "target": "v82-1222/vid/cronograma-fisico-financeiro-curva-s-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/cronograma-fisico-financeiro-curva-s-pitch.mp3"
+      },
+      "sha256": "bf4fe97a581f22a730dc960d161604404955d0e5bf3281d69cf98e5fd6421d2e",
+      "bytes": 253118,
+      "change": "new"
+    },
+    "vid/cronograma-pitch.mp3": {
+      "target": "v82-1222/vid/cronograma-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/cronograma-pitch.mp3"
+      },
+      "sha256": "01e4ccd154efc2b1fedaac8f85b8aa42f10a5f2687c6e861d9f91cab8441a453",
+      "bytes": 339008,
+      "change": "new"
+    },
+    "vid/cronograma-voz-ap.mp3": {
+      "target": "v82-1222/vid/cronograma-voz-ap.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/cronograma-voz-ap.mp3"
+      },
+      "sha256": "d24712a723229f5866c882c3dfc8083bad742e1a2b9679f078cd3c6d9ffb02bf",
+      "bytes": 386396,
+      "change": "new"
+    },
+    "vid/despesas-pitch.mp3": {
+      "target": "v82-1222/vid/despesas-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/despesas-pitch.mp3"
+      },
+      "sha256": "624fee5997a175856ae9df58dca31d15ece4a50dd817c08fc6f13addce7cc542",
+      "bytes": 231384,
+      "change": "new"
+    },
+    "vid/despesas-voz-ap.mp3": {
+      "target": "v82-1222/vid/despesas-voz-ap.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/despesas-voz-ap.mp3"
+      },
+      "sha256": "40456819ef45cfe379514e2f01ce6627501370477dc0192855c059d2cc351c07",
+      "bytes": 219474,
+      "change": "new"
+    },
+    "vid/diario-de-obra-o-que-registrar-pitch.mp3": {
+      "target": "v82-1222/vid/diario-de-obra-o-que-registrar-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/diario-de-obra-o-que-registrar-pitch.mp3"
+      },
+      "sha256": "0a7877617f60ff9a12b7649761074bdc97f621f6610e6e19f7444023eb67f6e9",
+      "bytes": 274016,
+      "change": "new"
+    },
+    "vid/diario-de-obra-pitch.mp3": {
+      "target": "v82-1222/vid/diario-de-obra-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/diario-de-obra-pitch.mp3"
+      },
+      "sha256": "0a9d45e2f442d0dae7b0db690442c3aca6f68862eb72af6c656aeded64783363",
+      "bytes": 335456,
+      "change": "new"
+    },
+    "vid/diario-de-obra-voz-ap.mp3": {
+      "target": "v82-1222/vid/diario-de-obra-voz-ap.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/diario-de-obra-voz-ap.mp3"
+      },
+      "sha256": "e239f838b92d72a8759bfc01addaf95bc240de2f6fff047047b32578c677a785",
+      "bytes": 271980,
+      "change": "new"
+    },
+    "vid/email-pitch.mp3": {
+      "target": "v82-1222/vid/email-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/email-pitch.mp3"
+      },
+      "sha256": "73e06a786a874a2702e8f77599247b2a5934636aae3ace51835af7e53d76d3a4",
+      "bytes": 241833,
+      "change": "new"
+    },
+    "vid/email-voz-ap.mp3": {
+      "target": "v82-1222/vid/email-voz-ap.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/email-voz-ap.mp3"
+      },
+      "sha256": "5b8305e10b8bb9ac363c5ab6fe9fd4b3764571cc93ddf078e2fe6e58549eab6e",
+      "bytes": 369678,
+      "change": "new"
+    },
+    "vid/empreiteiro.mp4": {
+      "target": "v82/vid/empreiteiro.mp4",
+      "source": {
+        "kind": "zip",
+        "member": "vid/empreiteiro.mp4"
+      },
+      "sha256": "deb070666fc82663fe57a21df2f7bd530343e5cbc7f0ad4d749950b024637739",
+      "bytes": 668703,
+      "change": "same"
+    },
+    "vid/estagio-em-obra-o-que-observar-pitch.mp3": {
+      "target": "v82-1222/vid/estagio-em-obra-o-que-observar-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/estagio-em-obra-o-que-observar-pitch.mp3"
+      },
+      "sha256": "8170622b279496a39fcbc1190439a8816912b50ce907018d91736c13a90c921b",
+      "bytes": 239743,
+      "change": "new"
+    },
+    "vid/eva-av.mp4": {
+      "target": "v82-1222/vid/eva-av.mp4",
+      "source": {
+        "kind": "zip",
+        "member": "vid/eva-av.mp4"
+      },
+      "sha256": "f1861b35278996dd0c0b46f297f408b7c8d0d032762a080fc255b0a047060921",
+      "bytes": 132354,
+      "change": "new"
+    },
+    "vid/financeiro-pitch.mp3": {
+      "target": "v82-1222/vid/financeiro-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/financeiro-pitch.mp3"
+      },
+      "sha256": "59e48ace9857e35521e3066a23b5e08161d0ab2337f348d75ec339684e5ac13a",
+      "bytes": 367012,
+      "change": "new"
+    },
+    "vid/financeiro-voz-ap.mp3": {
+      "target": "v82-1222/vid/financeiro-voz-ap.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/financeiro-voz-ap.mp3"
+      },
+      "sha256": "aaff0a065e39d49f7b00d9eddedcbf3d8b18515f6ddb42601b15e52c4b3fc2da",
+      "bytes": 335719,
+      "change": "new"
+    },
+    "vid/fluxo-de-caixa-pitch.mp3": {
+      "target": "v82-1222/vid/fluxo-de-caixa-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/fluxo-de-caixa-pitch.mp3"
+      },
+      "sha256": "1193c267015a5b620e24ae16b179fef0ea8aaa6aa192f75b3bca4874ae558ecf",
+      "bytes": 237653,
+      "change": "new"
+    },
+    "vid/fluxo-de-caixa-voz-ap.mp3": {
+      "target": "v82-1222/vid/fluxo-de-caixa-voz-ap.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/fluxo-de-caixa-voz-ap.mp3"
+      },
+      "sha256": "2bb62740a13fe05e5cb3a50de497105498e4ae92c7ad92fbd2cf077d6867647d",
+      "bytes": 281906,
+      "change": "new"
+    },
+    "vid/fluxos-3d.mp3": {
+      "target": "v82-1222/vid/fluxos-3d.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/fluxos-3d.mp3"
+      },
+      "sha256": "f70a559bb480d9d0e437c5c0cd6537e676361ff9de706f94ddbbeb086ebd5e42",
+      "bytes": 258133,
+      "change": "new"
+    },
+    "vid/fluxos-coleta.mp3": {
+      "target": "v82-1222/vid/fluxos-coleta.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/fluxos-coleta.mp3"
+      },
+      "sha256": "7f8ccce9893f382095f90f22d9b9aa84010c42f09f03d76ced8f809a2d8e0646",
+      "bytes": 338381,
+      "change": "new"
+    },
+    "vid/fluxos-pitch.mp3": {
+      "target": "v82-1222/vid/fluxos-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/fluxos-pitch.mp3"
+      },
+      "sha256": "30096c17014727a6b9fb52d8d4a0feae80e4d68e279c819184ce62a357b9ea8c",
+      "bytes": 351129,
+      "change": "new"
+    },
+    "vid/fluxos-voz-ap.mp3": {
+      "target": "v82-1222/vid/fluxos-voz-ap.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/fluxos-voz-ap.mp3"
+      },
+      "sha256": "beb9a925da6939a521220c096772c0fff166ea170df80f34759af69a71d78444",
+      "bytes": 331016,
+      "change": "new"
+    },
+    "vid/fornecedores-pitch.mp3": {
+      "target": "v82-1222/vid/fornecedores-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/fornecedores-pitch.mp3"
+      },
+      "sha256": "5407fd5b3b2bbb6cdaf8b06006f28c3ad7aa302eb6fd54d5987929d78032f106",
+      "bytes": 351756,
+      "change": "new"
+    },
+    "vid/fornecedores-voz-ap.mp3": {
+      "target": "v82-1222/vid/fornecedores-voz-ap.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/fornecedores-voz-ap.mp3"
+      },
+      "sha256": "4cf2493c6ea06bc55a6bd432672c706473a4cfd001fcb046067ee617495a3733",
+      "bytes": 370200,
+      "change": "new"
+    },
+    "vid/gestao-de-tempo-pitch.mp3": {
+      "target": "v82-1222/vid/gestao-de-tempo-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/gestao-de-tempo-pitch.mp3"
+      },
+      "sha256": "b51da995309882d97c6d83b107e105517898d7f45782fcf5cd0d6a4101903c06",
+      "bytes": 326888,
+      "change": "new"
+    },
+    "vid/gestao-de-tempo-voz-ap.mp3": {
+      "target": "v82-1222/vid/gestao-de-tempo-voz-ap.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/gestao-de-tempo-voz-ap.mp3"
+      },
+      "sha256": "fabfe8e7526585b5293e1630a864e7bf59a007a47123fbbcc4433cd7b493f0e7",
+      "bytes": 410951,
+      "change": "new"
+    },
+    "vid/guia-acompanhamento.214fccdd.mp4": {
+      "target": "v82-1222/vid/guia-acompanhamento.214fccdd.mp4",
+      "source": {
+        "kind": "zip",
+        "member": "vid/guia-acompanhamento.214fccdd.mp4"
+      },
+      "sha256": "47e76a9c7df3b2112dca247730c2f498953f2132f463d3b4e770fd3c4b9286b3",
+      "bytes": 491966,
+      "change": "new"
+    },
+    "vid/guia-compatibilizacao.11502d60.mp4": {
+      "target": "v82-1222/vid/guia-compatibilizacao.11502d60.mp4",
+      "source": {
+        "kind": "zip",
+        "member": "vid/guia-compatibilizacao.11502d60.mp4"
+      },
+      "sha256": "3a7c28a7f4f40591f1bcc2f5a32e498cd97699bfd393469a36780adc3c6c9f58",
+      "bytes": 503676,
+      "change": "new"
+    },
+    "vid/guia-cronograma.7bdeab5d.mp4": {
+      "target": "v82-1222/vid/guia-cronograma.7bdeab5d.mp4",
+      "source": {
+        "kind": "zip",
+        "member": "vid/guia-cronograma.7bdeab5d.mp4"
+      },
+      "sha256": "caf7cb2adb1f17c74c7bb8ea6f2f36dc434d77b47d50f257036abc122986e650",
+      "bytes": 530923,
+      "change": "new"
+    },
+    "vid/guia-diario-de-obra.7480b3dd.mp4": {
+      "target": "v82-1222/vid/guia-diario-de-obra.7480b3dd.mp4",
+      "source": {
+        "kind": "zip",
+        "member": "vid/guia-diario-de-obra.7480b3dd.mp4"
+      },
+      "sha256": "66343146c56b442f39e12221ca62e82c3b65b9ec1b5a4b115e31f0f6b3a47955",
+      "bytes": 607024,
+      "change": "new"
+    },
+    "vid/guia-engenheiro-de-obra.5ced16f7.mp4": {
+      "target": "v82-1222/vid/guia-engenheiro-de-obra.5ced16f7.mp4",
+      "source": {
+        "kind": "zip",
+        "member": "vid/guia-engenheiro-de-obra.5ced16f7.mp4"
+      },
+      "sha256": "7f2533bca5a40aa941f34fab06f76a9e0586ef8aef6ca5a098d25fc6d25e142c",
+      "bytes": 581794,
+      "change": "new"
+    },
+    "vid/guia-estagio.b74ac84d.mp4": {
+      "target": "v82-1222/vid/guia-estagio.b74ac84d.mp4",
+      "source": {
+        "kind": "zip",
+        "member": "vid/guia-estagio.b74ac84d.mp4"
+      },
+      "sha256": "82fbfd38215ad65f5d58133c8a11eae32905a5b76330d01a075998c464ab62d2",
+      "bytes": 800309,
+      "change": "new"
+    },
+    "vid/guia-ler-cronograma.61af87bb.mp4": {
+      "target": "v82-1222/vid/guia-ler-cronograma.61af87bb.mp4",
+      "source": {
+        "kind": "zip",
+        "member": "vid/guia-ler-cronograma.61af87bb.mp4"
+      },
+      "sha256": "1e7ba57ccd11a028378bc100efa71c57c407c02d4ffe4d1316c8fa29dea3945f",
+      "bytes": 508984,
+      "change": "new"
+    },
+    "vid/guia-medicao.fceab130.mp4": {
+      "target": "v82-1222/vid/guia-medicao.fceab130.mp4",
+      "source": {
+        "kind": "zip",
+        "member": "vid/guia-medicao.fceab130.mp4"
+      },
+      "sha256": "01eaad6c00d5b104cb9aa7373b352e7534aa8cf2816f76b7d94afdec90ecc15c",
+      "bytes": 511054,
+      "change": "new"
+    },
+    "vid/guia-orcamento-cliente.e570c97e.mp4": {
+      "target": "v82-1222/vid/guia-orcamento-cliente.e570c97e.mp4",
+      "source": {
+        "kind": "zip",
+        "member": "vid/guia-orcamento-cliente.e570c97e.mp4"
+      },
+      "sha256": "851028a15d7c57aeab58339d3869bf209efaaaccf985681da74eb8341e73abc4",
+      "bytes": 346330,
+      "change": "new"
+    },
+    "vid/guia-orcamento-sinapi.54c441ed.mp4": {
+      "target": "v82-1222/vid/guia-orcamento-sinapi.54c441ed.mp4",
+      "source": {
+        "kind": "zip",
+        "member": "vid/guia-orcamento-sinapi.54c441ed.mp4"
+      },
+      "sha256": "ab8c119fa470f34e7a73ffab206e531a8e60458408939ed86a5eb4f7d650724a",
+      "bytes": 492645,
+      "change": "new"
+    },
+    "vid/guia-planilha-orcamento.57b49605.mp4": {
+      "target": "v82-1222/vid/guia-planilha-orcamento.57b49605.mp4",
+      "source": {
+        "kind": "zip",
+        "member": "vid/guia-planilha-orcamento.57b49605.mp4"
+      },
+      "sha256": "e8f326fde0c697529e10598cb9b3c675c5be820650c42a2a06039829fee297a9",
+      "bytes": 432267,
+      "change": "new"
+    },
+    "vid/guia-registro-de-obra.78ee4744.mp4": {
+      "target": "v82-1222/vid/guia-registro-de-obra.78ee4744.mp4",
+      "source": {
+        "kind": "zip",
+        "member": "vid/guia-registro-de-obra.78ee4744.mp4"
+      },
+      "sha256": "9c72414b89bb0e7eee49ce58cf20a0b6b8f043781e4508a847b476b8791bab3a",
+      "bytes": 509173,
+      "change": "new"
+    },
+    "vid/guia-varias-obras.6148b54e.mp4": {
+      "target": "v82-1222/vid/guia-varias-obras.6148b54e.mp4",
+      "source": {
+        "kind": "zip",
+        "member": "vid/guia-varias-obras.6148b54e.mp4"
+      },
+      "sha256": "64d3997f33cea20c68b31b1b2581c10b6468852f244bdca0419a314756a1c440",
+      "bytes": 601891,
+      "change": "new"
+    },
+    "vid/help-desk-pitch.mp3": {
+      "target": "v82-1222/vid/help-desk-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/help-desk-pitch.mp3"
+      },
+      "sha256": "d903a6c1ba73a8bc9882a2c7b342aedd22442065b895d0092d7ecaa7884de06e",
+      "bytes": 354264,
+      "change": "new"
+    },
+    "vid/help-desk-voz-ap.mp3": {
+      "target": "v82-1222/vid/help-desk-voz-ap.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/help-desk-voz-ap.mp3"
+      },
+      "sha256": "64e92a42b93e5f89623c5992baa879dfbed08a4f4a6b996a7f4c539bc7b3290e",
+      "bytes": 378559,
+      "change": "new"
+    },
+    "vid/home-geral-3.mp3": {
+      "target": "v82-1222/vid/home-geral-3.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/home-geral-3.mp3"
+      },
+      "sha256": "b3f2012283b34d90b08f8aefdeec157b70ae579f229db7b6a91e4d1f65192f52",
+      "bytes": 599294,
+      "change": "new"
+    },
+    "vid/ia-h-0.mp3": {
+      "target": "v82-1222/vid/ia-h-0.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/ia-h-0.mp3"
+      },
+      "sha256": "f6c305eb0b4bf33b811a20ea060ca8d8ffee0f9570f98d3f6ea72c27cdfdd3e6",
+      "bytes": 123133,
+      "change": "new"
+    },
+    "vid/ia-pitch.mp3": {
+      "target": "v82-1222/vid/ia-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/ia-pitch.mp3"
+      },
+      "sha256": "06a23bd0dd9ef5d6c92e745e2b59808efd891a128ef5d91c40636c584bb4a053",
+      "bytes": 471501,
+      "change": "new"
+    },
+    "vid/ia-t-bancos.mp3": {
+      "target": "v82-1222/vid/ia-t-bancos.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/ia-t-bancos.mp3"
+      },
+      "sha256": "d2fc74b5684d870289b7de72582e9592d50ed79bb584ed309de0f5c496f0e2d8",
+      "bytes": 82799,
+      "change": "new"
+    },
+    "vid/ia-t-contrato.mp3": {
+      "target": "v82-1222/vid/ia-t-contrato.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/ia-t-contrato.mp3"
+      },
+      "sha256": "409a752f7672b3979fee98f8fc50e5097ca524d3601b913fb8cbe647a2513f93",
+      "bytes": 73186,
+      "change": "new"
+    },
+    "vid/ia-t-cotacao.mp3": {
+      "target": "v82-1222/vid/ia-t-cotacao.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/ia-t-cotacao.mp3"
+      },
+      "sha256": "6d444d6bb627000b9346ee013770578eac24e2759a68877b3b67c1e56d705a8c",
+      "bytes": 82381,
+      "change": "new"
+    },
+    "vid/ia-t-emails.mp3": {
+      "target": "v82-1222/vid/ia-t-emails.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/ia-t-emails.mp3"
+      },
+      "sha256": "eed96dfd017a212dae11c2e7360b32671f25560e8ccf89d1d38efdf69c71f8c2",
+      "bytes": 81964,
+      "change": "new"
+    },
+    "vid/ia-t-fim.mp3": {
+      "target": "v82-1222/vid/ia-t-fim.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/ia-t-fim.mp3"
+      },
+      "sha256": "6ba57534d833ccf0c534596885d6f70f6357b63e464d7cbb5e918fe47b7ebd38",
+      "bytes": 68798,
+      "change": "new"
+    },
+    "vid/ia-t-medicoes.mp3": {
+      "target": "v82-1222/vid/ia-t-medicoes.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/ia-t-medicoes.mp3"
+      },
+      "sha256": "4fe70b19a4a30542c5eb5145f1fa87e4c80988eb5f2785c99b6a09ed82e767d9",
+      "bytes": 57513,
+      "change": "new"
+    },
+    "vid/ia-t-nfs.mp3": {
+      "target": "v82-1222/vid/ia-t-nfs.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/ia-t-nfs.mp3"
+      },
+      "sha256": "b541198d007c8bc9e66e2eb920d6550b72debf5b26edbf3993767af955a112a9",
+      "bytes": 66917,
+      "change": "new"
+    },
+    "vid/ia-t-nfse.mp3": {
+      "target": "v82-1222/vid/ia-t-nfse.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/ia-t-nfse.mp3"
+      },
+      "sha256": "c6f0689537669845aea62881bfa60d17709e21688d1edc8b338bb178f691d116",
+      "bytes": 64618,
+      "change": "new"
+    },
+    "vid/ia-t-obras.mp3": {
+      "target": "v82-1222/vid/ia-t-obras.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/ia-t-obras.mp3"
+      },
+      "sha256": "9f6be3a44f92fae0db243dfff2d8a651066d4ff85e8d83a9c3841892456bb552",
+      "bytes": 63573,
+      "change": "new"
+    },
+    "vid/manutencao.mp4": {
+      "target": "v82/vid/manutencao.mp4",
+      "source": {
+        "kind": "zip",
+        "member": "vid/manutencao.mp4"
+      },
+      "sha256": "4d166efd15ac57c43e6e91ce621a0359e818e3f747aaa9f3af30482ae4620ad5",
+      "bytes": 506223,
+      "change": "same"
+    },
+    "vid/medicao-de-obra-como-medir-e-conferir-pitch.mp3": {
+      "target": "v82-1222/vid/medicao-de-obra-como-medir-e-conferir-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/medicao-de-obra-como-medir-e-conferir-pitch.mp3"
+      },
+      "sha256": "d4e1abd5614824048a724f796e2813465a92eb194836fe2377735563b0b59517",
+      "bytes": 242878,
+      "change": "new"
+    },
+    "vid/medicoes-pitch.mp3": {
+      "target": "v82-1222/vid/medicoes-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/medicoes-pitch.mp3"
+      },
+      "sha256": "37c487c34722888c2cb856e55bd909086969e2cd10e31b1dfd533fd92b1c253f",
+      "bytes": 340471,
+      "change": "new"
+    },
+    "vid/medicoes-voz-ap.mp3": {
+      "target": "v82-1222/vid/medicoes-voz-ap.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/medicoes-voz-ap.mp3"
+      },
+      "sha256": "d38171cc882d36155cb46fa0947fdf2967bd5a94a295859a9182fefee68263b0",
+      "bytes": 299147,
+      "change": "new"
+    },
+    "vid/melhores-apps-apontamento-de-horas-pitch.mp3": {
+      "target": "v82-1222/vid/melhores-apps-apontamento-de-horas-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/melhores-apps-apontamento-de-horas-pitch.mp3"
+      },
+      "sha256": "005cd993ac4f0d090bd15df45236ffa6d1eed8d9889e822c034a082d3210fea8",
+      "bytes": 249774,
+      "change": "new"
+    },
+    "vid/melhores-apps-diario-de-obra-rdo-pitch.mp3": {
+      "target": "v82-1222/vid/melhores-apps-diario-de-obra-rdo-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/melhores-apps-diario-de-obra-rdo-pitch.mp3"
+      },
+      "sha256": "4cfe38527957fe312b0837fe011f45072e6861b1232a593ecf53d69d5ff6d299",
+      "bytes": 264403,
+      "change": "new"
+    },
+    "vid/melhores-ferramentas-comunicacao-equipe-de-obra-pitch.mp3": {
+      "target": "v82-1222/vid/melhores-ferramentas-comunicacao-equipe-de-obra-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/melhores-ferramentas-comunicacao-equipe-de-obra-pitch.mp3"
+      },
+      "sha256": "9b16094324085045fec0070090acef789a59e1ad56b7ed8e03953e2d670102bb",
+      "bytes": 263776,
+      "change": "new"
+    },
+    "vid/melhores-ferramentas-gestao-de-tarefas-construtoras-pitch.mp3": {
+      "target": "v82-1222/vid/melhores-ferramentas-gestao-de-tarefas-construtoras-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/melhores-ferramentas-gestao-de-tarefas-construtoras-pitch.mp3"
+      },
+      "sha256": "768bd692e4089a00430dd72de7a5e35b809b02e32d2b16898e5fd2320d70ec62",
+      "bytes": 279031,
+      "change": "new"
+    },
+    "vid/melhores-sistemas-compras-e-cotacao-construtoras-pitch.mp3": {
+      "target": "v82-1222/vid/melhores-sistemas-compras-e-cotacao-construtoras-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/melhores-sistemas-compras-e-cotacao-construtoras-pitch.mp3"
+      },
+      "sha256": "c9d422e178fe049894b338400738ac5a13312cd78985751f119bc21570995cc6",
+      "bytes": 277568,
+      "change": "new"
+    },
+    "vid/melhores-sistemas-financeiros-para-construtoras-pitch.mp3": {
+      "target": "v82-1222/vid/melhores-sistemas-financeiros-para-construtoras-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/melhores-sistemas-financeiros-para-construtoras-pitch.mp3"
+      },
+      "sha256": "e5b67af71968f83eb64215b72f9f136ea1ac1b9391a590cf4e015bcdafc68028",
+      "bytes": 272344,
+      "change": "new"
+    },
+    "vid/melhores-sistemas-gestao-de-documentos-de-obra-pitch.mp3": {
+      "target": "v82-1222/vid/melhores-sistemas-gestao-de-documentos-de-obra-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/melhores-sistemas-gestao-de-documentos-de-obra-pitch.mp3"
+      },
+      "sha256": "d3d31efa74a408021f84428c9636b86b47f39accac656b323bfcffcc9ddcbfe6",
+      "bytes": 270254,
+      "change": "new"
+    },
+    "vid/melhores-sistemas-help-desk-manutencao-pitch.mp3": {
+      "target": "v82-1222/vid/melhores-sistemas-help-desk-manutencao-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/melhores-sistemas-help-desk-manutencao-pitch.mp3"
+      },
+      "sha256": "4f8876683ac8d25e06f409c984eebf0bea4986bb88bdf7c61239714da893bb7f",
+      "bytes": 281539,
+      "change": "new"
+    },
+    "vid/melhores-softwares-cronograma-de-obra-pitch.mp3": {
+      "target": "v82-1222/vid/melhores-softwares-cronograma-de-obra-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/melhores-softwares-cronograma-de-obra-pitch.mp3"
+      },
+      "sha256": "5490a954bf00303df8b391cb4d0cd50b39653d27127a2be85108697b4b50be33",
+      "bytes": 267119,
+      "change": "new"
+    },
+    "vid/melhores-softwares-medicao-de-obra-pitch.mp3": {
+      "target": "v82-1222/vid/melhores-softwares-medicao-de-obra-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/melhores-softwares-medicao-de-obra-pitch.mp3"
+      },
+      "sha256": "1ee0f32a48548d3630246056aba42063ce05ba5b9f136477e3f2023b8d497b10",
+      "bytes": 272344,
+      "change": "new"
+    },
+    "vid/melhores-softwares-orcamento-de-obras-pitch.mp3": {
+      "target": "v82-1222/vid/melhores-softwares-orcamento-de-obras-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/melhores-softwares-orcamento-de-obras-pitch.mp3"
+      },
+      "sha256": "5c36b3d8c3c872976746cc5fae95fbcafb9239962044a1091f29c567c938ed70",
+      "bytes": 278195,
+      "change": "new"
+    },
+    "vid/notas-fiscais-pitch.mp3": {
+      "target": "v82-1222/vid/notas-fiscais-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/notas-fiscais-pitch.mp3"
+      },
+      "sha256": "96e68349457e4f1a134ac0c02e7625c2fa040436ae21fb771d22bb8974e88ff2",
+      "bytes": 201291,
+      "change": "new"
+    },
+    "vid/notas-fiscais-voz-ap.mp3": {
+      "target": "v82-1222/vid/notas-fiscais-voz-ap.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/notas-fiscais-voz-ap.mp3"
+      },
+      "sha256": "fe77033c112bc33664ea7f6337e9fab3eacff13a79c6479ee3b20f84acf3e9a3",
+      "bytes": 247163,
+      "change": "new"
+    },
+    "vid/o-que-faz-engenheiro-de-obra-pitch.mp3": {
+      "target": "v82-1222/vid/o-que-faz-engenheiro-de-obra-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/o-que-faz-engenheiro-de-obra-pitch.mp3"
+      },
+      "sha256": "b89f7906f0108af26ee07cd36c1da5c3cbcb74d17e355acb603af52e7a1935b9",
+      "bytes": 242878,
+      "change": "new"
+    },
+    "vid/obras-pitch.mp3": {
+      "target": "v82-1222/vid/obras-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/obras-pitch.mp3"
+      },
+      "sha256": "42fda55d803666cef3c5bc5e45c9ff7fe63dc49cc073b45779cea039840ccc76",
+      "bytes": 338173,
+      "change": "new"
+    },
+    "vid/obras-voz-ap.mp3": {
+      "target": "v82-1222/vid/obras-voz-ap.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/obras-voz-ap.mp3"
+      },
+      "sha256": "19845c3b7110b77c31890f7a8b5d31729211e6f571cd4b95fe8d0ac9396f1b56",
+      "bytes": 341204,
+      "change": "new"
+    },
+    "vid/obras.mp4": {
+      "target": "v82/vid/obras.mp4",
+      "source": {
+        "kind": "zip",
+        "member": "vid/obras.mp4"
+      },
+      "sha256": "625eefb1544e16ffc4286f9e9e3ba6b1e12979a22c274d34f51a9da208bf7646",
+      "bytes": 6716448,
+      "change": "same"
+    },
+    "vid/orcamento-para-cliente-de-arquitetura-pitch.mp3": {
+      "target": "v82-1222/vid/orcamento-para-cliente-de-arquitetura-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/orcamento-para-cliente-de-arquitetura-pitch.mp3"
+      },
+      "sha256": "c2bbccb3cf6b426bd3869a043ec43164faa49aef65eff9601c8be4aa473459a9",
+      "bytes": 242878,
+      "change": "new"
+    },
+    "vid/orcamento-pitch.mp3": {
+      "target": "v82-1222/vid/orcamento-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/orcamento-pitch.mp3"
+      },
+      "sha256": "3a39e200f66344a3d8ebf7dee48a31b18f44a9bc82ec2046febc5f598cacb24c",
+      "bytes": 342770,
+      "change": "new"
+    },
+    "vid/orcamento-sinapi-levantamento-ao-bdi-pitch.mp3": {
+      "target": "v82-1222/vid/orcamento-sinapi-levantamento-ao-bdi-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/orcamento-sinapi-levantamento-ao-bdi-pitch.mp3"
+      },
+      "sha256": "a5e7ec3853a1291bef4dd14ef3a5c95731fabaf4b0b025a96f4ba8f776f373fc",
+      "bytes": 272135,
+      "change": "new"
+    },
+    "vid/orcamento-voz-ap.mp3": {
+      "target": "v82-1222/vid/orcamento-voz-ap.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/orcamento-voz-ap.mp3"
+      },
+      "sha256": "e0d8746d25485871463a4c497138b84f42d7f3b54376c3b07764ffd6f32d83eb",
+      "bytes": 360274,
+      "change": "new"
+    },
+    "vid/overhead-pitch.mp3": {
+      "target": "v82-1222/vid/overhead-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/overhead-pitch.mp3"
+      },
+      "sha256": "cf68ad9b759bcea0e4246481447b16375633df3db5610183f79ee58df711fc89",
+      "bytes": 219890,
+      "change": "new"
+    },
+    "vid/overhead-voz-ap.mp3": {
+      "target": "v82-1222/vid/overhead-voz-ap.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/overhead-voz-ap.mp3"
+      },
+      "sha256": "4c21318fcc1a7c580b8c84cfe5f69a8e938c8ed21d35369d27e59de734a03101",
+      "bytes": 239327,
+      "change": "new"
+    },
+    "vid/parceiros-pitch.mp3": {
+      "target": "v82-1222/vid/parceiros-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/parceiros-pitch.mp3"
+      },
+      "sha256": "69eca79607689aa13bee5baaf23062ef254848fc555438ffa9d661a8a4f6fd63",
+      "bytes": 346114,
+      "change": "new"
+    },
+    "vid/ph-chat-0.mp3": {
+      "target": "v82-1222/vid/ph-chat-0.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/ph-chat-0.mp3"
+      },
+      "sha256": "492f438cb444a8701c7443b6ccb05f21ae440b16170324b648c5bdc8869852ca",
+      "bytes": 60141,
+      "change": "new"
+    },
+    "vid/ph-chat-1.mp3": {
+      "target": "v82-1222/vid/ph-chat-1.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/ph-chat-1.mp3"
+      },
+      "sha256": "b3b001238c28b50ab99baffd6939f50ad2ddca96c0f43a981445ebd5793c553d",
+      "bytes": 64173,
+      "change": "new"
+    },
+    "vid/ph-chat-2.mp3": {
+      "target": "v82-1222/vid/ph-chat-2.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/ph-chat-2.mp3"
+      },
+      "sha256": "a4984f16f5930f8a9499c53b0a1533a26c4d4a3aed9dc5960ea2e76f45eb931f",
+      "bytes": 46893,
+      "change": "new"
+    },
+    "vid/ph-chat-3.mp3": {
+      "target": "v82-1222/vid/ph-chat-3.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/ph-chat-3.mp3"
+      },
+      "sha256": "60d9536d3f4241e629fc4d86cf89a451be689a94c205b430dbe94671d59c1b9c",
+      "bytes": 35757,
+      "change": "new"
+    },
+    "vid/ph-diario-de-obra-0.mp3": {
+      "target": "v82-1222/vid/ph-diario-de-obra-0.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/ph-diario-de-obra-0.mp3"
+      },
+      "sha256": "c8150d4c275940e4f4470c6e5812c65bc82075b47dc7bf1a3b69abadd854566d",
+      "bytes": 35757,
+      "change": "new"
+    },
+    "vid/ph-diario-de-obra-1.mp3": {
+      "target": "v82-1222/vid/ph-diario-de-obra-1.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/ph-diario-de-obra-1.mp3"
+      },
+      "sha256": "905cf6cbcf79ef9b7911e8a1e91bf98fcaff46cf1a0df710506afe5c746a4b5c",
+      "bytes": 37485,
+      "change": "new"
+    },
+    "vid/ph-diario-de-obra-2.mp3": {
+      "target": "v82-1222/vid/ph-diario-de-obra-2.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/ph-diario-de-obra-2.mp3"
+      },
+      "sha256": "d07de14d9c1543fc2187d71ea4ddd367301a3a1bdd78f868f9261a909b883e07",
+      "bytes": 30765,
+      "change": "new"
+    },
+    "vid/ph-diario-de-obra-3.mp3": {
+      "target": "v82-1222/vid/ph-diario-de-obra-3.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/ph-diario-de-obra-3.mp3"
+      },
+      "sha256": "52fbd90347be86e0afbb999fd71bbfe0d3a7f096d9c8ff70d9d66774b1fd9085",
+      "bytes": 47085,
+      "change": "new"
+    },
+    "vid/ph-diario-de-obra-4.mp3": {
+      "target": "v82-1222/vid/ph-diario-de-obra-4.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/ph-diario-de-obra-4.mp3"
+      },
+      "sha256": "a5398746b52e47434429a900e0da542499dcf4d041ca7818afa798e1ac619f5f",
+      "bytes": 42861,
+      "change": "new"
+    },
+    "vid/ph-fim.mp3": {
+      "target": "v82-1222/vid/ph-fim.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/ph-fim.mp3"
+      },
+      "sha256": "d1f29385603771e76f8d827e428cc86c27aff29a91b67f8e88bc7734afb91fe8",
+      "bytes": 34605,
+      "change": "new"
+    },
+    "vid/ph-help-desk-0.mp3": {
+      "target": "v82-1222/vid/ph-help-desk-0.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/ph-help-desk-0.mp3"
+      },
+      "sha256": "6791d6939deb0f80660a05712e2f506e42946b2fbc08364a262728ec823a767c",
+      "bytes": 39597,
+      "change": "new"
+    },
+    "vid/ph-help-desk-1.mp3": {
+      "target": "v82-1222/vid/ph-help-desk-1.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/ph-help-desk-1.mp3"
+      },
+      "sha256": "b71d2d00f610559c37e3cb88e558523158f5c56a43303b8b67cba8c0b780c962",
+      "bytes": 50349,
+      "change": "new"
+    },
+    "vid/ph-help-desk-2.mp3": {
+      "target": "v82-1222/vid/ph-help-desk-2.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/ph-help-desk-2.mp3"
+      },
+      "sha256": "3bcc3858c41d5e304b088f1f2ba82cdfc369ee4c9a988b3bd727c38472e45ed1",
+      "bytes": 39981,
+      "change": "new"
+    },
+    "vid/ph-help-desk-3.mp3": {
+      "target": "v82-1222/vid/ph-help-desk-3.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/ph-help-desk-3.mp3"
+      },
+      "sha256": "ea91b472a27af1817e4d4c611da3cabcd33d7c57e5e22b3201e1faa8465c38c0",
+      "bytes": 51117,
+      "change": "new"
+    },
+    "vid/ph-help-desk-4.mp3": {
+      "target": "v82-1222/vid/ph-help-desk-4.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/ph-help-desk-4.mp3"
+      },
+      "sha256": "990c01a6849c8981f19cfb26c7e05051ad359419b4cb95d29f0d74e832688754",
+      "bytes": 57837,
+      "change": "new"
+    },
+    "vid/planilha-de-orcamento-passo-a-passo-pitch.mp3": {
+      "target": "v82-1222/vid/planilha-de-orcamento-passo-a-passo-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/planilha-de-orcamento-passo-a-passo-pitch.mp3"
+      },
+      "sha256": "545cb58e91e3359ef1059d19f594b3f7cc603c108dcbe5de49d94928eeef7469",
+      "bytes": 249983,
+      "change": "new"
+    },
+    "vid/podcast-temporada-1.mp3": {
+      "target": "v82-1222/vid/podcast-temporada-1.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/podcast-temporada-1.mp3"
+      },
+      "sha256": "b48e6cc29be1930d97b4fde9e0363efe0d12b8c1b891533fc902b026eb4798ba",
+      "bytes": 23324925,
+      "change": "new"
+    },
+    "vid/prancheta-pitch.mp3": {
+      "target": "v82-1222/vid/prancheta-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/prancheta-pitch.mp3"
+      },
+      "sha256": "41571ae598ac7deb99a5b0a52ed0bbcbab2ae62dbbe24d3ffcef389e520aa1c8",
+      "bytes": 251864,
+      "change": "new"
+    },
+    "vid/prancheta-voz-ap.mp3": {
+      "target": "v82-1222/vid/prancheta-voz-ap.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/prancheta-voz-ap.mp3"
+      },
+      "sha256": "5215630bb4fe96a8cf2209582cfc4f8d93891fb409baa560e2bf571d5297dfac",
+      "bytes": 352698,
+      "change": "new"
+    },
+    "vid/precos-pitch.mp3": {
+      "target": "v82-1222/vid/precos-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/precos-pitch.mp3"
+      },
+      "sha256": "129ffd804c7560c82edc78a373770465d5fcc1eb6a6b2fdbe591053669226bc7",
+      "bytes": 441199,
+      "change": "new"
+    },
+    "vid/precos-soma.mp3": {
+      "target": "v82-1222/vid/precos-soma.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/precos-soma.mp3"
+      },
+      "sha256": "83a6d2494576fad60c9b88b3c3cd417ed281830db4daf3dcbee00b3b8392a8e4",
+      "bytes": 260223,
+      "change": "new"
+    },
+    "vid/quem-criou.mp4": {
+      "target": "v82/vid/quem-criou.mp4",
+      "source": {
+        "kind": "zip",
+        "member": "vid/quem-criou.mp4"
+      },
+      "sha256": "1101c6dbd2b96acac54b50fc942adb31691ed79f03a21a6f292fc519004ea1de",
+      "bytes": 5212670,
+      "change": "same"
+    },
+    "vid/receitas-pitch.mp3": {
+      "target": "v82-1222/vid/receitas-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/receitas-pitch.mp3"
+      },
+      "sha256": "39bd1349b7916e6ebbedacc4f9fc487d0270e6276ae974744c7b36dce4c6d003",
+      "bytes": 206724,
+      "change": "new"
+    },
+    "vid/receitas-voz-ap.mp3": {
+      "target": "v82-1222/vid/receitas-voz-ap.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/receitas-voz-ap.mp3"
+      },
+      "sha256": "7a9ee1185b4075f7e037ca100ef8a3c536e22fa9ec61df31c8cd99537fd45915",
+      "bytes": 245074,
+      "change": "new"
+    },
+    "vid/registro-de-obra-que-protege-o-arquiteto-pitch.mp3": {
+      "target": "v82-1222/vid/registro-de-obra-que-protege-o-arquiteto-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/registro-de-obra-que-protege-o-arquiteto-pitch.mp3"
+      },
+      "sha256": "cdbe018d83e2856137b4d6c9e4168edba378d0b7e1a397c81505d30c626731f5",
+      "bytes": 269209,
+      "change": "new"
+    },
+    "vid/relatorios-pitch.mp3": {
+      "target": "v82-1222/vid/relatorios-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/relatorios-pitch.mp3"
+      },
+      "sha256": "b3c521386de364d763f144e0d04f8a0abb21d74eec6d727b4c47d560e7f0d95a",
+      "bytes": 347368,
+      "change": "new"
+    },
+    "vid/relatorios-voz-ap.mp3": {
+      "target": "v82-1222/vid/relatorios-voz-ap.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/relatorios-voz-ap.mp3"
+      },
+      "sha256": "3aff6735021c6b08cc7a4109da701b4d0832dc4b2bc8ddefba1dd22e5531ce9e",
+      "bytes": 255523,
+      "change": "new"
+    },
+    "vid/resultado-por-obra-pitch.mp3": {
+      "target": "v82-1222/vid/resultado-por-obra-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/resultado-por-obra-pitch.mp3"
+      },
+      "sha256": "ff2452f1e45f36829400924b475d94959584f5c55ee85fee50f55e39733bae7c",
+      "bytes": 324798,
+      "change": "new"
+    },
+    "vid/resultado-por-obra-voz-ap.mp3": {
+      "target": "v82-1222/vid/resultado-por-obra-voz-ap.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/resultado-por-obra-voz-ap.mp3"
+      },
+      "sha256": "49c50f60602e15284db797796f01c3c8168f1a2fbe195403fb65d748cd18c753",
+      "bytes": 240633,
+      "change": "new"
+    },
+    "vid/seg-construtoras-pitch.mp3": {
+      "target": "v82-1222/vid/seg-construtoras-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/seg-construtoras-pitch.mp3"
+      },
+      "sha256": "e38b057ea91bc03c2591b6e1336f927cd888ec08a56e2dcdcc2e8811ec269136",
+      "bytes": 354682,
+      "change": "new"
+    },
+    "vid/seg-construtoras-voz-ap.mp3": {
+      "target": "v82-1222/vid/seg-construtoras-voz-ap.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/seg-construtoras-voz-ap.mp3"
+      },
+      "sha256": "1cac0f19e5f8d43125570feaa1c499612cd1907ea7c71b8f74b6cdb3ea797024",
+      "bytes": 580225,
+      "change": "new"
+    },
+    "vid/seg-empreiteiras-pitch.mp3": {
+      "target": "v82-1222/vid/seg-empreiteiras-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/seg-empreiteiras-pitch.mp3"
+      },
+      "sha256": "e64df5dd8fd99ead87d3736b5c13e61c65fbb70c937878230c0a6a05a5b7995b",
+      "bytes": 362414,
+      "change": "new"
+    },
+    "vid/seg-instalacoes-eletricas-e-hidraulicas-pitch.mp3": {
+      "target": "v82-1222/vid/seg-instalacoes-eletricas-e-hidraulicas-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/seg-instalacoes-eletricas-e-hidraulicas-pitch.mp3"
+      },
+      "sha256": "8a40898c1169948de8b103f4235ace093d5e6c9e8d1741308b2b3affc21919b8",
+      "bytes": 330440,
+      "change": "new"
+    },
+    "vid/seg-manutencao-predial-pitch.mp3": {
+      "target": "v82-1222/vid/seg-manutencao-predial-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/seg-manutencao-predial-pitch.mp3"
+      },
+      "sha256": "46b54606b01bafd94585e26ad8c4f161334b2582a6da9cdc0e948307adcddc26",
+      "bytes": 361787,
+      "change": "new"
+    },
+    "vid/seg-obras-publicas-e-licitacoes-pitch.mp3": {
+      "target": "v82-1222/vid/seg-obras-publicas-e-licitacoes-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/seg-obras-publicas-e-licitacoes-pitch.mp3"
+      },
+      "sha256": "9744f56c77df097289a6f0e9188be844f17ec020d5b02fd7f7a5acff08866348",
+      "bytes": 376625,
+      "change": "new"
+    },
+    "vid/seg-prestadores-de-servicos-pitch.mp3": {
+      "target": "v82-1222/vid/seg-prestadores-de-servicos-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/seg-prestadores-de-servicos-pitch.mp3"
+      },
+      "sha256": "d74979fb6c27ae6f436095454672e0ee31093351b96d457ab3cf02bf46723e49",
+      "bytes": 359070,
+      "change": "new"
+    },
+    "vid/seg-reforma-e-retrofit-pitch.mp3": {
+      "target": "v82-1222/vid/seg-reforma-e-retrofit-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/seg-reforma-e-retrofit-pitch.mp3"
+      },
+      "sha256": "64834348258eb1e49c740bb714779b533b678a5f93411120009266fa6ee40d3f",
+      "bytes": 353010,
+      "change": "new"
+    },
+    "vid/sobre-pitch.mp3": {
+      "target": "v82-1222/vid/sobre-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/sobre-pitch.mp3"
+      },
+      "sha256": "4d13aae89c6fda03391770932ae0389abb3005ab3f18aeaaa1c8c88f74e8ece6",
+      "bytes": 343188,
+      "change": "new"
+    },
+    "vid/softwares-para-construtoras-pitch.mp3": {
+      "target": "v82-1222/vid/softwares-para-construtoras-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/softwares-para-construtoras-pitch.mp3"
+      },
+      "sha256": "8aa5aa89ab47947ecdd943614d6b53e3ceafd09e9fcc468431ba45a3bfe6bf86",
+      "bytes": 306826,
+      "change": "new"
+    },
+    "vid/solicitacoes-e-aprovacoes-pitch.mp3": {
+      "target": "v82-1222/vid/solicitacoes-e-aprovacoes-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/solicitacoes-e-aprovacoes-pitch.mp3"
+      },
+      "sha256": "336e9a902dd1bb93f86b02e37b5bb8d04b9c14ca9a681adcd82b4f0fe7e2a1b0",
+      "bytes": 226368,
+      "change": "new"
+    },
+    "vid/solicitacoes-e-aprovacoes-voz-ap.mp3": {
+      "target": "v82-1222/vid/solicitacoes-e-aprovacoes-voz-ap.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/solicitacoes-e-aprovacoes-voz-ap.mp3"
+      },
+      "sha256": "bc377023ca452229b74e10512a01b60734892d9d185f95bc96595a9d75a2eecc",
+      "bytes": 236976,
+      "change": "new"
+    },
+    "vid/tarefas-pitch.mp3": {
+      "target": "v82-1222/vid/tarefas-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/tarefas-pitch.mp3"
+      },
+      "sha256": "8ba46e6989e76e847f10ef056899ffa913deed4c8e3c6937c82ca69f6c708f7a",
+      "bytes": 333575,
+      "change": "new"
+    },
+    "vid/tarefas-voz-ap.mp3": {
+      "target": "v82-1222/vid/tarefas-voz-ap.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/tarefas-voz-ap.mp3"
+      },
+      "sha256": "5f4f978a5d45ea370751f56b72ddb46326f38244e60e6815043202cfd11bc7a1",
+      "bytes": 347735,
+      "change": "new"
+    },
+    "vid/video-22-principal.mp4": {
+      "target": "v82/vid/video-22-principal.mp4",
+      "source": {
+        "kind": "zip",
+        "member": "vid/video-22-principal.mp4"
+      },
+      "sha256": "d5cdc1e17b10cadee4adca0dd041b8522a07fdc47ed42ad2368cc81c63ffa043",
+      "bytes": 12186339,
+      "change": "same"
+    },
+    "vid/vitrine-de-obras-pitch.mp3": {
+      "target": "v82-1222/vid/vitrine-de-obras-pitch.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/vitrine-de-obras-pitch.mp3"
+      },
+      "sha256": "a3b214d686f383e2bf9809b33ac06bcfbf5c95871644b2dc57fdabf0f3294d64",
+      "bytes": 301183,
+      "change": "new"
+    },
+    "vid/vitrine-de-obras-voz-ap.mp3": {
+      "target": "v82-1222/vid/vitrine-de-obras-voz-ap.mp3",
+      "source": {
+        "kind": "zip",
+        "member": "vid/vitrine-de-obras-voz-ap.mp3"
+      },
+      "sha256": "d7c816c994fd4b248890b5218fbb8f944e7dee9a2a65825e54af12dfa06370f2",
+      "bytes": 457710,
+      "change": "new"
+    },
+    "img/capas/calculadora-bdi-planilha.webp": {
+      "target": "v82-1222/img/capas/calculadora-bdi-planilha.webp",
+      "source": {
+        "kind": "central-cover",
+        "member": "materiais-gratuitos.html",
+        "key": "../img/capas/calculadora-bdi-planilha.webp"
+      },
+      "sha256": "902e2f70cafb59e59bc252c30ddbc1d1acac528645424c21ca82400a25af41ab",
+      "bytes": 43986,
+      "change": "embedded"
+    },
+    "img/capas/calculadora-bdi.webp": {
+      "target": "v82-1222/img/capas/calculadora-bdi.webp",
+      "source": {
+        "kind": "central-cover",
+        "member": "materiais-gratuitos.html",
+        "key": "../img/capas/calculadora-bdi.webp"
+      },
+      "sha256": "b0c7db23568d847c2695acf37f61000e8d7f2c17574124ac2278520a0331e362",
+      "bytes": 47680,
+      "change": "embedded"
+    },
+    "img/capas/calculadora-curva-abc.webp": {
+      "target": "v82-1222/img/capas/calculadora-curva-abc.webp",
+      "source": {
+        "kind": "central-cover",
+        "member": "materiais-gratuitos.html",
+        "key": "../img/capas/calculadora-curva-abc.webp"
+      },
+      "sha256": "5093d22b81afb95679928ac2c6987350e79181d06218b18ec5d86246975e2e33",
+      "bytes": 59028,
+      "change": "embedded"
+    },
+    "img/capas/calculadora-custos-indiretos.webp": {
+      "target": "v82-1222/img/capas/calculadora-custos-indiretos.webp",
+      "source": {
+        "kind": "central-cover",
+        "member": "materiais-gratuitos.html",
+        "key": "../img/capas/calculadora-custos-indiretos.webp"
+      },
+      "sha256": "0224e1c8bb59d0f8fe8173ae537b78b9e4f52a94f404bc85cad59c679a924333",
+      "bytes": 41428,
+      "change": "embedded"
+    },
+    "img/capas/calculadora-mao-de-obra.webp": {
+      "target": "v82-1222/img/capas/calculadora-mao-de-obra.webp",
+      "source": {
+        "kind": "central-cover",
+        "member": "materiais-gratuitos.html",
+        "key": "../img/capas/calculadora-mao-de-obra.webp"
+      },
+      "sha256": "9b50c01688e7ee8d6aa3f3321f9aec2488860fab0e936b8c40629a3f43e1fb39",
+      "bytes": 53150,
+      "change": "embedded"
+    },
+    "img/capas/calculadora-margem.webp": {
+      "target": "v82-1222/img/capas/calculadora-margem.webp",
+      "source": {
+        "kind": "central-cover",
+        "member": "materiais-gratuitos.html",
+        "key": "../img/capas/calculadora-margem.webp"
+      },
+      "sha256": "2d7ccc9617238d0a1319536666f1f81c6b1b1a729813520830be438a66d2f3ef",
+      "bytes": 41732,
+      "change": "embedded"
+    },
+    "img/capas/calculadora-produtividade.webp": {
+      "target": "v82-1222/img/capas/calculadora-produtividade.webp",
+      "source": {
+        "kind": "central-cover",
+        "member": "materiais-gratuitos.html",
+        "key": "../img/capas/calculadora-produtividade.webp"
+      },
+      "sha256": "403837db7e07b122be324d183c65e119fe09a57b643235531c2009e2243a7f3b",
+      "bytes": 59666,
+      "change": "embedded"
+    },
+    "img/capas/checklist-rdo.webp": {
+      "target": "v82-1222/img/capas/checklist-rdo.webp",
+      "source": {
+        "kind": "central-cover",
+        "member": "materiais-gratuitos.html",
+        "key": "../img/capas/checklist-rdo.webp"
+      },
+      "sha256": "fa4f4195647f17ffb52606e05deaba8cb45733659c07191a8cbb1b03eaa42532",
+      "bytes": 66452,
+      "change": "embedded"
+    },
+    "img/capas/comparativo-cotacoes.webp": {
+      "target": "v82-1222/img/capas/comparativo-cotacoes.webp",
+      "source": {
+        "kind": "central-cover",
+        "member": "materiais-gratuitos.html",
+        "key": "../img/capas/comparativo-cotacoes.webp"
+      },
+      "sha256": "be8304f5c1da16118048e7a4cd8c885382544362db484fb6edd3307850f6abf8",
+      "bytes": 63414,
+      "change": "embedded"
+    },
+    "img/capas/composicao-custos.webp": {
+      "target": "v82-1222/img/capas/composicao-custos.webp",
+      "source": {
+        "kind": "central-cover",
+        "member": "materiais-gratuitos.html",
+        "key": "../img/capas/composicao-custos.webp"
+      },
+      "sha256": "79f5d4095852a14c00d62735b90c44ce8b5dceb818c4dbaba0e6bea1940b06bf",
+      "bytes": 45964,
+      "change": "embedded"
+    },
+    "img/capas/contratos-aditivos.webp": {
+      "target": "v82-1222/img/capas/contratos-aditivos.webp",
+      "source": {
+        "kind": "central-cover",
+        "member": "materiais-gratuitos.html",
+        "key": "../img/capas/contratos-aditivos.webp"
+      },
+      "sha256": "2349b8d896c6c55c4b1175efda7c27f0811c04b581ca75909f6eab11c4776b0c",
+      "bytes": 54988,
+      "change": "embedded"
+    },
+    "img/capas/controle-estoque.webp": {
+      "target": "v82-1222/img/capas/controle-estoque.webp",
+      "source": {
+        "kind": "central-cover",
+        "member": "materiais-gratuitos.html",
+        "key": "../img/capas/controle-estoque.webp"
+      },
+      "sha256": "d2e44f0e727395801815bfa7066d8477ff16846625a358b5ed64181634a99dab",
+      "bytes": 60548,
+      "change": "embedded"
+    },
+    "img/capas/controle-licitacoes.webp": {
+      "target": "v82-1222/img/capas/controle-licitacoes.webp",
+      "source": {
+        "kind": "central-cover",
+        "member": "materiais-gratuitos.html",
+        "key": "../img/capas/controle-licitacoes.webp"
+      },
+      "sha256": "ca262c6402446d2f254b7cf48d21d36388018197f3c3f87c5df4f9e9db70fc55",
+      "bytes": 51886,
+      "change": "embedded"
+    },
+    "img/capas/cronograma-fisico-financeiro.webp": {
+      "target": "v82-1222/img/capas/cronograma-fisico-financeiro.webp",
+      "source": {
+        "kind": "central-cover",
+        "member": "materiais-gratuitos.html",
+        "key": "../img/capas/cronograma-fisico-financeiro.webp"
+      },
+      "sha256": "041098032c2e3a1358ea3f9c19d703b9268947e9e4ab720032cae947ee2d3fa1",
+      "bytes": 61556,
+      "change": "embedded"
+    },
+    "img/capas/diagnostico-financeiro.webp": {
+      "target": "v82-1222/img/capas/diagnostico-financeiro.webp",
+      "source": {
+        "kind": "central-cover",
+        "member": "materiais-gratuitos.html",
+        "key": "../img/capas/diagnostico-financeiro.webp"
+      },
+      "sha256": "4c9ece91d1281af6a78135302638ad91868a5b2543f5bfe122448b1f4915a76c",
+      "bytes": 43030,
+      "change": "embedded"
+    },
+    "img/capas/dre-da-obra.webp": {
+      "target": "v82-1222/img/capas/dre-da-obra.webp",
+      "source": {
+        "kind": "central-cover",
+        "member": "materiais-gratuitos.html",
+        "key": "../img/capas/dre-da-obra.webp"
+      },
+      "sha256": "f608d05c5fd7a39442978f3777e29d1f3d6dc63df0d237b020c7fba82c0fcc79",
+      "bytes": 55594,
+      "change": "embedded"
+    },
+    "img/capas/empreiteiros-pagamentos.webp": {
+      "target": "v82-1222/img/capas/empreiteiros-pagamentos.webp",
+      "source": {
+        "kind": "central-cover",
+        "member": "materiais-gratuitos.html",
+        "key": "../img/capas/empreiteiros-pagamentos.webp"
+      },
+      "sha256": "f24e8ec520dc40bd0db433190a1876b9eb84e2187abc1adba5d953e9be312a03",
+      "bytes": 61708,
+      "change": "embedded"
+    },
+    "img/capas/fluxo-de-caixa-construtora.webp": {
+      "target": "v82-1222/img/capas/fluxo-de-caixa-construtora.webp",
+      "source": {
+        "kind": "central-cover",
+        "member": "materiais-gratuitos.html",
+        "key": "../img/capas/fluxo-de-caixa-construtora.webp"
+      },
+      "sha256": "86b7e17f9ad9b3c8936153e0f6e1e4420b8003e8e0134e9a735513df5eb24fd7",
+      "bytes": 44966,
+      "change": "embedded"
+    },
+    "img/capas/habilitacao-licitacao.webp": {
+      "target": "v82-1222/img/capas/habilitacao-licitacao.webp",
+      "source": {
+        "kind": "central-cover",
+        "member": "materiais-gratuitos.html",
+        "key": "../img/capas/habilitacao-licitacao.webp"
+      },
+      "sha256": "1b53fbe38e43625fb51a9fc84e0d45d4ab49beec49466663819382e6907f1b6c",
+      "bytes": 53974,
+      "change": "embedded"
+    },
+    "img/capas/kit-compras.webp": {
+      "target": "v82-1222/img/capas/kit-compras.webp",
+      "source": {
+        "kind": "central-cover",
+        "member": "materiais-gratuitos.html",
+        "key": "../img/capas/kit-compras.webp"
+      },
+      "sha256": "b75beb72a39812e234a7366ef30fa8342b4c126b268d943d49e4ac73bca6d637",
+      "bytes": 66680,
+      "change": "embedded"
+    },
+    "img/capas/kit-engenharia-financeira.webp": {
+      "target": "v82-1222/img/capas/kit-engenharia-financeira.webp",
+      "source": {
+        "kind": "central-cover",
+        "member": "materiais-gratuitos.html",
+        "key": "../img/capas/kit-engenharia-financeira.webp"
+      },
+      "sha256": "d2644d2f52e6520c0067723a951220c0d5a5b6b5f149d7b222e19fc7608c3f20",
+      "bytes": 49738,
+      "change": "embedded"
+    },
+    "img/capas/kit-gestor-de-obras.webp": {
+      "target": "v82-1222/img/capas/kit-gestor-de-obras.webp",
+      "source": {
+        "kind": "central-cover",
+        "member": "materiais-gratuitos.html",
+        "key": "../img/capas/kit-gestor-de-obras.webp"
+      },
+      "sha256": "6fed93c644d1a8da62cd68a3da862545b3b3212ffe5d3f1ae8994397054f95fa",
+      "bytes": 66546,
+      "change": "embedded"
+    },
+    "img/capas/kit-licitacoes.webp": {
+      "target": "v82-1222/img/capas/kit-licitacoes.webp",
+      "source": {
+        "kind": "central-cover",
+        "member": "materiais-gratuitos.html",
+        "key": "../img/capas/kit-licitacoes.webp"
+      },
+      "sha256": "9fa677362ad50a7c0e1a77495e64cfe8edca43b2c4962bfac840827820fe9607",
+      "bytes": 51682,
+      "change": "embedded"
+    },
+    "img/capas/kit-obras-lucrativas.webp": {
+      "target": "v82-1222/img/capas/kit-obras-lucrativas.webp",
+      "source": {
+        "kind": "central-cover",
+        "member": "materiais-gratuitos.html",
+        "key": "../img/capas/kit-obras-lucrativas.webp"
+      },
+      "sha256": "c49abc4346b3b5a9aa76d6ba3ac4ec262650321fefd2c5427731d266eaa54fb2",
+      "bytes": 55578,
+      "change": "embedded"
+    },
+    "img/capas/kit-sobrevivencia.webp": {
+      "target": "v82-1222/img/capas/kit-sobrevivencia.webp",
+      "source": {
+        "kind": "central-cover",
+        "member": "materiais-gratuitos.html",
+        "key": "../img/capas/kit-sobrevivencia.webp"
+      },
+      "sha256": "3517bc207f30eab5e555a3aa3a6911ff72060f48e66da1bbf4114d6cd1c66fd3",
+      "bytes": 48258,
+      "change": "embedded"
+    },
+    "img/capas/medicao-de-obra.webp": {
+      "target": "v82-1222/img/capas/medicao-de-obra.webp",
+      "source": {
+        "kind": "central-cover",
+        "member": "materiais-gratuitos.html",
+        "key": "../img/capas/medicao-de-obra.webp"
+      },
+      "sha256": "2b467b61e7da7cd426359fb430261644729e8ff518a179f6e52baedf5b194e4d",
+      "bytes": 65548,
+      "change": "embedded"
+    },
+    "img/capas/medicoes-faturamento.webp": {
+      "target": "v82-1222/img/capas/medicoes-faturamento.webp",
+      "source": {
+        "kind": "central-cover",
+        "member": "materiais-gratuitos.html",
+        "key": "../img/capas/medicoes-faturamento.webp"
+      },
+      "sha256": "f09def8e8626daa75df88d913f791798a41d1eca48ca4ab6573a0d66da188a3c",
+      "bytes": 54180,
+      "change": "embedded"
+    },
+    "img/capas/mobilizacao-inicio-obra.webp": {
+      "target": "v82-1222/img/capas/mobilizacao-inicio-obra.webp",
+      "source": {
+        "kind": "central-cover",
+        "member": "materiais-gratuitos.html",
+        "key": "../img/capas/mobilizacao-inicio-obra.webp"
+      },
+      "sha256": "4bf2e7e68e02d92e2914b49d39140500690f86a0b10b367b38536f83ee832bea",
+      "bytes": 74604,
+      "change": "embedded"
+    },
+    "img/capas/orcado-x-realizado.webp": {
+      "target": "v82-1222/img/capas/orcado-x-realizado.webp",
+      "source": {
+        "kind": "central-cover",
+        "member": "materiais-gratuitos.html",
+        "key": "../img/capas/orcado-x-realizado.webp"
+      },
+      "sha256": "626afffd2f376f4545ac3ea212fc35fd5ec1d003e889f5d5efb20b9a17a8256c",
+      "bytes": 42524,
+      "change": "embedded"
+    },
+    "img/capas/orcamento-de-obra.webp": {
+      "target": "v82-1222/img/capas/orcamento-de-obra.webp",
+      "source": {
+        "kind": "central-cover",
+        "member": "materiais-gratuitos.html",
+        "key": "../img/capas/orcamento-de-obra.webp"
+      },
+      "sha256": "aff64b2291cede54238a1da4d32fa0b684325d54c213f9de377330e3ffde56c7",
+      "bytes": 53786,
+      "change": "embedded"
+    },
+    "img/capas/ordem-de-servico.webp": {
+      "target": "v82-1222/img/capas/ordem-de-servico.webp",
+      "source": {
+        "kind": "central-cover",
+        "member": "materiais-gratuitos.html",
+        "key": "../img/capas/ordem-de-servico.webp"
+      },
+      "sha256": "16d56a79faf2200ba305cec3aa84bcc21e0e3d8ff63918202da6afee4625d2b6",
+      "bytes": 64066,
+      "change": "embedded"
+    },
+    "img/capas/pendencias-nao-conformidades.webp": {
+      "target": "v82-1222/img/capas/pendencias-nao-conformidades.webp",
+      "source": {
+        "kind": "central-cover",
+        "member": "materiais-gratuitos.html",
+        "key": "../img/capas/pendencias-nao-conformidades.webp"
+      },
+      "sha256": "4a26fc0cfda853ded544ebb44c614b6d384c18bc1e803f8895b3cb94996389ba",
+      "bytes": 52624,
+      "change": "embedded"
+    },
+    "img/capas/planejamento-semanal.webp": {
+      "target": "v82-1222/img/capas/planejamento-semanal.webp",
+      "source": {
+        "kind": "central-cover",
+        "member": "materiais-gratuitos.html",
+        "key": "../img/capas/planejamento-semanal.webp"
+      },
+      "sha256": "97766e242ab66d43bd2d2d3d7f2cf604fac75d6533040a0d49b4c5a638997498",
+      "bytes": 49978,
+      "change": "embedded"
+    },
+    "img/capas/produtividade-mao-de-obra.webp": {
+      "target": "v82-1222/img/capas/produtividade-mao-de-obra.webp",
+      "source": {
+        "kind": "central-cover",
+        "member": "materiais-gratuitos.html",
+        "key": "../img/capas/produtividade-mao-de-obra.webp"
+      },
+      "sha256": "fa4a98bafa54766addba3cad64ba6e2aed2ee597e4847824aceaffeb134dd04a",
+      "bytes": 58758,
+      "change": "embedded"
+    },
+    "img/capas/raio-x-da-construtora.webp": {
+      "target": "v82-1222/img/capas/raio-x-da-construtora.webp",
+      "source": {
+        "kind": "central-cover",
+        "member": "materiais-gratuitos.html",
+        "key": "../img/capas/raio-x-da-construtora.webp"
+      },
+      "sha256": "de7f846ea58b0b061caff3f953c59fd4d4cea3c150eaeb8acf95d2313a7ea3d9",
+      "bytes": 53558,
+      "change": "embedded"
+    },
+    "img/capas/relatorio-fotografico.webp": {
+      "target": "v82-1222/img/capas/relatorio-fotografico.webp",
+      "source": {
+        "kind": "central-cover",
+        "member": "materiais-gratuitos.html",
+        "key": "../img/capas/relatorio-fotografico.webp"
+      },
+      "sha256": "cc8a9587acb8cd9d2d9aebca871d3f9be72642cc1d7acabf0e327d285fdb8810",
+      "bytes": 70126,
+      "change": "embedded"
+    },
+    "img/capas/simulador-desconto-licitacao.webp": {
+      "target": "v82-1222/img/capas/simulador-desconto-licitacao.webp",
+      "source": {
+        "kind": "central-cover",
+        "member": "materiais-gratuitos.html",
+        "key": "../img/capas/simulador-desconto-licitacao.webp"
+      },
+      "sha256": "d09cd2cb8e50df6f97c32d43571847274b4e42b03c5a25dee58befbd854cf78f",
+      "bytes": 50800,
+      "change": "embedded"
+    },
+    "img/capas/simulador-fluxo-de-caixa.webp": {
+      "target": "v82-1222/img/capas/simulador-fluxo-de-caixa.webp",
+      "source": {
+        "kind": "central-cover",
+        "member": "materiais-gratuitos.html",
+        "key": "../img/capas/simulador-fluxo-de-caixa.webp"
+      },
+      "sha256": "cfbc9089d906817a6ab44a772577feb25c6bfea33c534f8ea3a80ab7abc9a394",
+      "bytes": 43896,
+      "change": "embedded"
+    },
+    "img/capas/varias-obras.webp": {
+      "target": "v82-1222/img/capas/varias-obras.webp",
+      "source": {
+        "kind": "central-cover",
+        "member": "materiais-gratuitos.html",
+        "key": "../img/capas/varias-obras.webp"
+      },
+      "sha256": "a3dd9e960c6e1800392710b8dcf9be6f099e25c4fb1ded2ca4e2f6c0059bdcc2",
+      "bytes": 70706,
+      "change": "embedded"
+    },
+    "img/capas/vencimento-certidoes.webp": {
+      "target": "v82-1222/img/capas/vencimento-certidoes.webp",
+      "source": {
+        "kind": "central-cover",
+        "member": "materiais-gratuitos.html",
+        "key": "../img/capas/vencimento-certidoes.webp"
+      },
+      "sha256": "b483171e5b87d145cf3937c15e2b9d1777b1dac74350d004ca55605f222a50ab",
+      "bytes": 49714,
+      "change": "embedded"
+    },
+    "img/podcast/budget.webp": {
+      "target": "v82-1222/img/podcast/budget.webp",
+      "source": {
+        "kind": "podcast-cover",
+        "member": "podcast.html",
+        "key": "budget"
+      },
+      "sha256": "19721c73c5b7299bf113b9c6d31435d935af8bc2575394084fd3dae4d0266365",
+      "bytes": 144412,
+      "change": "embedded"
+    },
+    "img/podcast/buy.webp": {
+      "target": "v82-1222/img/podcast/buy.webp",
+      "source": {
+        "kind": "podcast-cover",
+        "member": "podcast.html",
+        "key": "buy"
+      },
+      "sha256": "0cd186b78a9b72ae1819655b51fa86db994031bc85dc4494c1190761d1324d1a",
+      "bytes": 142752,
+      "change": "embedded"
+    },
+    "img/podcast/docs.webp": {
+      "target": "v82-1222/img/podcast/docs.webp",
+      "source": {
+        "kind": "podcast-cover",
+        "member": "podcast.html",
+        "key": "docs"
+      },
+      "sha256": "2433aee67d2fcf15563897e55620b7ea164c4e78736b124d867f07b3db4c47cf",
+      "bytes": 149128,
+      "change": "embedded"
+    },
+    "img/podcast/fin.webp": {
+      "target": "v82-1222/img/podcast/fin.webp",
+      "source": {
+        "kind": "podcast-cover",
+        "member": "podcast.html",
+        "key": "fin"
+      },
+      "sha256": "78035b3e5a542413bf0abf8ee1e8076d8ffb210032bbccd8cdf0539c01c3dc64",
+      "bytes": 142784,
+      "change": "embedded"
+    },
+    "img/podcast/finale.webp": {
+      "target": "v82-1222/img/podcast/finale.webp",
+      "source": {
+        "kind": "podcast-cover",
+        "member": "podcast.html",
+        "key": "finale"
+      },
+      "sha256": "d7bde4c6b8406972965b43c45fa8f727db58bce856b106dea4dd21ff5992b666",
+      "bytes": 157492,
+      "change": "embedded"
+    },
+    "img/podcast/measure.webp": {
+      "target": "v82-1222/img/podcast/measure.webp",
+      "source": {
+        "kind": "podcast-cover",
+        "member": "podcast.html",
+        "key": "measure"
+      },
+      "sha256": "81abf35f081126933acd59aa73d5566098fc5b86e55e6f19bd91bec3e50ddfb2",
+      "bytes": 155522,
+      "change": "embedded"
+    },
+    "img/podcast/planning.webp": {
+      "target": "v82-1222/img/podcast/planning.webp",
+      "source": {
+        "kind": "podcast-cover",
+        "member": "podcast.html",
+        "key": "planning"
+      },
+      "sha256": "5d9ffa31babb8a222c3ba9bd12219f860fc582723ab71bad2b79d86a1ecb1529",
+      "bytes": 145350,
+      "change": "embedded"
+    },
+    "img/podcast/rdo.webp": {
+      "target": "v82-1222/img/podcast/rdo.webp",
+      "source": {
+        "kind": "podcast-cover",
+        "member": "podcast.html",
+        "key": "rdo"
+      },
+      "sha256": "a902c8cc5a1bd672e023d50393b0de26fc7e25292a8fd6b6b9122d49c845b6c9",
+      "bytes": 147508,
+      "change": "embedded"
+    },
+    "img/podcast/tech.webp": {
+      "target": "v82-1222/img/podcast/tech.webp",
+      "source": {
+        "kind": "podcast-cover",
+        "member": "podcast.html",
+        "key": "tech"
+      },
+      "sha256": "bfb0dbc507b362b50109600485ba716c433f5260b11b2ae69e737dc8e7461f8a",
+      "bytes": 155160,
+      "change": "embedded"
+    },
+    "img/podcast/works.webp": {
+      "target": "v82-1222/img/podcast/works.webp",
+      "source": {
+        "kind": "podcast-cover",
+        "member": "podcast.html",
+        "key": "works"
+      },
+      "sha256": "83ca2f327c04cf9a0e10dabeb2cbdbaf3b7f6331cd6be7c30279eee585607ded",
+      "bytes": 147262,
+      "change": "embedded"
+    }
+  }
+}

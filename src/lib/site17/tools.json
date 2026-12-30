@@ -1,0 +1,1873 @@
+{
+  "raio-x-da-construtora": {
+    "questions": [
+      {
+        "area": "fin",
+        "label": "1. Vocês sabem hoje quanto vai entrar e sair de dinheiro nas próximas semanas?",
+        "options": [
+          {
+            "value": "0",
+            "label": "Não fazemos"
+          },
+          {
+            "value": "1",
+            "label": "De forma informal"
+          },
+          {
+            "value": "2",
+            "label": "Em parte"
+          },
+          {
+            "value": "3",
+            "label": "Sempre, de forma organizada"
+          }
+        ]
+      },
+      {
+        "area": "fin",
+        "label": "2. As contas da empresa são separadas das contas pessoais dos sócios?",
+        "options": [
+          {
+            "value": "0",
+            "label": "Não fazemos"
+          },
+          {
+            "value": "1",
+            "label": "De forma informal"
+          },
+          {
+            "value": "2",
+            "label": "Em parte"
+          },
+          {
+            "value": "3",
+            "label": "Sempre, de forma organizada"
+          }
+        ]
+      },
+      {
+        "area": "obr",
+        "label": "3. Todas as obras ficam numa lista única com estágio, responsável e próxima ação?",
+        "options": [
+          {
+            "value": "0",
+            "label": "Não fazemos"
+          },
+          {
+            "value": "1",
+            "label": "De forma informal"
+          },
+          {
+            "value": "2",
+            "label": "Em parte"
+          },
+          {
+            "value": "3",
+            "label": "Sempre, de forma organizada"
+          }
+        ]
+      },
+      {
+        "area": "obr",
+        "label": "4. O diário de obra é feito todo dia, com serviços, quantidades e fotos?",
+        "options": [
+          {
+            "value": "0",
+            "label": "Não fazemos"
+          },
+          {
+            "value": "1",
+            "label": "De forma informal"
+          },
+          {
+            "value": "2",
+            "label": "Em parte"
+          },
+          {
+            "value": "3",
+            "label": "Sempre, de forma organizada"
+          }
+        ]
+      },
+      {
+        "area": "orc",
+        "label": "5. Os orçamentos têm memória de cálculo e composição de custo para cada serviço?",
+        "options": [
+          {
+            "value": "0",
+            "label": "Não fazemos"
+          },
+          {
+            "value": "1",
+            "label": "De forma informal"
+          },
+          {
+            "value": "2",
+            "label": "Em parte"
+          },
+          {
+            "value": "3",
+            "label": "Sempre, de forma organizada"
+          }
+        ]
+      },
+      {
+        "area": "orc",
+        "label": "6. Vocês comparam o orçado com o realizado durante a obra?",
+        "options": [
+          {
+            "value": "0",
+            "label": "Não fazemos"
+          },
+          {
+            "value": "1",
+            "label": "De forma informal"
+          },
+          {
+            "value": "2",
+            "label": "Em parte"
+          },
+          {
+            "value": "3",
+            "label": "Sempre, de forma organizada"
+          }
+        ]
+      },
+      {
+        "area": "com",
+        "label": "7. Toda compra relevante passa por cotação com mais de um fornecedor?",
+        "options": [
+          {
+            "value": "0",
+            "label": "Não fazemos"
+          },
+          {
+            "value": "1",
+            "label": "De forma informal"
+          },
+          {
+            "value": "2",
+            "label": "Em parte"
+          },
+          {
+            "value": "3",
+            "label": "Sempre, de forma organizada"
+          }
+        ]
+      },
+      {
+        "area": "com",
+        "label": "8. Existe aprovação antes de a compra ser feita?",
+        "options": [
+          {
+            "value": "0",
+            "label": "Não fazemos"
+          },
+          {
+            "value": "1",
+            "label": "De forma informal"
+          },
+          {
+            "value": "2",
+            "label": "Em parte"
+          },
+          {
+            "value": "3",
+            "label": "Sempre, de forma organizada"
+          }
+        ]
+      },
+      {
+        "area": "equ",
+        "label": "9. Vocês sabem quantas horas cada equipe gasta em cada obra?",
+        "options": [
+          {
+            "value": "0",
+            "label": "Não fazemos"
+          },
+          {
+            "value": "1",
+            "label": "De forma informal"
+          },
+          {
+            "value": "2",
+            "label": "Em parte"
+          },
+          {
+            "value": "3",
+            "label": "Sempre, de forma organizada"
+          }
+        ]
+      },
+      {
+        "area": "equ",
+        "label": "10. Cada pessoa sabe o que fazer na semana, com prazo e responsável?",
+        "options": [
+          {
+            "value": "0",
+            "label": "Não fazemos"
+          },
+          {
+            "value": "1",
+            "label": "De forma informal"
+          },
+          {
+            "value": "2",
+            "label": "Em parte"
+          },
+          {
+            "value": "3",
+            "label": "Sempre, de forma organizada"
+          }
+        ]
+      },
+      {
+        "area": "doc",
+        "label": "11. Contratos, projetos e documentos da obra ficam num lugar único que todos encontram?",
+        "options": [
+          {
+            "value": "0",
+            "label": "Não fazemos"
+          },
+          {
+            "value": "1",
+            "label": "De forma informal"
+          },
+          {
+            "value": "2",
+            "label": "Em parte"
+          },
+          {
+            "value": "3",
+            "label": "Sempre, de forma organizada"
+          }
+        ]
+      },
+      {
+        "area": "doc",
+        "label": "12. Certidões e documentos da empresa têm controle de validade?",
+        "options": [
+          {
+            "value": "0",
+            "label": "Não fazemos"
+          },
+          {
+            "value": "1",
+            "label": "De forma informal"
+          },
+          {
+            "value": "2",
+            "label": "Em parte"
+          },
+          {
+            "value": "3",
+            "label": "Sempre, de forma organizada"
+          }
+        ]
+      },
+      {
+        "area": "lic",
+        "label": "13. Vocês acompanham as licitações disputadas, com resultado e motivo de perda?",
+        "options": [
+          {
+            "value": "0",
+            "label": "Não fazemos"
+          },
+          {
+            "value": "1",
+            "label": "De forma informal"
+          },
+          {
+            "value": "2",
+            "label": "Em parte"
+          },
+          {
+            "value": "3",
+            "label": "Sempre, de forma organizada"
+          },
+          {
+            "value": "na",
+            "label": "Não se aplica"
+          }
+        ]
+      },
+      {
+        "area": "lic",
+        "label": "14. A documentação de habilitação está sempre pronta para a próxima sessão?",
+        "options": [
+          {
+            "value": "0",
+            "label": "Não fazemos"
+          },
+          {
+            "value": "1",
+            "label": "De forma informal"
+          },
+          {
+            "value": "2",
+            "label": "Em parte"
+          },
+          {
+            "value": "3",
+            "label": "Sempre, de forma organizada"
+          },
+          {
+            "value": "na",
+            "label": "Não se aplica"
+          }
+        ]
+      },
+      {
+        "area": "med",
+        "label": "15. Cada medição tem memória de cálculo e fotos antes de ir para o cliente?",
+        "options": [
+          {
+            "value": "0",
+            "label": "Não fazemos"
+          },
+          {
+            "value": "1",
+            "label": "De forma informal"
+          },
+          {
+            "value": "2",
+            "label": "Em parte"
+          },
+          {
+            "value": "3",
+            "label": "Sempre, de forma organizada"
+          }
+        ]
+      },
+      {
+        "area": "med",
+        "label": "16. Vocês acompanham o valor medido que ainda não foi faturado ou recebido?",
+        "options": [
+          {
+            "value": "0",
+            "label": "Não fazemos"
+          },
+          {
+            "value": "1",
+            "label": "De forma informal"
+          },
+          {
+            "value": "2",
+            "label": "Em parte"
+          },
+          {
+            "value": "3",
+            "label": "Sempre, de forma organizada"
+          }
+        ]
+      },
+      {
+        "area": "aut",
+        "label": "17. Aprovações de compra e pagamento acontecem num sistema, e não por mensagem ou papel?",
+        "options": [
+          {
+            "value": "0",
+            "label": "Não fazemos"
+          },
+          {
+            "value": "1",
+            "label": "De forma informal"
+          },
+          {
+            "value": "2",
+            "label": "Em parte"
+          },
+          {
+            "value": "3",
+            "label": "Sempre, de forma organizada"
+          }
+        ]
+      },
+      {
+        "area": "aut",
+        "label": "18. Os dados de obra, compras e financeiro estão no mesmo sistema, sem redigitar?",
+        "options": [
+          {
+            "value": "0",
+            "label": "Não fazemos"
+          },
+          {
+            "value": "1",
+            "label": "De forma informal"
+          },
+          {
+            "value": "2",
+            "label": "Em parte"
+          },
+          {
+            "value": "3",
+            "label": "Sempre, de forma organizada"
+          }
+        ]
+      },
+      {
+        "area": "ia",
+        "label": "19. Vocês usam ferramentas de inteligência artificial em alguma tarefa da empresa?",
+        "options": [
+          {
+            "value": "0",
+            "label": "Não fazemos"
+          },
+          {
+            "value": "1",
+            "label": "De forma informal"
+          },
+          {
+            "value": "2",
+            "label": "Em parte"
+          },
+          {
+            "value": "3",
+            "label": "Sempre, de forma organizada"
+          }
+        ]
+      },
+      {
+        "area": "ia",
+        "label": "20. Existe alguém responsável por testar novas ferramentas e treinar a equipe?",
+        "options": [
+          {
+            "value": "0",
+            "label": "Não fazemos"
+          },
+          {
+            "value": "1",
+            "label": "De forma informal"
+          },
+          {
+            "value": "2",
+            "label": "Em parte"
+          },
+          {
+            "value": "3",
+            "label": "Sempre, de forma organizada"
+          }
+        ]
+      }
+    ],
+    "areas": [
+      {
+        "id": "fin",
+        "name": "Controle financeiro",
+        "recommendation": "Comece por uma previsão de caixa semanal e separe de vez as contas da empresa das contas dos sócios. Sem isso, nenhuma outra decisão financeira é confiável.",
+        "materials": [
+          "fluxo-de-caixa-construtora",
+          "diagnostico-financeiro"
+        ]
+      },
+      {
+        "id": "obr",
+        "name": "Gestão de obras",
+        "recommendation": "Monte uma lista única de obras com estágio, dono e próxima ação, e faça o diário de obra todo dia. É a base para medir, cobrar e saber onde está cada obra.",
+        "materials": [
+          "varias-obras",
+          "checklist-rdo"
+        ]
+      },
+      {
+        "id": "orc",
+        "name": "Orçamentos",
+        "recommendation": "Documente quantidades e composições e compare o orçado com o realizado a cada mês. É assim que o próximo orçamento sai mais preciso.",
+        "materials": [
+          "orcamento-de-obra",
+          "orcado-x-realizado"
+        ]
+      },
+      {
+        "id": "com",
+        "name": "Compras",
+        "recommendation": "Exija cotação com pelo menos três fornecedores nas compras relevantes e uma aprovação antes de comprar. O ganho aparece já no primeiro mês.",
+        "materials": [
+          "comparativo-cotacoes",
+          "calculadora-curva-abc"
+        ]
+      },
+      {
+        "id": "equ",
+        "name": "Gestão de equipes",
+        "recommendation": "Planeje a semana por equipe e aponte as horas por obra. Sem esse dado, o custo de mão de obra fica invisível.",
+        "materials": [
+          "planejamento-semanal",
+          "calculadora-produtividade"
+        ]
+      },
+      {
+        "id": "doc",
+        "name": "Documentação",
+        "recommendation": "Centralize os documentos de cada obra num lugar só e controle a validade das certidões. Documento perdido ou vencido custa contrato.",
+        "materials": [
+          "vencimento-certidoes",
+          "relatorio-fotografico"
+        ]
+      },
+      {
+        "id": "lic",
+        "name": "Licitações",
+        "recommendation": "Registre cada licitação disputada com resultado e motivo de perda, e mantenha a pasta de habilitação sempre em dia.",
+        "materials": [
+          "controle-licitacoes",
+          "habilitacao-licitacao"
+        ]
+      },
+      {
+        "id": "med",
+        "name": "Medições e faturamento",
+        "recommendation": "Monte cada medição com memória e fotos e acompanhe toda semana o que está medido e ainda não virou dinheiro.",
+        "materials": [
+          "medicao-de-obra",
+          "medicoes-faturamento"
+        ]
+      },
+      {
+        "id": "aut",
+        "name": "Automação",
+        "recommendation": "Leve aprovações e lançamentos para um sistema só. Cada redigitação é tempo perdido e uma chance de erro.",
+        "materials": [
+          "raio-x-da-construtora"
+        ]
+      },
+      {
+        "id": "ia",
+        "name": "Inteligência artificial",
+        "recommendation": "Escolha uma tarefa repetitiva (conferir notas, resumir e-mails, montar relatórios) e teste uma ferramenta de IA com um responsável definido.",
+        "materials": []
+      }
+    ]
+  },
+  "diagnostico-financeiro": {
+    "questions": [
+      {
+        "area": "cx",
+        "label": "1. Existe uma previsão de caixa atualizada para as próximas semanas?",
+        "options": [
+          {
+            "value": "0",
+            "label": "Não fazemos"
+          },
+          {
+            "value": "1",
+            "label": "De forma informal"
+          },
+          {
+            "value": "2",
+            "label": "Em parte"
+          },
+          {
+            "value": "3",
+            "label": "Sempre, de forma organizada"
+          }
+        ]
+      },
+      {
+        "area": "cx",
+        "label": "2. Vocês definiram um caixa mínimo e sabem quando ele está em risco?",
+        "options": [
+          {
+            "value": "0",
+            "label": "Não fazemos"
+          },
+          {
+            "value": "1",
+            "label": "De forma informal"
+          },
+          {
+            "value": "2",
+            "label": "Em parte"
+          },
+          {
+            "value": "3",
+            "label": "Sempre, de forma organizada"
+          }
+        ]
+      },
+      {
+        "area": "cu",
+        "label": "3. Toda despesa é lançada com a obra a que pertence?",
+        "options": [
+          {
+            "value": "0",
+            "label": "Não fazemos"
+          },
+          {
+            "value": "1",
+            "label": "De forma informal"
+          },
+          {
+            "value": "2",
+            "label": "Em parte"
+          },
+          {
+            "value": "3",
+            "label": "Sempre, de forma organizada"
+          }
+        ]
+      },
+      {
+        "area": "cu",
+        "label": "4. Vocês sabem quanto cada obra já custou até hoje?",
+        "options": [
+          {
+            "value": "0",
+            "label": "Não fazemos"
+          },
+          {
+            "value": "1",
+            "label": "De forma informal"
+          },
+          {
+            "value": "2",
+            "label": "Em parte"
+          },
+          {
+            "value": "3",
+            "label": "Sempre, de forma organizada"
+          }
+        ]
+      },
+      {
+        "area": "me",
+        "label": "5. O valor medido e ainda não faturado é acompanhado toda semana?",
+        "options": [
+          {
+            "value": "0",
+            "label": "Não fazemos"
+          },
+          {
+            "value": "1",
+            "label": "De forma informal"
+          },
+          {
+            "value": "2",
+            "label": "Em parte"
+          },
+          {
+            "value": "3",
+            "label": "Sempre, de forma organizada"
+          }
+        ]
+      },
+      {
+        "area": "me",
+        "label": "6. Vocês sabem quanto têm a receber e de quem, com data?",
+        "options": [
+          {
+            "value": "0",
+            "label": "Não fazemos"
+          },
+          {
+            "value": "1",
+            "label": "De forma informal"
+          },
+          {
+            "value": "2",
+            "label": "Em parte"
+          },
+          {
+            "value": "3",
+            "label": "Sempre, de forma organizada"
+          }
+        ]
+      },
+      {
+        "area": "pg",
+        "label": "7. Os pagamentos são programados com antecedência, e não decididos no dia?",
+        "options": [
+          {
+            "value": "0",
+            "label": "Não fazemos"
+          },
+          {
+            "value": "1",
+            "label": "De forma informal"
+          },
+          {
+            "value": "2",
+            "label": "Em parte"
+          },
+          {
+            "value": "3",
+            "label": "Sempre, de forma organizada"
+          }
+        ]
+      },
+      {
+        "area": "pg",
+        "label": "8. Existe aprovação antes de cada pagamento?",
+        "options": [
+          {
+            "value": "0",
+            "label": "Não fazemos"
+          },
+          {
+            "value": "1",
+            "label": "De forma informal"
+          },
+          {
+            "value": "2",
+            "label": "Em parte"
+          },
+          {
+            "value": "3",
+            "label": "Sempre, de forma organizada"
+          }
+        ]
+      },
+      {
+        "area": "re",
+        "label": "9. Vocês calculam o resultado de cada obra (receita menos custos e rateio do escritório)?",
+        "options": [
+          {
+            "value": "0",
+            "label": "Não fazemos"
+          },
+          {
+            "value": "1",
+            "label": "De forma informal"
+          },
+          {
+            "value": "2",
+            "label": "Em parte"
+          },
+          {
+            "value": "3",
+            "label": "Sempre, de forma organizada"
+          }
+        ]
+      },
+      {
+        "area": "re",
+        "label": "10. O resultado das obras anteriores é usado para formar o preço das próximas?",
+        "options": [
+          {
+            "value": "0",
+            "label": "Não fazemos"
+          },
+          {
+            "value": "1",
+            "label": "De forma informal"
+          },
+          {
+            "value": "2",
+            "label": "Em parte"
+          },
+          {
+            "value": "3",
+            "label": "Sempre, de forma organizada"
+          }
+        ]
+      },
+      {
+        "area": "se",
+        "label": "11. As contas da empresa são separadas das contas pessoais dos sócios?",
+        "options": [
+          {
+            "value": "0",
+            "label": "Não fazemos"
+          },
+          {
+            "value": "1",
+            "label": "De forma informal"
+          },
+          {
+            "value": "2",
+            "label": "Em parte"
+          },
+          {
+            "value": "3",
+            "label": "Sempre, de forma organizada"
+          }
+        ]
+      },
+      {
+        "area": "se",
+        "label": "12. A conciliação bancária é feita pelo menos uma vez por semana?",
+        "options": [
+          {
+            "value": "0",
+            "label": "Não fazemos"
+          },
+          {
+            "value": "1",
+            "label": "De forma informal"
+          },
+          {
+            "value": "2",
+            "label": "Em parte"
+          },
+          {
+            "value": "3",
+            "label": "Sempre, de forma organizada"
+          }
+        ]
+      }
+    ],
+    "areas": [
+      {
+        "id": "cx",
+        "name": "Previsão de caixa",
+        "recommendation": "Mantenha uma previsão de caixa semanal e defina um caixa mínimo. Quando o saldo previsto se aproximar dele, antecipe cobranças ou renegocie pagamentos.",
+        "materials": [
+          "fluxo-de-caixa-construtora",
+          "simulador-fluxo-de-caixa"
+        ]
+      },
+      {
+        "id": "cu",
+        "name": "Custo por obra",
+        "recommendation": "Faça toda despesa nascer com a obra informada. Despesa sem obra deixa a obra parecendo mais lucrativa do que é.",
+        "materials": [
+          "orcado-x-realizado"
+        ]
+      },
+      {
+        "id": "me",
+        "name": "Medições e recebimentos",
+        "recommendation": "Acompanhe semanalmente o que foi medido e não faturado e o que foi faturado e não recebido. É o dinheiro que a obra já ganhou e ainda não entrou.",
+        "materials": [
+          "medicoes-faturamento"
+        ]
+      },
+      {
+        "id": "pg",
+        "name": "Contas a pagar",
+        "recommendation": "Programe os pagamentos da semana com antecedência e exija aprovação antes de pagar. Isso evita pagamento em dobro e surpresas no caixa.",
+        "materials": [
+          "empreiteiros-pagamentos"
+        ]
+      },
+      {
+        "id": "re",
+        "name": "Resultado por obra",
+        "recommendation": "Calcule o resultado de cada obra com o rateio do escritório e use esse histórico na formação de preço.",
+        "materials": [
+          "dre-da-obra",
+          "calculadora-margem"
+        ]
+      },
+      {
+        "id": "se",
+        "name": "Organização das contas",
+        "recommendation": "Separe as contas da empresa das contas dos sócios e concilie o banco toda semana. Sem isso, os relatórios não fecham com a realidade.",
+        "materials": [
+          "diagnostico-financeiro"
+        ]
+      }
+    ]
+  },
+  "calculadora-bdi": {
+    "fields": [
+      {
+        "name": "custo",
+        "label": "Custo direto da obra (R$)",
+        "kind": "number",
+        "value": "100.000,00",
+        "options": []
+      },
+      {
+        "name": "ac",
+        "label": "Administração central (AC) (%)",
+        "kind": "number",
+        "value": "4,00",
+        "options": []
+      },
+      {
+        "name": "s",
+        "label": "Seguros (S) (%)",
+        "kind": "number",
+        "value": "0,40",
+        "options": []
+      },
+      {
+        "name": "g",
+        "label": "Garantias (G) (%)",
+        "kind": "number",
+        "value": "0,40",
+        "options": []
+      },
+      {
+        "name": "r",
+        "label": "Riscos (R) (%)",
+        "kind": "number",
+        "value": "1,20",
+        "options": []
+      },
+      {
+        "name": "df",
+        "label": "Despesas financeiras (DF) (%)",
+        "kind": "number",
+        "value": "1,20",
+        "options": []
+      },
+      {
+        "name": "l",
+        "label": "Lucro (L) (%)",
+        "kind": "number",
+        "value": "7,00",
+        "options": []
+      },
+      {
+        "name": "pis",
+        "label": "PIS (%)",
+        "kind": "number",
+        "value": "0,65",
+        "options": []
+      },
+      {
+        "name": "cofins",
+        "label": "COFINS (%)",
+        "kind": "number",
+        "value": "3,00",
+        "options": []
+      },
+      {
+        "name": "iss",
+        "label": "ISS (%)",
+        "kind": "number",
+        "value": "2,00",
+        "options": []
+      },
+      {
+        "name": "cprb",
+        "label": "CPRB (se houver) (%)",
+        "kind": "number",
+        "value": "0,00",
+        "options": []
+      }
+    ]
+  },
+  "calculadora-margem": {
+    "fields": [
+      {
+        "name": "valor",
+        "label": "Valor do contrato (R$)",
+        "kind": "number",
+        "value": "400.000,00",
+        "options": []
+      },
+      {
+        "name": "imp",
+        "label": "Impostos sobre a receita (%)",
+        "kind": "number",
+        "value": "10,00",
+        "options": []
+      },
+      {
+        "name": "mat",
+        "label": "Material (R$)",
+        "kind": "number",
+        "value": "120.000,00",
+        "options": []
+      },
+      {
+        "name": "mo",
+        "label": "Mão de obra própria (R$)",
+        "kind": "number",
+        "value": "90.000,00",
+        "options": []
+      },
+      {
+        "name": "emp",
+        "label": "Empreiteiros e terceiros (R$)",
+        "kind": "number",
+        "value": "60.000,00",
+        "options": []
+      },
+      {
+        "name": "eq",
+        "label": "Equipamentos (R$)",
+        "kind": "number",
+        "value": "10.000,00",
+        "options": []
+      },
+      {
+        "name": "adm",
+        "label": "Administração local (R$)",
+        "kind": "number",
+        "value": "10.000,00",
+        "options": []
+      },
+      {
+        "name": "out",
+        "label": "Outros (R$)",
+        "kind": "number",
+        "value": "0,00",
+        "options": []
+      },
+      {
+        "name": "rat",
+        "label": "Rateio do escritório (% da receita) (%)",
+        "kind": "number",
+        "value": "9,00",
+        "options": []
+      }
+    ]
+  },
+  "calculadora-mao-de-obra": {
+    "fields": [
+      {
+        "name": "eq_0_0",
+        "label": "Função, linha 1",
+        "kind": "text",
+        "value": "Pedreiro",
+        "options": []
+      },
+      {
+        "name": "eq_0_1",
+        "label": "Pessoas, linha 1",
+        "kind": "number",
+        "value": "4",
+        "options": []
+      },
+      {
+        "name": "eq_0_2",
+        "label": "Salário mensal (R$), linha 1",
+        "kind": "number",
+        "value": "2.800,00",
+        "options": []
+      },
+      {
+        "name": "eq_0_3",
+        "label": "Encargos (%), linha 1",
+        "kind": "number",
+        "value": "70",
+        "options": []
+      },
+      {
+        "name": "eq_0_4",
+        "label": "Benefícios por pessoa (R$/mês), linha 1",
+        "kind": "number",
+        "value": "650,00",
+        "options": []
+      },
+      {
+        "name": "eq_0_5",
+        "label": "Horas produtivas/mês, linha 1",
+        "kind": "number",
+        "value": "160",
+        "options": []
+      },
+      {
+        "name": "eq_1_0",
+        "label": "Função, linha 2",
+        "kind": "text",
+        "value": "Servente",
+        "options": []
+      },
+      {
+        "name": "eq_1_1",
+        "label": "Pessoas, linha 2",
+        "kind": "number",
+        "value": "4",
+        "options": []
+      },
+      {
+        "name": "eq_1_2",
+        "label": "Salário mensal (R$), linha 2",
+        "kind": "number",
+        "value": "2.000,00",
+        "options": []
+      },
+      {
+        "name": "eq_1_3",
+        "label": "Encargos (%), linha 2",
+        "kind": "number",
+        "value": "70",
+        "options": []
+      },
+      {
+        "name": "eq_1_4",
+        "label": "Benefícios por pessoa (R$/mês), linha 2",
+        "kind": "number",
+        "value": "650,00",
+        "options": []
+      },
+      {
+        "name": "eq_1_5",
+        "label": "Horas produtivas/mês, linha 2",
+        "kind": "number",
+        "value": "160",
+        "options": []
+      },
+      {
+        "name": "eq_2_0",
+        "label": "Função, linha 3",
+        "kind": "text",
+        "value": "Eletricista",
+        "options": []
+      },
+      {
+        "name": "eq_2_1",
+        "label": "Pessoas, linha 3",
+        "kind": "number",
+        "value": "1",
+        "options": []
+      },
+      {
+        "name": "eq_2_2",
+        "label": "Salário mensal (R$), linha 3",
+        "kind": "number",
+        "value": "3.200,00",
+        "options": []
+      },
+      {
+        "name": "eq_2_3",
+        "label": "Encargos (%), linha 3",
+        "kind": "number",
+        "value": "70",
+        "options": []
+      },
+      {
+        "name": "eq_2_4",
+        "label": "Benefícios por pessoa (R$/mês), linha 3",
+        "kind": "number",
+        "value": "650,00",
+        "options": []
+      },
+      {
+        "name": "eq_2_5",
+        "label": "Horas produtivas/mês, linha 3",
+        "kind": "number",
+        "value": "160",
+        "options": []
+      },
+      {
+        "name": "eq_3_0",
+        "label": "Função, linha 4",
+        "kind": "text",
+        "value": "Mestre de obras",
+        "options": []
+      },
+      {
+        "name": "eq_3_1",
+        "label": "Pessoas, linha 4",
+        "kind": "number",
+        "value": "1",
+        "options": []
+      },
+      {
+        "name": "eq_3_2",
+        "label": "Salário mensal (R$), linha 4",
+        "kind": "number",
+        "value": "5.000,00",
+        "options": []
+      },
+      {
+        "name": "eq_3_3",
+        "label": "Encargos (%), linha 4",
+        "kind": "number",
+        "value": "70",
+        "options": []
+      },
+      {
+        "name": "eq_3_4",
+        "label": "Benefícios por pessoa (R$/mês), linha 4",
+        "kind": "number",
+        "value": "650,00",
+        "options": []
+      },
+      {
+        "name": "eq_3_5",
+        "label": "Horas produtivas/mês, linha 4",
+        "kind": "number",
+        "value": "160",
+        "options": []
+      },
+      {
+        "name": "eq_4_0",
+        "label": "Função, linha 5",
+        "kind": "text",
+        "value": "",
+        "options": []
+      },
+      {
+        "name": "eq_4_1",
+        "label": "Pessoas, linha 5",
+        "kind": "number",
+        "value": "",
+        "options": []
+      },
+      {
+        "name": "eq_4_2",
+        "label": "Salário mensal (R$), linha 5",
+        "kind": "number",
+        "value": "",
+        "options": []
+      },
+      {
+        "name": "eq_4_3",
+        "label": "Encargos (%), linha 5",
+        "kind": "number",
+        "value": "",
+        "options": []
+      },
+      {
+        "name": "eq_4_4",
+        "label": "Benefícios por pessoa (R$/mês), linha 5",
+        "kind": "number",
+        "value": "",
+        "options": []
+      },
+      {
+        "name": "eq_4_5",
+        "label": "Horas produtivas/mês, linha 5",
+        "kind": "number",
+        "value": "",
+        "options": []
+      },
+      {
+        "name": "eq_5_0",
+        "label": "Função, linha 6",
+        "kind": "text",
+        "value": "",
+        "options": []
+      },
+      {
+        "name": "eq_5_1",
+        "label": "Pessoas, linha 6",
+        "kind": "number",
+        "value": "",
+        "options": []
+      },
+      {
+        "name": "eq_5_2",
+        "label": "Salário mensal (R$), linha 6",
+        "kind": "number",
+        "value": "",
+        "options": []
+      },
+      {
+        "name": "eq_5_3",
+        "label": "Encargos (%), linha 6",
+        "kind": "number",
+        "value": "",
+        "options": []
+      },
+      {
+        "name": "eq_5_4",
+        "label": "Benefícios por pessoa (R$/mês), linha 6",
+        "kind": "number",
+        "value": "",
+        "options": []
+      },
+      {
+        "name": "eq_5_5",
+        "label": "Horas produtivas/mês, linha 6",
+        "kind": "number",
+        "value": "",
+        "options": []
+      },
+      {
+        "name": "eq_6_0",
+        "label": "Função, linha 7",
+        "kind": "text",
+        "value": "",
+        "options": []
+      },
+      {
+        "name": "eq_6_1",
+        "label": "Pessoas, linha 7",
+        "kind": "number",
+        "value": "",
+        "options": []
+      },
+      {
+        "name": "eq_6_2",
+        "label": "Salário mensal (R$), linha 7",
+        "kind": "number",
+        "value": "",
+        "options": []
+      },
+      {
+        "name": "eq_6_3",
+        "label": "Encargos (%), linha 7",
+        "kind": "number",
+        "value": "",
+        "options": []
+      },
+      {
+        "name": "eq_6_4",
+        "label": "Benefícios por pessoa (R$/mês), linha 7",
+        "kind": "number",
+        "value": "",
+        "options": []
+      },
+      {
+        "name": "eq_6_5",
+        "label": "Horas produtivas/mês, linha 7",
+        "kind": "number",
+        "value": "",
+        "options": []
+      }
+    ]
+  },
+  "simulador-fluxo-de-caixa": {
+    "fields": [
+      {
+        "name": "saldo",
+        "label": "Saldo em conta hoje (R$)",
+        "kind": "number",
+        "value": "48.000,00",
+        "options": []
+      },
+      {
+        "name": "min",
+        "label": "Caixa mínimo (R$)",
+        "kind": "number",
+        "value": "30.000,00",
+        "options": []
+      },
+      {
+        "name": "fx_0_0",
+        "label": "Mês, linha 1",
+        "kind": "text",
+        "value": "Mês 1",
+        "options": []
+      },
+      {
+        "name": "fx_0_1",
+        "label": "Entradas previstas (R$), linha 1",
+        "kind": "number",
+        "value": "87.500,00",
+        "options": []
+      },
+      {
+        "name": "fx_0_2",
+        "label": "Saídas previstas (R$), linha 1",
+        "kind": "number",
+        "value": "117.850,00",
+        "options": []
+      },
+      {
+        "name": "fx_1_0",
+        "label": "Mês, linha 2",
+        "kind": "text",
+        "value": "Mês 2",
+        "options": []
+      },
+      {
+        "name": "fx_1_1",
+        "label": "Entradas previstas (R$), linha 2",
+        "kind": "number",
+        "value": "106.000,00",
+        "options": []
+      },
+      {
+        "name": "fx_1_2",
+        "label": "Saídas previstas (R$), linha 2",
+        "kind": "number",
+        "value": "33.600,00",
+        "options": []
+      },
+      {
+        "name": "fx_2_0",
+        "label": "Mês, linha 3",
+        "kind": "text",
+        "value": "Mês 3",
+        "options": []
+      },
+      {
+        "name": "fx_2_1",
+        "label": "Entradas previstas (R$), linha 3",
+        "kind": "number",
+        "value": "60.000,00",
+        "options": []
+      },
+      {
+        "name": "fx_2_2",
+        "label": "Saídas previstas (R$), linha 3",
+        "kind": "number",
+        "value": "72.000,00",
+        "options": []
+      },
+      {
+        "name": "fx_3_0",
+        "label": "Mês, linha 4",
+        "kind": "text",
+        "value": "Mês 4",
+        "options": []
+      },
+      {
+        "name": "fx_3_1",
+        "label": "Entradas previstas (R$), linha 4",
+        "kind": "number",
+        "value": "0,00",
+        "options": []
+      },
+      {
+        "name": "fx_3_2",
+        "label": "Saídas previstas (R$), linha 4",
+        "kind": "number",
+        "value": "64.000,00",
+        "options": []
+      },
+      {
+        "name": "fx_4_0",
+        "label": "Mês, linha 5",
+        "kind": "text",
+        "value": "Mês 5",
+        "options": []
+      },
+      {
+        "name": "fx_4_1",
+        "label": "Entradas previstas (R$), linha 5",
+        "kind": "number",
+        "value": "95.000,00",
+        "options": []
+      },
+      {
+        "name": "fx_4_2",
+        "label": "Saídas previstas (R$), linha 5",
+        "kind": "number",
+        "value": "70.000,00",
+        "options": []
+      },
+      {
+        "name": "fx_5_0",
+        "label": "Mês, linha 6",
+        "kind": "text",
+        "value": "Mês 6",
+        "options": []
+      },
+      {
+        "name": "fx_5_1",
+        "label": "Entradas previstas (R$), linha 6",
+        "kind": "number",
+        "value": "70.000,00",
+        "options": []
+      },
+      {
+        "name": "fx_5_2",
+        "label": "Saídas previstas (R$), linha 6",
+        "kind": "number",
+        "value": "68.000,00",
+        "options": []
+      }
+    ]
+  },
+  "calculadora-produtividade": {
+    "fields": [
+      {
+        "name": "serv",
+        "label": "Serviço",
+        "kind": "text",
+        "value": "Reboco interno",
+        "options": []
+      },
+      {
+        "name": "un",
+        "label": "Unidade",
+        "kind": "text",
+        "value": "m²",
+        "options": []
+      },
+      {
+        "name": "qp",
+        "label": "Quantidade total do serviço",
+        "kind": "number",
+        "value": "1.080",
+        "options": []
+      },
+      {
+        "name": "hp",
+        "label": "Horas planejadas para o total (h)",
+        "kind": "number",
+        "value": "648",
+        "options": []
+      },
+      {
+        "name": "qe",
+        "label": "Quantidade executada",
+        "kind": "number",
+        "value": "260",
+        "options": []
+      },
+      {
+        "name": "he",
+        "label": "Horas gastas (h)",
+        "kind": "number",
+        "value": "182",
+        "options": []
+      },
+      {
+        "name": "ch",
+        "label": "Custo da hora (opcional) (R$)",
+        "kind": "number",
+        "value": "26,00",
+        "options": []
+      }
+    ]
+  },
+  "simulador-desconto-licitacao": {
+    "fields": [
+      {
+        "name": "orc",
+        "label": "Valor orçado pela Administração (R$)",
+        "kind": "number",
+        "value": "1.000.000,00",
+        "options": []
+      },
+      {
+        "name": "custo",
+        "label": "Seu custo total estimado (direto + indireto) (R$)",
+        "kind": "number",
+        "value": "820.000,00",
+        "options": []
+      },
+      {
+        "name": "trib",
+        "label": "Tributos sobre o faturamento (%)",
+        "kind": "number",
+        "value": "6,00",
+        "options": []
+      },
+      {
+        "name": "desc",
+        "label": "Desconto que pretende oferecer (%)",
+        "kind": "number",
+        "value": "10,00",
+        "options": []
+      },
+      {
+        "name": "mmin",
+        "label": "Margem mínima desejada (%)",
+        "kind": "number",
+        "value": "3,00",
+        "options": []
+      },
+      {
+        "name": "eng",
+        "label": "É obra ou serviço de engenharia (limites do art. 59, §§ 4º e 5º, da Lei 14.133/2021)",
+        "kind": "checkbox",
+        "value": "true",
+        "options": []
+      }
+    ]
+  },
+  "calculadora-custos-indiretos": {
+    "fields": [
+      {
+        "name": "dp_0_0",
+        "label": "Despesa, linha 1",
+        "kind": "text",
+        "value": "Aluguel",
+        "options": []
+      },
+      {
+        "name": "dp_0_1",
+        "label": "Valor por mês (R$), linha 1",
+        "kind": "number",
+        "value": "6.500,00",
+        "options": []
+      },
+      {
+        "name": "dp_1_0",
+        "label": "Despesa, linha 2",
+        "kind": "text",
+        "value": "Administrativo e financeiro",
+        "options": []
+      },
+      {
+        "name": "dp_1_1",
+        "label": "Valor por mês (R$), linha 2",
+        "kind": "number",
+        "value": "9.800,00",
+        "options": []
+      },
+      {
+        "name": "dp_2_0",
+        "label": "Despesa, linha 3",
+        "kind": "text",
+        "value": "Contador",
+        "options": []
+      },
+      {
+        "name": "dp_2_1",
+        "label": "Valor por mês (R$), linha 3",
+        "kind": "number",
+        "value": "1.800,00",
+        "options": []
+      },
+      {
+        "name": "dp_3_0",
+        "label": "Despesa, linha 4",
+        "kind": "text",
+        "value": "Sistemas e telefonia",
+        "options": []
+      },
+      {
+        "name": "dp_3_1",
+        "label": "Valor por mês (R$), linha 4",
+        "kind": "number",
+        "value": "1.100,00",
+        "options": []
+      },
+      {
+        "name": "dp_4_0",
+        "label": "Despesa, linha 5",
+        "kind": "text",
+        "value": "Comercial",
+        "options": []
+      },
+      {
+        "name": "dp_4_1",
+        "label": "Valor por mês (R$), linha 5",
+        "kind": "number",
+        "value": "4.800,00",
+        "options": []
+      },
+      {
+        "name": "dp_5_0",
+        "label": "Despesa, linha 6",
+        "kind": "text",
+        "value": "",
+        "options": []
+      },
+      {
+        "name": "dp_5_1",
+        "label": "Valor por mês (R$), linha 6",
+        "kind": "number",
+        "value": "",
+        "options": []
+      },
+      {
+        "name": "dp_6_0",
+        "label": "Despesa, linha 7",
+        "kind": "text",
+        "value": "",
+        "options": []
+      },
+      {
+        "name": "dp_6_1",
+        "label": "Valor por mês (R$), linha 7",
+        "kind": "number",
+        "value": "",
+        "options": []
+      },
+      {
+        "name": "meses",
+        "label": "Número de meses do período (meses)",
+        "kind": "number",
+        "value": "3",
+        "options": []
+      },
+      {
+        "name": "crit",
+        "label": "Critério de rateio",
+        "kind": "select",
+        "value": "rec",
+        "options": [
+          {
+            "value": "rec",
+            "label": "Proporcional à receita"
+          },
+          {
+            "value": "cus",
+            "label": "Proporcional ao custo direto"
+          },
+          {
+            "value": "hor",
+            "label": "Proporcional às horas"
+          }
+        ]
+      },
+      {
+        "name": "ob_0_0",
+        "label": "Obra, linha 1",
+        "kind": "text",
+        "value": "Obra A",
+        "options": []
+      },
+      {
+        "name": "ob_0_1",
+        "label": "Receita (R$), linha 1",
+        "kind": "number",
+        "value": "400.000,00",
+        "options": []
+      },
+      {
+        "name": "ob_0_2",
+        "label": "Custo direto (R$), linha 1",
+        "kind": "number",
+        "value": "290.000,00",
+        "options": []
+      },
+      {
+        "name": "ob_0_3",
+        "label": "Horas do escritório, linha 1",
+        "kind": "number",
+        "value": "300",
+        "options": []
+      },
+      {
+        "name": "ob_1_0",
+        "label": "Obra, linha 2",
+        "kind": "text",
+        "value": "Obra B",
+        "options": []
+      },
+      {
+        "name": "ob_1_1",
+        "label": "Receita (R$), linha 2",
+        "kind": "number",
+        "value": "250.000,00",
+        "options": []
+      },
+      {
+        "name": "ob_1_2",
+        "label": "Custo direto (R$), linha 2",
+        "kind": "number",
+        "value": "200.000,00",
+        "options": []
+      },
+      {
+        "name": "ob_1_3",
+        "label": "Horas do escritório, linha 2",
+        "kind": "number",
+        "value": "260",
+        "options": []
+      },
+      {
+        "name": "ob_2_0",
+        "label": "Obra, linha 3",
+        "kind": "text",
+        "value": "Obra C",
+        "options": []
+      },
+      {
+        "name": "ob_2_1",
+        "label": "Receita (R$), linha 3",
+        "kind": "number",
+        "value": "150.000,00",
+        "options": []
+      },
+      {
+        "name": "ob_2_2",
+        "label": "Custo direto (R$), linha 3",
+        "kind": "number",
+        "value": "96.000,00",
+        "options": []
+      },
+      {
+        "name": "ob_2_3",
+        "label": "Horas do escritório, linha 3",
+        "kind": "number",
+        "value": "140",
+        "options": []
+      },
+      {
+        "name": "ob_3_0",
+        "label": "Obra, linha 4",
+        "kind": "text",
+        "value": "",
+        "options": []
+      },
+      {
+        "name": "ob_3_1",
+        "label": "Receita (R$), linha 4",
+        "kind": "number",
+        "value": "",
+        "options": []
+      },
+      {
+        "name": "ob_3_2",
+        "label": "Custo direto (R$), linha 4",
+        "kind": "number",
+        "value": "",
+        "options": []
+      },
+      {
+        "name": "ob_3_3",
+        "label": "Horas do escritório, linha 4",
+        "kind": "number",
+        "value": "",
+        "options": []
+      },
+      {
+        "name": "ob_4_0",
+        "label": "Obra, linha 5",
+        "kind": "text",
+        "value": "",
+        "options": []
+      },
+      {
+        "name": "ob_4_1",
+        "label": "Receita (R$), linha 5",
+        "kind": "number",
+        "value": "",
+        "options": []
+      },
+      {
+        "name": "ob_4_2",
+        "label": "Custo direto (R$), linha 5",
+        "kind": "number",
+        "value": "",
+        "options": []
+      },
+      {
+        "name": "ob_4_3",
+        "label": "Horas do escritório, linha 5",
+        "kind": "number",
+        "value": "",
+        "options": []
+      },
+      {
+        "name": "ob_5_0",
+        "label": "Obra, linha 6",
+        "kind": "text",
+        "value": "",
+        "options": []
+      },
+      {
+        "name": "ob_5_1",
+        "label": "Receita (R$), linha 6",
+        "kind": "number",
+        "value": "",
+        "options": []
+      },
+      {
+        "name": "ob_5_2",
+        "label": "Custo direto (R$), linha 6",
+        "kind": "number",
+        "value": "",
+        "options": []
+      },
+      {
+        "name": "ob_5_3",
+        "label": "Horas do escritório, linha 6",
+        "kind": "number",
+        "value": "",
+        "options": []
+      }
+    ]
+  },
+  "calculadora-curva-abc": {
+    "fields": [
+      {
+        "name": "lista",
+        "label": "Itens (nome;valor por linha)",
+        "kind": "textarea",
+        "value": "Estrutura de concreto;186000\nAlvenaria de vedação;64000\nInstalações elétricas;52000\nRevestimento cerâmico;48000\nPintura;26000\nEsquadrias;14000\nLimpeza da obra;6000\nPlaca de obra;4000",
+        "options": []
+      },
+      {
+        "name": "ca",
+        "label": "Classe A até (% acumulado) (%)",
+        "kind": "number",
+        "value": "50",
+        "options": []
+      },
+      {
+        "name": "cb",
+        "label": "Classe B até (% acumulado) (%)",
+        "kind": "number",
+        "value": "80",
+        "options": []
+      }
+    ]
+  }
+}

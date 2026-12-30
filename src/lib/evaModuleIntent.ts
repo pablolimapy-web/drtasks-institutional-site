@@ -92,10 +92,11 @@ function matches(text: string, keywords: Keywords) {
 
 /** A module id, or the module named in free text; null when none is named. */
 export function resolveModule(value: unknown): ModuleId | null {
-  const text = normalize(String(value ?? ""));
+  if (typeof value !== "string" || value.length > 4000) return null;
+  const text = normalize(value);
   if (!text) return null;
   if ((MODULE_IDS as readonly string[]).includes(text)) return text as ModuleId;
-  if (LEGACY_IDS[text]) return LEGACY_IDS[text];
+  if (Object.prototype.hasOwnProperty.call(LEGACY_IDS, text)) return LEGACY_IDS[text];
   return MODULE_KEYWORDS.find(([, keywords]) => matches(text, keywords))?.[0] ?? null;
 }
 

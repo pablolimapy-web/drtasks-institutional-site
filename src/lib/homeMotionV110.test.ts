@@ -23,7 +23,7 @@ test("V110 orchestrates viewport motion without replacing module story animation
   assert.match(source, /prefers-reduced-motion: reduce/);
   assert.match(source, /data-home-reveal-state/);
   assert.doesNotMatch(page, /<HomeMotionOrchestrator\s*\/>/);
-  assert.match(page, /<ProductHero\s*\/>/);
+  assert.match(page, /<HomeV82Experience/);
 });
 
 test("V110 assigns semantic motion roles to the static commercial sections", () => {

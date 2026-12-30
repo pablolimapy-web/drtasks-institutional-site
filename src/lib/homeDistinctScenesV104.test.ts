@@ -42,19 +42,13 @@ test("V104 gives every non-FluxOS story a module-specific composition instead of
   assert.match(shellCss, /grid-template-columns:\s*repeat\(12/);
 });
 
-test("V104 adds the approved commercial narrative without adding new narrative-loop animation", () => {
+test("SITE02 replaces the mounted V104 narrative while preserving the older components", () => {
+  assert.match(page, /<HomeV82Content/);
   for (const component of commercialSections) {
-    assert.match(page, new RegExp(`<${component} \\/>`));
+    assert.doesNotMatch(page, new RegExp(`<${component}\\s*\\/>`));
     const source = read(`src/components/home-commercial/${component}.tsx`);
-    // OperationalEfficiencyStory is an intentional autoplaying film (pausable, stops off-screen and on reduced motion).
-    if (component !== "OperationalEfficiencyStory") {
-      assert.doesNotMatch(source, /useNarrativeLoop|setInterval|setTimeout|requestAnimationFrame/);
-    }
+    if (component !== "OperationalEfficiencyStory") assert.doesNotMatch(source, /useNarrativeLoop|setInterval|setTimeout|requestAnimationFrame/);
   }
-  assert.ok(page.indexOf("<CodropsReferenceHome />") < page.indexOf("<OperationalEfficiencyStory />"));
-  assert.ok(page.indexOf("<OperationalProof />") > page.indexOf("<OperationalEfficiencyStory />"));
-  assert.ok(page.indexOf("<CompetitiveDifference />") > page.indexOf("<OperationalProof />"));
-  assert.ok(page.indexOf("<AIPositioning />") > page.indexOf("<CompetitiveDifference />"));
 });
 
 test("V104 keeps the commercial sections visually distinct from the generic title-text-interface pattern", () => {

@@ -26,7 +26,7 @@ export default function FinanceProductPage() {
   return (
     <>
       <Header />
-      <main className={styles.page}>
+      <main id="v82-main" tabIndex={-1} className={styles.page}>
         <section className={styles.hero}>
           <div className={`container ${styles.heroGrid}`}>
             <div className={styles.heroCopy}>

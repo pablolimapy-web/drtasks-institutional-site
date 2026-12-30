@@ -1,0 +1,647 @@
+{
+  "key": "func-help-desk",
+  "path": "/funcionalidades/help-desk",
+  "title": "Help Desk e Central do Cliente para construtoras",
+  "description": "Help desk do Dr. Tasks: o cliente abre o chamado pelo portal, o técnico atende pelo celular e você controla o prazo de cada contrato e a manutenção preventiva.",
+  "night": false,
+  "sections": [
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "fh",
+      "id": null,
+      "html": "<div class=\"wrap\">\n <p class=\"crumb\"><a href=\"/#modulos\">Funcionalidades</a> / Help Desk <span class=\"tg\">Help desk e central do cliente</span></p>\n <div class=\"fh-top\"><div><h1>O seu cliente abre o chamado. Você atende no prazo do contrato.</h1><p class=\"lead\">Help desk com portal do cliente, prazo de cada contrato e manutenção preventiva. Já faz parte do Dr. Tasks, ligado à obra e ao financeiro, sem contratar outra plataforma de chamados.</p><p class=\"fh-pv\">Feito dentro de uma construtora com mais de mil obras executadas.</p></div>\n <div class=\"ctas\"><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a><a class=\"lk\" href=\"/planos\">Ver preço <svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a></div></div>\n <div aria-label=\"Animação: O chamado atendido em cinco passos.\" class=\"dp ph paused\" id=\"ph\">\n  <div class=\"ph-g\"><div class=\"ph-dev\"><div class=\"ph-scr\"><img alt=\"Tela real do aplicativo de campo do técnico no celular\" class=\"on\" decoding=\"async\" height=\"1688\" src=\"/v82/img/cdc-app-hoje.webp\" width=\"780\"><img alt=\"Aplicativo do técnico, passo 2: Receber e chegar\" data-src=\"/v82/img/cdc-app-ch1.webp\" decoding=\"async\" height=\"1688\" width=\"780\"><img alt=\"Aplicativo do técnico, passo 2: Receber e chegar\" data-src=\"/v82/img/cdc-app-ch2.webp\" decoding=\"async\" height=\"1688\" width=\"780\"><img alt=\"Aplicativo do técnico, passo 2: Receber e chegar\" data-src=\"/v82/img/cdc-app-ch3.webp\" decoding=\"async\" height=\"1688\" width=\"780\"><img alt=\"Aplicativo do técnico, passo 3: Atender\" data-src=\"/v82/img/cdc-app-ch4.webp\" decoding=\"async\" height=\"1688\" width=\"780\"><img alt=\"Aplicativo do técnico, passo 4: Concluir\" data-src=\"/v82/img/cdc-app-co1.webp\" decoding=\"async\" height=\"1688\" width=\"780\"><img alt=\"Aplicativo do técnico, passo 4: Concluir\" data-src=\"/v82/img/cdc-app-co2.webp\" decoding=\"async\" height=\"1688\" width=\"780\"><img alt=\"Aplicativo do técnico, passo 4: Concluir\" data-src=\"/v82/img/cdc-app-co3.webp\" decoding=\"async\" height=\"1688\" width=\"780\"><img alt=\"Aplicativo do técnico, passo 4: Concluir\" data-src=\"/v82/img/cdc-app-co4.webp\" decoding=\"async\" height=\"1688\" width=\"780\"><img alt=\"Aplicativo do técnico, passo 5: Validar e prevenir\" data-src=\"/v82/img/cdc-app-fim.webp\" decoding=\"async\" height=\"1688\" width=\"780\"><img alt=\"Aplicativo do técnico, passo 5: Validar e prevenir\" data-src=\"/v82/img/cdc-app-scan.webp\" decoding=\"async\" height=\"1688\" width=\"780\"><img alt=\"Aplicativo do técnico, passo 5: Validar e prevenir\" data-src=\"/v82/img/cdc-app-prev.webp\" decoding=\"async\" height=\"1688\" width=\"780\"><span aria-hidden=\"true\" class=\"ph-tap\"></span></div></div>\n   <div class=\"ph-side\"><p class=\"ph-k\">No celular do técnico</p><p class=\"ph-t\">O chamado atendido em cinco passos.</p>\n    <ol class=\"ph-steps\"><li><button type=\"button\"><i>1</i><b>Fila do dia</b><span>O técnico abre o aplicativo e vê os chamados no nome dele, com o prazo de cada um.</span><em></em></button></li><li><button type=\"button\"><i>2</i><b>Receber e chegar</b><span>Avisa que recebeu, tira a foto de antes e inicia o atendimento. A chegada fica registrada.</span><em></em></button></li><li><button type=\"button\"><i>3</i><b>Atender</b><span>Durante o atendimento ele pode pausar, por exemplo por falta de peça, ou concluir.</span><em></em></button></li><li><button type=\"button\"><i>4</i><b>Concluir</b><span>Descreve o que foi feito, tira a foto de depois, marca o checklist e colhe a assinatura de quem acompanhou.</span><em></em></button></li><li><button type=\"button\"><i>5</i><b>Validar e prevenir</b><span>O solicitante é avisado para validar. O scanner lê a etiqueta do equipamento e as preventivas ficam na outra aba.</span><em></em></button></li></ol><p aria-live=\"polite\" class=\"ph-cap\"></p>\n    <div class=\"ph-foot\"><button aria-label=\"Continuar a animação\" class=\"ph-pp\" type=\"button\"><svg aria-hidden=\"true\" class=\"ic-pause\" fill=\"currentColor\" viewBox=\"0 0 24 24\"><rect height=\"16\" rx=\"1.5\" width=\"5\" x=\"5\" y=\"4\"></rect><rect height=\"16\" rx=\"1.5\" width=\"5\" x=\"14\" y=\"4\"></rect></svg><svg aria-hidden=\"true\" class=\"ic-play\" fill=\"currentColor\" viewBox=\"0 0 24 24\"><path d=\"M7 4.5v15l12-7.5z\"></path></svg></button><small>Tela real do aplicativo · dados de exemplo</small></div><details class=\"site13-narration\"><summary>Ouvir os passos e ler a transcrição</summary><p class=\"site13-audio-label\">Passo 1: O técnico abre o aplicativo e vê os chamados no nome dele, com o prazo de cada um.</p><audio aria-label=\"Narração do passo 1\" controls=\"controls\" data-site13-audio=\"phone\" data-site13-step=\"0\" preload=\"none\" src=\"/v82-1222/vid/ph-help-desk-0.mp3\"></audio><p class=\"site13-audio-label\">Passo 2: Avisa que recebeu, tira a foto de antes e inicia o atendimento. A chegada fica registrada.</p><audio aria-label=\"Narração do passo 2\" controls=\"controls\" data-site13-audio=\"phone\" data-site13-step=\"1\" preload=\"none\" src=\"/v82-1222/vid/ph-help-desk-1.mp3\"></audio><p class=\"site13-audio-label\">Passo 3: Durante o atendimento ele pode pausar, por exemplo por falta de peça, ou concluir.</p><audio aria-label=\"Narração do passo 3\" controls=\"controls\" data-site13-audio=\"phone\" data-site13-step=\"2\" preload=\"none\" src=\"/v82-1222/vid/ph-help-desk-2.mp3\"></audio><p class=\"site13-audio-label\">Passo 4: Descreve o que foi feito, tira a foto de depois, marca o checklist e colhe a assinatura de quem acompanhou.</p><audio aria-label=\"Narração do passo 4\" controls=\"controls\" data-site13-audio=\"phone\" data-site13-step=\"3\" preload=\"none\" src=\"/v82-1222/vid/ph-help-desk-3.mp3\"></audio><p class=\"site13-audio-label\">Passo 5: O solicitante é avisado para validar. O scanner lê a etiqueta do equipamento e as preventivas ficam na outra aba.</p><audio aria-label=\"Narração do passo 5\" controls=\"controls\" data-site13-audio=\"phone\" data-site13-step=\"4\" preload=\"none\" src=\"/v82-1222/vid/ph-help-desk-4.mp3\"></audio><p class=\"site13-transcript\">O técnico abre o aplicativo e vê os chamados no nome dele, com o prazo de cada um. Avisa que recebeu, tira a foto de antes e inicia o atendimento. A chegada fica registrada. Durante o atendimento, ele pode pausar, por falta de peça, ou concluir. Descreve o que foi feito, tira a foto de depois, marca o checklist e colhe a assinatura de quem acompanhou. O solicitante é avisado para validar. O scanner lê a etiqueta do equipamento, e as preventivas ficam na outra aba. Dr. Tasks. Feito por quem constrói, para quem constrói.</p></details></div></div>\n </div>\n \n</div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "web",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>No computador de quem gerencia</h2><p>A fila de chamados com o prazo de cada um, o chamado inteiro numa tela, o relatório do período e o portal do cliente.</p></div><div aria-label=\"Animação interativa: Help Desk\" class=\"dp paused hv\" id=\"dp\">\n  <div class=\"dp-tabs tx-h\"><div aria-label=\"Passos da animação\" class=\"dp-tl\" role=\"tablist\"><button aria-selected=\"true\" class=\"dp-tab\" role=\"tab\" type=\"button\">Fila<i></i></button><button aria-selected=\"false\" class=\"dp-tab\" role=\"tab\" type=\"button\">O chamado<i></i></button><button aria-selected=\"false\" class=\"dp-tab\" role=\"tab\" type=\"button\">Preventivas<i></i></button><button aria-selected=\"false\" class=\"dp-tab\" role=\"tab\" type=\"button\">Portal<i></i></button></div>\n   <button aria-label=\"Continuar a animação\" class=\"dp-pp\" type=\"button\"><svg aria-hidden=\"true\" class=\"ic-pause\" fill=\"currentColor\" viewBox=\"0 0 24 24\"><rect height=\"16\" rx=\"1.5\" width=\"5\" x=\"5\" y=\"4\"></rect><rect height=\"16\" rx=\"1.5\" width=\"5\" x=\"14\" y=\"4\"></rect></svg><svg aria-hidden=\"true\" class=\"ic-play\" fill=\"currentColor\" viewBox=\"0 0 24 24\"><path d=\"M7 4.5v15l12-7.5z\"></path></svg><span>Continuar</span></button></div>\n  <div class=\"dp-win\"><div class=\"dp-bar\"><i></i><i></i><i></i><span>Dr. Tasks · Help Desk</span></div>\n   <div class=\"dp-view\" style=\"aspect-ratio:1440/900\"><div class=\"dp-cam\"><img alt=\"Tela real de Help Desk no Dr. Tasks\" class=\"on\" decoding=\"async\" height=\"1800\" src=\"/v82/img/cdc-p-a.webp\" width=\"2880\"><img alt=\"\" aria-hidden=\"true\" data-src=\"/v82/img/cdc-p-ch.webp\" decoding=\"async\" height=\"1800\" width=\"2880\"><img alt=\"\" aria-hidden=\"true\" data-src=\"/v82/img/cdc-p-prev.webp\" decoding=\"async\" height=\"1800\" width=\"2880\"><img alt=\"\" aria-hidden=\"true\" data-src=\"/v82/img/cdc-p-cli.webp\" decoding=\"async\" height=\"1800\" width=\"2880\"><span aria-hidden=\"true\" class=\"dp-hl\"></span><span aria-hidden=\"true\" class=\"dp-note\"><span><b></b></span></span><span aria-hidden=\"true\" class=\"dp-cur dp-cur1\"><span><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M4 2.5l15.5 8.2-6.6 1.9-2.6 6.6z\" fill=\"#2563EB\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-width=\"1.6\"></path></svg><b>João</b><em></em></span></span><span aria-hidden=\"true\" class=\"dp-cur dp-cur2\"><span><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M4 2.5l15.5 8.2-6.6 1.9-2.6 6.6z\" fill=\"#2563EB\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-width=\"1.6\"></path></svg><b>Caio</b><em></em></span></span></div>\n    <div aria-hidden=\"true\" class=\"dp-hook\"><p>O pedido chegou por mensagem.<br><em>E o prazo, quem controla?</em></p></div>\n    <div class=\"dp-end\"><div><span class=\"lg2\">Dr.<span>Tasks</span></span><p>Feito por quem constrói, <em>para quem constrói.</em></p><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a></div></div></div></div>\n  <div aria-live=\"polite\" class=\"dp-cap\"><b></b><span></span><small>Tela real do sistema · dados de exemplo</small></div>\n <details class=\"site13-narration\"><summary>Ouvir a explicação e ler a transcrição</summary><p class=\"site13-audio-label\">Demonstração do sistema</p><audio aria-label=\"Narração da demonstração de telas\" controls=\"controls\" data-site13-audio=\"desktop\" data-site13-durations=\"[11.7,7.6,6.6,6.6,5.29]\" preload=\"none\" src=\"/v82-1222/vid/help-desk-voz-ap.mp3\"></audio><p class=\"site13-transcript\">O pedido do cliente chegou por mensagem. E o prazo, quem controla? Aqui, todo pedido vira chamado, em ordem de prazo. O que estourou aparece em vermelho. Tudo do chamado numa tela: local, prioridade, prazo e histórico. A manutenção preventiva tem data marcada. O que venceu aparece primeiro. E o seu cliente abre e acompanha o chamado pelo portal, com os prazos do contrato à vista. Dr. Tasks. Feito por quem constrói, para quem constrói.</p></details></div>\n \n </div>"
+    },
+    {
+      "kind": "content",
+      "tag": "div",
+      "className": "wrap",
+      "id": null,
+      "html": "<p class=\"hdx-leg\">Tela de demonstração com dados fictícios.</p>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "hdx",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h hdx-h\"><h2>Um help desk separado é outra mensalidade. E não conversa com a sua obra.</h2><p>Quem presta serviço para condomínio, indústria, órgão público ou rede de lojas normalmente paga um sistema só para receber chamado — e outro para tocar a obra. No Dr. Tasks, o chamado nasce dentro do mesmo sistema: ligado ao cliente, ao contrato, à obra e ao financeiro. O cliente abre, você distribui, a equipe executa e o fechamento entra no relatório da medição, sem retrabalho e sem planilha no meio.</p></div><div class=\"hdx-3\"><article class=\"rv\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.9\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><p><b>Sem sistema paralelo:</b> chamado, ordem de serviço, tarefa e financeiro no mesmo lugar.</p></article><article class=\"rv\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.9\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><p><b>Sem outra mensalidade:</b> o help desk já vem dentro do plano.</p></article><article class=\"rv\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.9\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><p><b>Sem perder o prazo:</b> cada chamado carrega o prazo de atendimento do contrato, e a fila mostra quem está estourando antes de virar reclamação.</p></article></div><p class=\"hdx-lk\"><a class=\"btn btn-g\" href=\"/planos#separado\">Ver quanto custa contratar separado</a></p></div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "hdx",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>O ciclo do chamado, em passos</h2></div><ol class=\"hdx-fl\"><li class=\"rv\"><b>1</b><p><strong>O cliente abre o chamado</strong> pelo portal do cliente, sem precisar ligar para o escritório — e acompanha o andamento pelo celular.</p></li><li class=\"rv\"><b>2</b><p><strong>O chamado entra na fila</strong> com prioridade, responsável e o prazo de atendimento previsto no contrato.</p></li><li class=\"rv\"><b>3</b><p><strong>Você distribui</strong> para quem executa, com o histórico do cliente e do local na mesma tela.</p></li><li class=\"rv\"><b>4</b><p><strong>A equipe executa</strong> e registra o atendimento; manutenção preventiva entra na mesma fila, no prazo certo.</p></li><li class=\"rv\"><b>5</b><p><strong>O cliente valida</strong> o fechamento pelo portal.</p></li><li class=\"rv\"><b>6</b><p><strong>Entra no relatório da medição</strong> chamados concluídos e validados alimentam a medição do contrato, prontos para faturar.</p></li></ol></div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "hdx",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>O que um sistema de chamados precisa ter</h2></div><div class=\"hdx-g\"><article class=\"rv\"><span class=\"ic\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.9\" viewBox=\"0 0 24 24\"><path d=\"M4 6h16M4 12h10M4 18h7\"></path></svg></span><h3>Fila visível</h3><p>Em aberto, em atendimento, aguardando validação e concluídos no mês, numa tela só.</p></article><article class=\"rv\"><span class=\"ic\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.9\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"8.5\"></circle><path d=\"M12 7.5V12l3 2\"></path></svg></span><h3>Prazo por contrato</h3><p>Cada chamado com o prazo de atendimento combinado, e alerta visual de quem estourou.</p></article><article class=\"rv\"><span class=\"ic\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.9\" viewBox=\"0 0 24 24\"><rect height=\"14\" rx=\"2\" width=\"18\" x=\"3\" y=\"4\"></rect><path d=\"M8 21h8M12 18v3\"></path></svg></span><h3>Portal do cliente</h3><p>Abertura e acompanhamento pelo próprio cliente, sem ocupar o telefone do escritório.</p></article><article class=\"rv\"><span class=\"ic\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.9\" viewBox=\"0 0 24 24\"><rect height=\"17\" rx=\"2\" width=\"18\" x=\"3\" y=\"4\"></rect><path d=\"M3 9h18M8 2v4M16 2v4M8 14l2.5 2.5L16 12\"></path></svg></span><h3>Preventivas na mesma fila</h3><p>Manutenção programada e chamado corretivo lado a lado.</p></article><article class=\"rv\"><span class=\"ic\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.9\" viewBox=\"0 0 24 24\"><path d=\"M12 8v4l3 2\"></path><path d=\"M3.5 12a8.5 8.5 0 1 0 2.6-6.1L3.5 8.5M3.5 4v4.5H8\"></path></svg></span><h3>Histórico completo</h3><p>Quem abriu, quem atendeu, o que foi feito e a validação do cliente, guardados por chamado.</p></article><article class=\"rv\"><span class=\"ic\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.9\" viewBox=\"0 0 24 24\"><path d=\"M4 19V5M4 19h16M8 15l4-4 3 3 5-6\"></path></svg></span><h3>Ligado à obra e ao dinheiro</h3><p>O fechamento entra no relatório da medição e no financeiro, sem redigitar nada.</p></article></div></div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "pn vb",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>O chamado que estourou e ninguém viu</h2></div>\n <div class=\"pnx\"><div aria-hidden=\"true\" class=\"pnx-hd\"><span class=\"h\">Hoje</span><span></span><span class=\"c\">Com o Dr. Tasks</span></div><ol class=\"pnx-l\"><li><div class=\"pnx-a\"><i class=\"pnx-x\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M7 7l10 10M17 7L7 17\"></path></svg></i><div><small>Hoje</small><p>O chamado chega por telefone, mensagem e e-mail, e alguém esquece.</p></div></div><i class=\"pnx-ar\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12h13M13 6l6 6-6 6\"></path></svg></i><div class=\"pnx-b\"><i class=\"pnx-v\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg></i><div><small>Com o Dr. Tasks</small><b>Tudo na mesma fila</b><p>Todo chamado entra na mesma fila, com número e responsável.</p></div></div></li><li><div class=\"pnx-a\"><i class=\"pnx-x\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M7 7l10 10M17 7L7 17\"></path></svg></i><div><small>Hoje</small><p>O prazo do contrato estoura e você descobre pela multa.</p></div></div><i class=\"pnx-ar\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12h13M13 6l6 6-6 6\"></path></svg></i><div class=\"pnx-b\"><i class=\"pnx-v\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg></i><div><small>Com o Dr. Tasks</small><b>Prazo de contrato à vista</b><p>A fila mostra quanto falta e quanto já passou do prazo de cada chamado.</p></div></div></li><li><div class=\"pnx-a\"><i class=\"pnx-x\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M7 7l10 10M17 7L7 17\"></path></svg></i><div><small>Hoje</small><p>O cliente liga para saber em que pé está.</p></div></div><i class=\"pnx-ar\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12h13M13 6l6 6-6 6\"></path></svg></i><div class=\"pnx-b\"><i class=\"pnx-v\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.8\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg></i><div><small>Com o Dr. Tasks</small><b>O cliente acompanha sozinho</b><p>Ele acompanha pelo portal, com os prazos do contrato à vista.</p></div></div></li></ol></div>\n <div class=\"vq\"><h3>Para quem serve</h3><div class=\"vq-g\"><div><b>Gestor de manutenção</b><span>vê o chamado que vai estourar o prazo antes de estourar.</span></div><div><b>Dono</b><span>tem o relatório do período para mostrar ao cliente.</span></div><div><b>Cliente</b><span>acompanha o chamado sem ligar.</span></div></div></div>\n <div class=\"c1\"><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a><span>Ao vivo, com quem usa o sistema numa construtora.</span></div></div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "vc",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>Quanto você paga, hoje, por um help desk separado?</h2><p>Faça a conta com os números da sua empresa.</p></div>\n <div class=\"vc-b\" data-t=\"q\" id=\"vc\">\n  <div class=\"vc-i\"><p class=\"ex\">Números de exemplo. Troque pelos seus.</p><label class=\"f\"><span>Usuários do help desk que você usa hoje</span><input id=\"vc0\" inputmode=\"decimal\" min=\"1\" step=\"1\" type=\"number\" value=\"6\"></label><label class=\"f\"><span>Mensalidade por usuário (R$)</span><input id=\"vc1\" inputmode=\"decimal\" min=\"0\" step=\"5\" type=\"number\" value=\"90\"></label><p class=\"nt\">Conta: usuários × mensalidade por usuário. É uma estimativa com os números informados, não uma promessa de resultado.</p></div>\n  <div aria-live=\"polite\" class=\"vc-r\">\n   <div><small>Por mês</small><b><i>R$</i><span id=\"vcA\">0,00</span></b></div><hr>\n   <div class=\"tot\"><small>Por ano</small><b><i>R$</i><span id=\"vcB\">0,00</span></b></div>\n   <p>Na demonstração você vê o que disso o Dr. Tasks já inclui.</p><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a>\n  </div>\n </div></div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "kp",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>O que o Help Desk faz por você</h2><p>Quantos chamados estão em aberto, quantos estouraram o prazo, o tempo médio para atender e a satisfação.</p></div>\n <div class=\"win\"><img alt=\"Indicadores reais do Help Desk: chamados em aberto, em atendimento, tempo médio e satisfação\" decoding=\"async\" height=\"244\" loading=\"lazy\" src=\"/v82/img/cdc-b-kpi.webp\" width=\"2720\"></div>\n <div class=\"bl\"><article class=\"bk\"><div class=\"bk-t\"><h3>A fila com o prazo de cada chamado</h3><p>Cada chamado mostra quando foi aberto, até quando deve ser atendido e resolvido, e a situação do prazo. Os estourados ficam em vermelho, no topo.</p><ul><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Atender até e resolver até</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Prioridade: emergência, urgente, normal e baixa</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Chamados sem responsável à vista</span></li></ul></div>\n   <div class=\"win\"><img alt=\"Tela real da fila de chamados com os prazos de atendimento\" decoding=\"async\" height=\"680\" loading=\"lazy\" src=\"/v82/img/cdc-b-fila.webp\" width=\"2720\"></div></article><article class=\"bk\"><div class=\"bk-t\"><h3>O chamado inteiro numa tela</h3><p>A ficha traz o cliente, o local, a prioridade com o prazo do contrato, a descrição de quem pediu e o histórico. O atendimento começa dali.</p><ul><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Cliente, contrato e local</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Prazo conforme a prioridade</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Visita, materiais e mensagens</span></li></ul></div>\n   <div class=\"win\"><img alt=\"Tela real da ficha de um chamado\" decoding=\"async\" height=\"820\" loading=\"lazy\" src=\"/v82/img/cdc-b-ch.webp\" width=\"2660\"></div></article><article class=\"bk\"><div class=\"bk-t\"><h3>O relatório do período</h3><p>A aba de relatórios reúne os chamados do período, o que foi atendido no prazo e a pontuação dos indicadores do contrato.</p><ul><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Chamados por tipo e por unidade</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Atendidos no prazo</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Pontuação dos indicadores</span></li></ul></div>\n   <div class=\"win\"><img alt=\"Tela real do relatório do período com os indicadores do contrato\" decoding=\"async\" height=\"960\" loading=\"lazy\" src=\"/v82/img/cdc-b-imr.webp\" width=\"2720\"></div></article><article class=\"bk\"><div class=\"bk-t\"><h3>O portal do cliente</h3><p>O cliente entra no portal dele, abre um chamado e acompanha a situação de cada um, com os prazos do contrato ao lado.</p><ul><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Abrir chamado</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Acompanhar a situação</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Prazos do contrato à vista</span></li></ul></div>\n   <div class=\"win\"><img alt=\"Tela real do portal em que o cliente abre e acompanha chamados\" decoding=\"async\" height=\"1000\" loading=\"lazy\" src=\"/v82/img/cdc-b-cli.webp\" width=\"2240\"></div></article></div>\n <div class=\"vp\"><div><small>Em qual plano entra</small><p>No plano Completo. Quem contrata o Essencial pode incluir o Help Desk como módulo extra. O valor desse plano é apresentado na demonstração.</p></div><div class=\"vp-a\"><a class=\"btn btn-p\" href=\"#demo\">Solicite uma demonstração</a><a class=\"lk\" href=\"/planos\">Ver preços <svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a></div></div>\n</div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "lg-s",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>Ligado ao resto da obra</h2><p>O chamado conversa com o resto da operação.</p></div><div class=\"lg-g\"><a href=\"/funcionalidades/tarefas\"><b>Tarefas<svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></b><span>O chamado vira tarefa para a equipe de campo.</span></a><a href=\"/funcionalidades/agenda\"><b>Agenda<svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></b><span>A visita do técnico entra na agenda.</span></a><a href=\"/funcionalidades/fluxos\"><b><span class=\"fxn\">FluxOs</span><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></b><span>As obras e os contratos, estágio por estágio.</span></a></div></div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "fq",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>Perguntas frequentes</h2></div><div class=\"fq-l\"><details><summary>O chamado vira ordem de serviço?</summary><p>Sim. O chamado é atendido dentro do próprio Dr. Tasks, ligado ao cliente e ao contrato, e a execução é acompanhada na mesma fila até a validação do cliente — sem transferir informação para outro sistema.</p></details><details><summary>O cliente acompanha pelo celular?</summary><p>Sim. Pelo portal do cliente, ele abre o chamado e acompanha o andamento e a conclusão, sem precisar ligar para o escritório.</p></details><details><summary>Preciso contratar um help desk separado?</summary><p>Não. O help desk e a central do cliente já vêm dentro do Dr. Tasks. É um sistema a menos para pagar — e, diferente de um help desk isolado, aqui o chamado conversa com a obra, com a medição e com o financeiro.</p></details><details><summary>Como funciona o prazo de atendimento?</summary><p>Cada contrato tem o seu prazo, e cada chamado carrega esse prazo na fila. A tela mostra quantos estão em aberto, quantos estouraram e quem está aguardando validação, para você agir antes de o cliente reclamar.</p></details><details><summary>Serve para manutenção predial e facilities?</summary><p>Sim. Chamado corretivo e manutenção preventiva ficam na mesma fila, com portal para o cliente acompanhar — o formato de quem atende condomínio, indústria, rede de lojas e órgão público.</p></details><details><summary>Em qual plano vem o Help Desk?</summary><p>No plano Completo. Quem contrata o Essencial pode incluir o Help Desk como módulo extra. Os planos estão na <a href=\"/planos\">página de preços</a>.</p></details><details><summary>Preciso trocar tudo de uma vez?</summary><p>Não. Depois da contratação, alguém da equipe do Dr. Tasks entra em contato para ajudar na implantação, na integração e no treinamento. Dá para começar pelas obras ativas e pela rotina que mais pesa.</p></details><details><summary>Como é a demonstração?</summary><p>É ao vivo, guiada por quem usa o sistema numa construtora. Você vê a tela funcionando e tira as dúvidas da sua operação.</p></details></div></div>"
+    },
+    {
+      "kind": "demo",
+      "html": "\n<span class=\"pill\"><b>Dr.</b><span>Tasks</span></span>\n<h2>Veja funcionando na sua operação.</h2>\n<ul><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Demonstração guiada, ao vivo</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Com quem usa o sistema numa construtora</span></li><li><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.6\" viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg><span>Tire as dúvidas da sua operação</span></li></ul>\n\n<p class=\"pv\">Feito dentro de uma construtora com mais de mil obras executadas.</p>\n"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "vn",
+      "id": null,
+      "html": "<div class=\"wrap\"><div class=\"sec-h\"><h2>Conheça a próxima ferramenta</h2><p>Cada uma tem a sua página, com as telas reais do sistema.</p></div>\n <div class=\"fl-g\"><a href=\"/funcionalidades/prancheta\"><b>Prancheta</b><small>Croqui e marcação sobre planta e foto.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/gestao-de-tempo\"><b>Gestão de tempo</b><small>Cronômetro e horas por obra e por pessoa.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/fornecedores\"><b>Gestão de fornecedores</b><small>Contratos, certidões e assinatura por link.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/receitas\"><b>Receitas</b><small>O que foi emitido, recebido e o que falta receber.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/despesas\"><b>Despesas</b><small>Cada gasto ligado à obra ou ao escritório.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a><a href=\"/funcionalidades/fluxo-de-caixa\"><b>Fluxo de caixa</b><small>O caixa de hoje e o projetado em 90 dias.</small><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a></div>\n <p class=\"vn-t\"><a class=\"lk\" href=\"/#modulos\">Ver todas as funcionalidades <svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a></p></div>"
+    },
+    {
+      "kind": "content",
+      "tag": "section",
+      "className": "end",
+      "id": null,
+      "html": "<div class=\"wrap\"><h2>Feito por quem constrói, <em>para quem constrói.</em></h2></div>"
+    }
+  ],
+  "phData": [
+    {
+      "cap": "O técnico abre o aplicativo e vê os chamados no nome dele, com o prazo de cada um.",
+      "frames": [
+        {
+          "i": 0,
+          "tap": [
+            195,
+            500
+          ],
+          "dur": 2.0
+        }
+      ]
+    },
+    {
+      "cap": "Avisa que recebeu, tira a foto de antes e inicia o atendimento. A chegada fica registrada.",
+      "frames": [
+        {
+          "i": 1,
+          "tap": [
+            195,
+            669
+          ],
+          "dur": 1.9
+        },
+        {
+          "i": 2,
+          "tap": [
+            195,
+            666
+          ],
+          "dur": 1.7
+        },
+        {
+          "i": 3,
+          "tap": [
+            195,
+            729
+          ],
+          "dur": 1.7
+        }
+      ]
+    },
+    {
+      "cap": "Durante o atendimento ele pode pausar, por exemplo por falta de peça, ou concluir.",
+      "frames": [
+        {
+          "i": 4,
+          "tap": [
+            270,
+            729
+          ],
+          "dur": 2.0
+        }
+      ]
+    },
+    {
+      "cap": "Descreve o que foi feito, tira a foto de depois, marca o checklist e colhe a assinatura de quem acompanhou.",
+      "frames": [
+        {
+          "i": 5,
+          "tap": [
+            195,
+            373
+          ],
+          "dur": 1.5
+        },
+        {
+          "i": 6,
+          "tap": [
+            69,
+            535
+          ],
+          "dur": 1.6
+        },
+        {
+          "i": 7,
+          "tap": [
+            286,
+            631
+          ],
+          "dur": 1.4
+        },
+        {
+          "i": 8,
+          "tap": [
+            195,
+            728
+          ],
+          "dur": 2.0
+        }
+      ]
+    },
+    {
+      "cap": "O solicitante é avisado para validar. O scanner lê a etiqueta do equipamento e as preventivas ficam na outra aba.",
+      "frames": [
+        {
+          "i": 9,
+          "tap": [
+            146,
+            803
+          ],
+          "dur": 2.4
+        },
+        {
+          "i": 10,
+          "tap": [
+            244,
+            803
+          ],
+          "dur": 2.2
+        },
+        {
+          "i": 11,
+          "tap": null,
+          "dur": 3.0
+        }
+      ]
+    }
+  ],
+  "dpData": [
+    {
+      "cap": "Todo pedido vira chamado, em ordem de prazo.",
+      "sub": "Os estourados aparecem em vermelho.",
+      "dur": 9.8,
+      "beats": [
+        {
+          "t": 0,
+          "img": 0,
+          "cam": [
+            0,
+            0,
+            1440
+          ],
+          "cur": [
+            900,
+            620
+          ]
+        },
+        {
+          "t": 0,
+          "hook": 1
+        },
+        {
+          "t": 2.4,
+          "hook": 0
+        },
+        {
+          "t": 3.3,
+          "cam": [
+            60,
+            150,
+            900
+          ],
+          "cur": [
+            400,
+            330
+          ]
+        },
+        {
+          "t": 4.4,
+          "hl": [
+            76,
+            166,
+            198,
+            106
+          ],
+          "cam": [
+            60,
+            150,
+            900
+          ],
+          "fm": [
+            175.0,
+            219.0
+          ]
+        },
+        {
+          "t": 4.7,
+          "note": [
+            84,
+            162,
+            "12 em aberto, 4 com prazo estourado"
+          ]
+        },
+        {
+          "t": 6.6,
+          "hl": null,
+          "note": null,
+          "cam": [
+            520,
+            338,
+            900
+          ]
+        },
+        {
+          "t": 7.4,
+          "hl": [
+            1078,
+            526,
+            300,
+            160
+          ],
+          "cam": [
+            520,
+            338,
+            900
+          ],
+          "fm": [
+            1228.0,
+            606.0
+          ]
+        },
+        {
+          "t": 7.7,
+          "note": [
+            1086,
+            522,
+            "Quanto já passou do prazo"
+          ]
+        }
+      ]
+    },
+    {
+      "cap": "Tudo do chamado numa tela.",
+      "sub": "Local, prioridade, prazo e histórico.",
+      "dur": 7.6,
+      "beats": [
+        {
+          "t": 0,
+          "img": 0,
+          "cam": [
+            60,
+            338,
+            900
+          ],
+          "cur": [
+            700,
+            700
+          ]
+        },
+        {
+          "t": 0.9,
+          "cur": [
+            360,
+            541
+          ],
+          "cam": [
+            -90,
+            260,
+            900
+          ],
+          "f": [
+            360,
+            541
+          ]
+        },
+        {
+          "t": 1.7,
+          "click": 1,
+          "img": 1,
+          "cam": [
+            -90,
+            260,
+            900
+          ],
+          "f": [
+            360,
+            541
+          ]
+        },
+        {
+          "t": 2.3,
+          "cam": [
+            40,
+            20,
+            1000
+          ],
+          "cur": [
+            700,
+            420
+          ]
+        },
+        {
+          "t": 3.3,
+          "hl": [
+            60,
+            330,
+            662,
+            46
+          ],
+          "cam": [
+            40,
+            20,
+            1000
+          ],
+          "fm": [
+            391.0,
+            353.0
+          ]
+        },
+        {
+          "t": 3.6,
+          "note": [
+            68,
+            326,
+            "Prioridade e prazo do contrato"
+          ]
+        },
+        {
+          "t": 5.4,
+          "hl": null,
+          "note": null,
+          "cam": [
+            40,
+            275,
+            1000
+          ],
+          "cur": [
+            139,
+            838
+          ]
+        },
+        {
+          "t": 6.3,
+          "hl": [
+            62,
+            816,
+            155,
+            44
+          ],
+          "cam": [
+            40,
+            275,
+            1000
+          ],
+          "fm": [
+            139.5,
+            838.0
+          ]
+        },
+        {
+          "t": 6.5,
+          "note": [
+            70,
+            812,
+            "O atendimento começa daqui"
+          ]
+        }
+      ]
+    },
+    {
+      "cap": "A manutenção preventiva com data marcada.",
+      "sub": "O que venceu aparece primeiro.",
+      "dur": 6.6,
+      "beats": [
+        {
+          "t": 0,
+          "img": 2,
+          "cam": [
+            0,
+            0,
+            1440
+          ],
+          "cur": [
+            900,
+            620
+          ]
+        },
+        {
+          "t": 1.0,
+          "cam": [
+            60,
+            200,
+            900
+          ],
+          "cur": [
+            500,
+            500
+          ]
+        },
+        {
+          "t": 2.2,
+          "hl": [
+            74,
+            232,
+            884,
+            92
+          ],
+          "cam": [
+            60,
+            200,
+            900
+          ],
+          "fm": [
+            516.0,
+            278.0
+          ]
+        },
+        {
+          "t": 2.5,
+          "note": [
+            82,
+            228,
+            "A situação das preventivas do contrato"
+          ],
+          "cam": [
+            60,
+            200,
+            900
+          ],
+          "fm": [
+            192,
+            228
+          ]
+        },
+        {
+          "t": 4.4,
+          "hl": [
+            75,
+            640,
+            884,
+            44
+          ],
+          "note": [
+            83,
+            636,
+            "Venceu: falta registrar a execução"
+          ],
+          "cam": [
+            60,
+            200,
+            900
+          ],
+          "fm": [
+            517.0,
+            662.0
+          ]
+        }
+      ]
+    },
+    {
+      "cap": "O cliente abre e acompanha o chamado.",
+      "sub": "Com os prazos do contrato à vista.",
+      "dur": 6.6,
+      "beats": [
+        {
+          "t": 0,
+          "img": 3,
+          "cam": [
+            0,
+            0,
+            1440
+          ],
+          "cur": [
+            900,
+            620
+          ]
+        },
+        {
+          "t": 1.0,
+          "cam": [
+            60,
+            330,
+            900
+          ],
+          "cur": [
+            500,
+            500
+          ]
+        },
+        {
+          "t": 2.2,
+          "hl": [
+            75,
+            424,
+            884,
+            44
+          ],
+          "cam": [
+            60,
+            330,
+            900
+          ],
+          "fm": [
+            517.0,
+            446.0
+          ]
+        },
+        {
+          "t": 2.5,
+          "note": [
+            83,
+            420,
+            "O cliente abre o chamado daqui"
+          ],
+          "cam": [
+            60,
+            330,
+            900
+          ],
+          "fm": [
+            193,
+            420
+          ]
+        },
+        {
+          "t": 4.4,
+          "hl": [
+            86,
+            572,
+            720,
+            70
+          ],
+          "note": [
+            94,
+            568,
+            "E acompanha a situação de cada um"
+          ],
+          "cam": [
+            60,
+            330,
+            900
+          ],
+          "fm": [
+            446.0,
+            607.0
+          ]
+        }
+      ]
+    },
+    {
+      "cap": "Feito por quem constrói, para quem constrói.",
+      "sub": "Veja funcionando numa demonstração.",
+      "dur": 3.4,
+      "beats": [
+        {
+          "t": 0,
+          "end": 1
+        }
+      ]
+    }
+  ]
+}
