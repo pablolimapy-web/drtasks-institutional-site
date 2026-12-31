@@ -12,7 +12,7 @@ test("SITE02: original v82 page has eleven top-level sections in order",()=>{
   assert.equal(sections.length,11);
   for (const [i,id] of [[1,"video"],[3,"dinheiro"],[4,"ia"],[5,"modulos"],[6,"como-funciona"],[7,"origem"],[8,"para-quem"],[9,"faq"],[10,"agendar"]] as const) assert.ok(sections[i].includes(`id="${id}"`));
   assert.ok(sections[0].includes('h82-hero'));assert.ok(sections[2].includes('h82-proof'));
-  assert.equal((content.match(/<details className="h82-rv"/g)||[]).length,8);
+  assert.equal((content.match(/<details className="h82-rv"/g)||[]).length,9);assert.match(content,/Tem taxa de implantação\?[\s\S]*?R\$ 799/);
 });
 test("SITE02: eleven module options use the original images and video",()=>{
   assert.equal((modules.match(/name: "/g)||[]).length,11);
@@ -60,8 +60,10 @@ test("SITE02-FIX01: the desktop hero keeps the full window inside the centered g
   const desktop=css.slice(css.lastIndexOf("@media (min-width:1101px)"));
   // The hero grid shares the header row's width so both edges line up.
   const header=readFileSync(new URL("../app/site-v82.css",import.meta.url),"utf8");
-  assert.match(desktop,/@media \(min-width:1281px\)\{\.v82-home \.h82-hero-grid\{width:min\(1600px,calc\(100% - 48px\)\)\}\}/);
-  assert.match(header,/\.v82-header>\.v82-header-row\{width:min\(1600px,calc\(100% - 48px\)\)/);
+  assert.doesNotMatch(desktop,/1600px/);
+  // Header, sections and footer share one content column.
+  assert.match(header,/--v82-content:min\(1320px,calc\(100% - 48px\)\)/);
+  assert.match(header,/\.v82-wrap,[\s\S]*?\.v82-home \.h82-hero-grid,[\s\S]*?width:var\(--v82-content\)!important/);
   assert.match(desktop,/\.h82-hero \.h82-win\{width:100%\}/);
   assert.match(desktop,/min-height:100svh/);
   assert.doesNotMatch(desktop,/\bzoom\s*:|transform\s*:\s*scale\(/);

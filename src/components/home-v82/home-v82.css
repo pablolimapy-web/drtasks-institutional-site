@@ -603,7 +603,6 @@
    .v82-header-row in src/app/site-v82.css. */
 .v82-home .h82-hero-grid{width:min(1200px,calc(100% - 48px))}
 @media (max-width:760px){.v82-home .h82-hero-grid{width:calc(100% - 32px)}}
-@media (min-width:1281px){.v82-home .h82-hero-grid{width:min(1600px,calc(100% - 48px))}}
 
 /* Launch offer popup (OfferPopup): bottom right, above the Eva button. */
 .v82-home .h82-offer-pop{position:fixed;right:24px;bottom:96px;z-index:120;width:min(340px,calc(100vw - 48px));padding:22px 22px 20px;border-radius:20px;background:#fff;color:var(--ink);box-shadow:0 30px 80px -24px rgba(11,31,58,.45),0 0 0 1px rgba(11,31,58,.06);animation:h82-offer-in .5s cubic-bezier(.2,.7,.1,1) both}

@@ -5,40 +5,41 @@ import test from "node:test";
 
 const read = (path: string) => readFileSync(new URL(path, import.meta.url), "utf8");
 const widget = read("../components/eva/EvaCallWidget.tsx");
-const css = read("../components/eva/EvaCallWidget.module.css");
+const popup = read("../components/eva/EvaPopup.tsx");
+const sounds = read("../components/eva/evaSounds.ts");
+const css = read("../components/eva/eva-popup.css");
 
-test("SITE11 EVA: launcher uses the original v82 portrait and visual treatment", () => {
-  assert.match(widget, /Tire dúvidas com a Eva/);
-  assert.match(widget, /Assistente de IA · por voz/);
-  assert.match(widget, /src="\/v82\/img\/eva-av\.webp"/);
-  assert.match(css, /\.launcher\{[^}]*background:#0B1F3A[^}]*border-radius:999px/);
-  assert.match(css, /\.launcherDot\{[^}]*animation:launcherPing 1\.8s infinite/);
+test("EVA: launcher uses the original v82 portrait, moving avatar and visual treatment", () => {
+  assert.match(popup, /Fale ao vivo com a \{p\.name\}/);
+  assert.match(popup, /src="\/v82\/img\/eva-av\.webp"/);
+  assert.match(popup, /src="\/v82-1222\/vid\/eva-av\.mp4"[^>]*autoPlay loop muted playsInline/);
+  assert.match(css, /\.eva-launch\{[^}]*border-radius:999px/);
+  for (const frame of ["evaPing", "evaIn", "evaRing", "evaBlink", "evAv", "evLt", "evAc"]) assert.match(css, new RegExp(`@keyframes ${frame}\\{`), frame);
   for (const [file, sha] of [["eva-av.webp", "300f08a00d226105a763ba991425df0199c93dfb3bef68423ca3562b786d07f2"], ["eva.webp", "f2b94e72550125a2afbf1abff03441e6d5d6eaa839668280a43a54ba63d6fd48"]]) {
     assert.equal(createHash("sha256").update(readFileSync(new URL(`../../public/v82/img/${file}`, import.meta.url))).digest("hex"), sha);
   }
 });
-test("SITE11 EVA: launcher entrance cleans its timer and honors reduced motion", () => {
-  assert.match(widget, /matchMedia\("\(prefers-reduced-motion: reduce\)"\)/);
-  assert.match(widget, /setTimeout\(\(\) => setLauncherReady\(true\), 3500\)/);
-  assert.match(widget, /clearTimeout\(timer\)/);
-  assert.match(css, /@media\(prefers-reduced-motion:reduce\)\{\.launcher,\.launcherWhatsApp,\.launcherDot\{animation:none;transition:none\}/);
-  assert.match(css, /bottom:calc\(84px \+ env\(safe-area-inset-bottom,0px\)\)/);
+test("EVA: launcher entrance cleans its timer and honors reduced motion; phone rules of the prototype", () => {
+  assert.match(popup, /matchMedia\("\(prefers-reduced-motion: reduce\)"\)/);
+  assert.match(popup, /setTimeout\(\(\) => setReady\(true\), 3500\)/);
+  assert.match(popup, /clearTimeout\(timer\)/);
+  assert.match(popup, /window\.scrollY < \(bar \? 600 : 360\)/);
+  assert.match(css, /prefers-reduced-motion:\s?reduce\)\{\.eva \*\{animation:none!important\}/);
+  assert.match(css, /\.eva\.cvb\[data-state=idle\][^{]*\{bottom:84px!important\}/);
 });
-test("SITE11 EVA: one launcher opens the existing conversation without starting a call", () => {
-  assert.match(widget, /!open && launcherReady/);
-  assert.match(widget, /onClick=\{\(\) => openPanel\("float", "mini"\)\}/);
-  assert.match(widget, /onClick=\{startMiniCall\}/);
-  assert.match(widget, /void beginCall\(origin\)/);
+test("EVA: one click calls; real voice when available, otherwise text that is never presented as a voice call", () => {
+  assert.match(widget, /if \(voiceAvailable\) void beginCall\("float"\); else ringText\(\)/);
+  assert.match(widget, /setTimeout\(\(\) => \{ stopRingtone\(true\); setCallState\("chat"\); \}, 2900\)/);
+  assert.match(widget, /"Conversa por texto"/);
+  assert.match(popup, /Voz indisponível neste momento/);
   assert.match(widget, /navigator\.mediaDevices\.getUserMedia\(\{ audio: true \}\)/);
   assert.match(widget, /fetch\("\/api\/eva\/chat"/);
   assert.match(widget, /client\.start\(config\.assistantId/);
-  assert.match(widget, /onClick=\{\(\) => setView\("full"\)\}/);
-  assert.match(widget, /aria-labelledby="eva-mini-title"\s+data-lenis-prevent/);
+  assert.match(popup, /aria-labelledby="eva-mini-title"\s+data-site20-eva-mini data-lenis-prevent/);
+  assert.match(sounds, /play\(425/); assert.match(sounds, /play\(880/); assert.match(sounds, /setInterval\(ring, 1600\)/);
+  assert.match(widget, /callState !== "ended" \|\| errorMessage\) return;[\s\S]{0,80}1300\)/);
 });
-test("SITE11 EVA: mini card uses the portrait and WhatsApp requires a configured destination", () => {
-  assert.match(widget, /src="\/v82\/img\/eva\.webp"/);
-  assert.match(css, /\.miniPhoto\{[^}]*object-fit:cover/);
-  assert.match(css, /\.mini\{width:min\(396px,[^}]*overflow-y:auto/);
-  assert.match(widget, /\{WHATSAPP_NUMBER && \(\s*<a className=\{styles\.launcherWhatsApp\}/);
+test("EVA: WhatsApp hand-off requires a configured destination", () => {
+  assert.match(widget, /handoff && WHATSAPP_NUMBER && <a href=\{whatsappUrl\(\)\}/);
   assert.match(widget, /NEXT_PUBLIC_EVA_WHATSAPP_NUMBER/);
 });

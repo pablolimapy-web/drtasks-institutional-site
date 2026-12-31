@@ -644,3 +644,7 @@
 
 .v82-detail[data-page="seg-obras-publicas-e-licitacoes"] .mb[hidden]{display:none!important}
 .v82-detail[data-page="seg-obras-publicas-e-licitacoes"] .vf-a .v82-lead-copy{margin:0}
+/* Prototype rules missing from the first import (scripts/fix-v82-missing-styles.mjs). */
+.v82-detail[data-page="seg-obras-publicas-e-licitacoes"] .sg-k{margin:0 0 12px;font-weight:600;font-size:15px;letter-spacing:.02em;color:var(--blue)}
+.v82-detail[data-page="seg-obras-publicas-e-licitacoes"] .sg-in{max-width:760px;margin:18px 0 6px}
+.v82-detail[data-page="seg-obras-publicas-e-licitacoes"] .sg-in p{margin:0 0 12px;color:var(--mute);font-size:18px;line-height:1.6}

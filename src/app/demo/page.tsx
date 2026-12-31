@@ -22,7 +22,7 @@ const demoPoints = [
 export default function DemoPage() {
   return (
     <>
-      <Header />
+      <Header dark />
       <main id="v82-main" tabIndex={-1} className={styles.page}>
         <section className={styles.hero}>
           <div className={`container ${styles.heroGrid}`}>

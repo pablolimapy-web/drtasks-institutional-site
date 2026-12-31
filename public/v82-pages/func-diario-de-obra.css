@@ -719,3 +719,19 @@
 
 .v82-detail[data-page="func-diario-de-obra"] .mb[hidden]{display:none!important}
 .v82-detail[data-page="func-diario-de-obra"] .vf-a .v82-lead-copy{margin:0}
+/* Prototype rules missing from the first import (scripts/fix-v82-missing-styles.mjs). */
+.v82-detail[data-page="func-diario-de-obra"] .ph-hero .ph-hd{display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap;margin:24px 0 12px;padding-top:20px;border-top:1px solid rgba(255,255,255,.16)}
+.v82-detail[data-page="func-diario-de-obra"] .ph-hero .ph-hd .ph-t2{margin:0;padding:0;border:0}
+.v82-detail[data-page="func-diario-de-obra"] .ph-hero .ph-hd .ph-foot{margin:0}
+.v82-detail[data-page="func-diario-de-obra"] .ph-hero .ph-hd{position:relative}
+.v82-detail[data-page="func-diario-de-obra"] .ph-hero .ph-hd .tx{position:static}
+.v82-detail[data-page="func-diario-de-obra"] .ph-hero .ph-hd .tx-p{top:calc(100% + 8px);left:auto;right:0;width:min(460px,100%)}
+@media(max-width:860px){
+.v82-detail[data-page="func-diario-de-obra"] .ph-hero .ph-hd{order:6;justify-self:stretch;margin:10px 0 4px;padding-top:14px}
+}
+.v82-detail[data-page="func-diario-de-obra"] .ph-scr .ph-cam,.v82-detail[data-page="func-diario-de-obra"] .ph-scr .ph-pt{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:0;visibility:hidden;transition:opacity .3s ease,visibility 0s linear .3s}
+.v82-detail[data-page="func-diario-de-obra"] .ph-scr .ph-cam{z-index:3}
+.v82-detail[data-page="func-diario-de-obra"] .ph-scr .ph-pt{z-index:2}
+.v82-detail[data-page="func-diario-de-obra"] .ph-scr .ph-cam.on,.v82-detail[data-page="func-diario-de-obra"] .ph-scr .ph-pt.on{opacity:1;visibility:visible;transition:opacity .3s ease}
+.v82-detail[data-page="func-diario-de-obra"] .ph-pt>g{display:none}
+.v82-detail[data-page="func-diario-de-obra"] .ph-pt>g.on{display:inline}

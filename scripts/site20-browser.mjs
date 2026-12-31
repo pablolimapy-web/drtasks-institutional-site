@@ -104,10 +104,13 @@ try{
   });
   await check("mobile: preferências não cobrem o lançador EVA",async()=>{
     await visit("/",390,740);
-    const notice=page.locator(".s19-cookie-notice"),launcher=page.locator("[data-site20-eva-floating]");
-    await notice.waitFor({state:"visible"});await launcher.waitFor({state:"visible"});
+    const notice=page.locator(".s19-cookie-notice"),launcher=page.locator("[data-site20-eva-floating] button[aria-haspopup=dialog]");
+    await notice.waitFor({state:"visible"});
+    // On phones the launcher only enters after the first scroll.
+    await page.evaluate(()=>window.scrollTo(0,900));
+    await page.waitForFunction(()=>{const e=document.querySelector("[data-site20-eva-floating] button[aria-haspopup=dialog]"),c=e&&getComputedStyle(e);return c&&c.visibility==="visible"&&c.opacity==="1";});
     const a=await notice.boundingBox(),b=await launcher.boundingBox();
-    assert(a&&b&&a.y+a.height<=b.y+1,"Aviso sobreposto ao lançador.");
+    assert(a&&b&&(a.y+a.height<=b.y+1||b.y+b.height<=a.y+1||a.x+a.width<=b.x+1),"Aviso sobreposto ao lançador.");
     await notice.getByRole("button",{name:"Entendi"}).click();await notice.waitFor({state:"hidden"});
     await page.reload({waitUntil:"domcontentloaded"});
     await page.waitForTimeout(300);assert(await notice.count()===0,"Aviso não respeitou preferência armazenada.");
@@ -121,19 +124,18 @@ try{
     const action=notice.getByRole("button",{name:"Entendi"});
     await action.scrollIntoViewIfNeeded();await action.click();await notice.waitFor({state:"hidden"});
   });
-  await check("EVA: mini, modal nativo, retorno do foco sem contato real",async()=>{
+  await check("EVA: popup, conversa por texto, Escape e retorno do foco sem contato real",async()=>{
     await visit("/",390,740);
+    await page.evaluate(()=>window.scrollTo(0,900));
     const launch=page.locator("[data-site20-eva-floating] button[aria-haspopup=dialog]");
     await launch.click();
-    const mini=page.locator("[data-site20-eva-mini]");await mini.waitFor({state:"visible"});
+    const popup=page.locator("[data-site20-eva-mini]");await popup.waitFor({state:"visible"});
     await page.waitForFunction(()=>Boolean(document.activeElement?.closest("[data-site20-eva-mini]")));
-    await mini.getByRole("button",{name:"Expandir"}).click();
-    const modal=page.locator('dialog[aria-labelledby="eva-widget-title"]');await modal.waitFor({state:"visible"});
-    await page.waitForFunction(()=>document.querySelector('dialog[aria-labelledby="eva-widget-title"]')?.hasAttribute("open")&&document.body.style.overflow==="hidden");
-    const protectedFocus=await page.evaluate(()=>{document.querySelector("main")?.focus();return document.activeElement?.closest('dialog[aria-labelledby="eva-widget-title"]')!==null;});
-    assert(protectedFocus,"Modal permitiu foco no conteúdo de fundo.");
+    await page.waitForFunction(()=>document.querySelector("[data-site20-eva-floating]")?.getAttribute("data-state")==="live");
+    assert(await popup.locator(".eva-end").isVisible(),"Encerrar ausente.");
+    const box=await popup.boundingBox();assert(box&&box.x>=0&&box.y>=0&&box.x+box.width<=390&&box.y+box.height<=740,"Popup fora da tela.");
     await page.keyboard.press("Escape");
-    await launch.waitFor({state:"visible"});
+    await popup.waitFor({state:"hidden"});
     await page.waitForFunction(()=>document.activeElement?.matches("[data-site20-eva-floating] button[aria-haspopup=dialog]")&&document.body.style.overflow!=="hidden");
   });
   await check("podcast: diálogo sem reprodução, Escape e retorno",async()=>{
@@ -144,12 +146,17 @@ try{
     await page.keyboard.press("Escape");
     await page.waitForFunction(()=>!document.querySelector("dialog.p18-dialog")?.hasAttribute("open")&&document.activeElement?.matches(".p18-thumb")&&document.body.style.overflow!=="hidden");
   });
-  await check("narração: botão preservado, Escape e áudio pausado",async()=>{
+  await check("narração: botão de parar, transcrição e Escape",async()=>{
     await visit("/",1440,900);
-    const trigger=page.locator(".site13-summary-trigger");await trigger.click();
-    await page.waitForFunction(()=>document.querySelector(".site13-summary-trigger")?.getAttribute("aria-expanded")==="true");
-    await page.keyboard.press("Escape");
-    await page.waitForFunction(()=>document.activeElement?.matches(".site13-summary-trigger")&&document.querySelector(".site13-summary-trigger")?.getAttribute("aria-expanded")==="false"&&document.querySelector(".site13-summary-panel audio")?.paused);
+    const trigger=page.locator(".site13-summary-trigger"),toggle=page.locator(".site13-transcript-toggle"),panel=page.locator(".site13-summary-transcript");
+    await trigger.click();
+    await page.waitForFunction(()=>document.querySelector(".site13-summary-trigger")?.getAttribute("aria-pressed")==="true");
+    assert(await panel.isHidden(),"A transcrição só abre pelo Aa.");
+    await toggle.click();await panel.waitFor({state:"visible"});
+    await page.keyboard.press("Escape");await panel.waitFor({state:"hidden"});
+    assert(await toggle.evaluate(el=>document.activeElement===el),"O foco não voltou ao Aa.");
+    await trigger.click();
+    await page.waitForFunction(()=>document.querySelector(".site13-summary-trigger")?.getAttribute("aria-pressed")==="false"&&document.querySelector("audio[data-site13-audio=summary]")?.paused);
   });
   // Progressive enhancement: the contact route must remain legible without hydration.
   const noJs=await browser.newContext({javaScriptEnabled:false,reducedMotion:"no-preference",viewport:{width:390,height:740},serviceWorkers:"block"});

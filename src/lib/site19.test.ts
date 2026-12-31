@@ -23,10 +23,11 @@ test("SITE19 storage blocked by browser never crashes or claims persistence",()=
     assert.equal(noticeAcknowledged(s),false);assert.equal(acknowledgeNotice(s),false);assert.equal(resetNotice(s),false);
   }
 });
-test("SITE19 no fake consent categories, preferences do not install measurement or ads",()=>{
+test("SITE19 consent: measurement only after the visitor accepts, no advertising",()=>{
   const component=read("src/components/site19/CookieNotice.tsx");
-  assert.match(component,/Medição de audiência/);assert.match(component,/Publicidade/);assert.match(component,/Não ativada/);
-  assert.doesNotMatch(component,/fetch\(|document\.cookie|gtag\(|fbq\(|<script\b/);
+  assert.match(component,/Medição de audiência/);assert.match(component,/Publicidade/);assert.match(component,/Não usada/);
+  assert.match(component,/Aceitar medição/);assert.match(component,/Só o essencial/);assert.match(component,/updateConsent\(choice==="granted"\)/);
+  assert.doesNotMatch(component,/fetch\(|document\.cookie|fbq\(|<script\b/);
   assert.match(read("src/app/layout.tsx"),/<CookieNotice\s*\/>/);
   assert.doesNotMatch(read("src/app/layout.tsx"),/InstitutionalAttribution/);
   assert.match(read("src/app/cookies/page.tsx"),/index:false/);

@@ -10,3 +10,6 @@ pnpm-debug.log*
 /.next-dev/
 
 site20-browser-results/
+
+# Leads registered by /api/leads (personal data: never commit)
+.data/

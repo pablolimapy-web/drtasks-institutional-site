@@ -34,8 +34,3 @@ export const materialSlugs=()=>source.materials.map(a=>({slug:a.slug}));
 export function articleCards(){return source.articles.map(a=>({slug:a.slug,href:a.route,title:a.title,description:a.description,topic:a.topic,category:a.category,reading:a.reading,cover:site12MediaUrl(a.poster)??""}))}
 export function materialCards(){return source.materials.map(a=>({slug:a.slug,href:a.route,title:a.title,description:materialData[a.slug].description,category:a.category,format:a.format,reading:resourceLabel(a.format,materialData[a.slug].download),cover:site12MediaUrl(a.cover)??""}))}
 export const site17Routes=["/blog","/materiais-gratuitos",...source.articles.map(a=>a.route),...source.materials.map(a=>a.route)];
-export function editorialNarration(reference:string){
-  const audio=site12Reference.pages.find(p=>p.reference===reference)?.summaryAudio;
-  const src=audio?site12MediaUrl(audio):undefined;
-  return src?{src,label:"Ouvir resumo desta página",transcript:""}:undefined;
-}

@@ -27,7 +27,7 @@ test("demo lead validation requires the commercial minimum without inventing ext
   assert.equal(errors.mainProblem, undefined);
 });
 
-test("demo and contact routes use the shared direct-contact component with no CRM or automatic receipt", () => {
+test("demo and contact routes use the shared lead form, which registers the lead (no CRM screens in the site)", () => {
   for (const path of [demoPagePath, contactPagePath, formPath]) {
     assert.equal(fs.existsSync(path), true, `${path} should exist`);
   }
@@ -41,10 +41,9 @@ test("demo and contact routes use the shared direct-contact component with no CR
   assert.match(demo, /<DemoForm/);
   assert.match(contact, /<DemoForm/);
   assert.match(form, /contactChannels/);
-  assert.match(form, /Copiar mensagem/);
-  assert.match(form, /não envia nem confirma pedidos automaticamente/);
-  assert.doesNotMatch(form, /fetch\(|useInstitutionalIntake|sessionStorage/);
+  assert.match(form, /fetch\("\/api\/leads"/);
+  for (const field of ['"name"', '"email"', '"whatsapp"']) assert.ok(form.includes(field), field);
+  assert.match(form, /Recebemos seus dados\./);
+  assert.doesNotMatch(form, /useInstitutionalIntake|sessionStorage|NEXT_PUBLIC_DEMO_LEAD_ENDPOINT|setTimeout\(/);
   assert.match(contact, /kind="contact"/);
-  assert.doesNotMatch(form, /NEXT_PUBLIC_DEMO_LEAD_ENDPOINT/);
-  assert.doesNotMatch(form, /setTimeout\(/);
 });

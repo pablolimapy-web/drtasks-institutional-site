@@ -90,7 +90,7 @@ test("SITE18: actual route, legacy link, sitemap, navigation and metadata",()=>{
   assert.equal(editorial.publication,"blog-materials-and-podcast");
   const page=read("src/app/podcast/page.tsx");
   assert.match(page,/createPageMetadata\(title, description, "\/podcast"\)/);
-  assert.match(page,/<Header\/>/);assert.match(page,/<Footer\/>/);assert.match(page,/Personagens e cenários fictícios criados com IA/);
+  assert.match(page,/<Header dark \/>/);assert.match(page,/<Footer\/>/);assert.match(page,/Personagens e cenários fictícios criados com IA/);
   assert.match(read("src/lib/siteV82.ts"),/"podcast.html": "\/podcast"/);
   assert.match(read("src/lib/siteV82.ts"),/"label":"Podcast","reference":"podcast.html"/);
   assert.match(read("src/app/sitemap.ts"),/"\/podcast"/);

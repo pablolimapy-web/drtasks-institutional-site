@@ -11,7 +11,8 @@ import { homeModuleDetails } from "@/lib/homeModuleDetails";
 import { moduleFromIntent, resolveModule } from "@/lib/evaModuleIntent";
 import { EvaMark } from "./EvaMark";
 import styles from "./EvaCallWidget.module.css";
-import { EvaVoiceWave, EvaVoiceCaption } from "./EvaVoiceMotion";
+import { EvaPopup, type EvaPhase } from "./EvaPopup";
+import { createRingtone } from "./evaSounds";
 
 // The module demos are heavy: load them only when Eva actually shows one.
 const EvaModuleStage = dynamic(() => import("./EvaModuleStage").then((mod) => mod.EvaModuleStage), { ssr: false });
@@ -35,7 +36,6 @@ type RuntimeConfig = {
   position?: "right" | "left";
   mode?: WidgetMode;
   textFallback?: boolean;
-  launcherText?: string;
   publicKey?: string;
   assistantId?: string;
 };
@@ -62,6 +62,7 @@ type Handoff = { source: "assistant" | "visitor" | "ended" };
 // Team WhatsApp (digits only, with country code). Empty → hand-off falls back to /demo.
 const WHATSAPP_NUMBER = normalizeWhatsAppNumber(process.env.NEXT_PUBLIC_EVA_WHATSAPP_NUMBER);
 const VOICE_ENABLED = process.env.NEXT_PUBLIC_EVA_VOICE_ENABLED === "true";
+const GREETING = "Olá! Eu sou a Eva, assistente de IA do Dr. Tasks. Posso te mostrar como o sistema funciona ou agendar uma demonstração.";
 const HANDOFF_PATTERN = /(atendente|humano|pessoa|algu[eé]m da equipe|whats|zap|suporte|falar com (o )?comercial)/i;
 
 type ModuleId = HomeCommercialModuleId;
@@ -82,14 +83,13 @@ type DataLayerWindow = Window & {
   };
 };
 
-const envConfig: Required<Pick<RuntimeConfig, "tenantId" | "agentName" | "primaryColor" | "position" | "mode" | "textFallback" | "launcherText">> & Pick<RuntimeConfig, "publicKey" | "assistantId"> = {
+const envConfig: Required<Pick<RuntimeConfig, "tenantId" | "agentName" | "primaryColor" | "position" | "mode" | "textFallback">> & Pick<RuntimeConfig, "publicKey" | "assistantId"> = {
   tenantId: "drtasks-site",
   agentName: process.env.NEXT_PUBLIC_EVA_AGENT_NAME || "Eva",
   primaryColor: process.env.NEXT_PUBLIC_EVA_PRIMARY_COLOR || "#1d4ed8",
   position: "right",
   mode: "call",
   textFallback: true,
-  launcherText: "Tire dúvidas com a Eva",
   publicKey: process.env.NEXT_PUBLIC_VAPI_PUBLIC_KEY,
   assistantId: process.env.NEXT_PUBLIC_VAPI_ASSISTANT_ID,
 };
@@ -125,38 +125,6 @@ function pushAnalytics(event: string, payload: Record<string, unknown>) {
   target.dataLayer.push({ event, ...payload });
 }
 
-function createRingtone() {
-  if (typeof window === "undefined") return () => undefined;
-  const AudioContextClass = window.AudioContext || (window as typeof window & { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
-  if (!AudioContextClass) return () => undefined;
-
-  let stopped = false;
-  const context = new AudioContextClass();
-  const playPulse = () => {
-    if (stopped) return;
-    const oscillator = context.createOscillator();
-    const gain = context.createGain();
-    oscillator.type = "sine";
-    oscillator.frequency.setValueAtTime(425, context.currentTime);
-    gain.gain.setValueAtTime(0.0001, context.currentTime);
-    gain.gain.linearRampToValueAtTime(0.06, context.currentTime + 0.03);
-    gain.gain.setValueAtTime(0.06, context.currentTime + 0.95);
-    gain.gain.exponentialRampToValueAtTime(0.0001, context.currentTime + 1);
-    oscillator.connect(gain);
-    gain.connect(context.destination);
-    oscillator.start();
-    oscillator.stop(context.currentTime + 1.02);
-  };
-  void context.resume().catch(() => undefined);
-  playPulse();
-  const timer = window.setInterval(playPulse, 1600);
-  return () => {
-    stopped = true;
-    window.clearInterval(timer);
-    void context.close().catch(() => undefined);
-  };
-}
-
 const FALLBACK_ANSWERS: [RegExp, string][] = [
   [/(cust|pre[cç]o|valor|plano|quanto)/i, "Consulte os planos e as condições comerciais atualizadas em /planos. Nossa equipe pode ajudar a escolher a opção para sua operação."],
   [/(construtor|obra|engenharia|reforma)/i, "Sim! O DR TASKS nasceu para operações com obras: cada OS, etapa, aprovação, pagamento e conciliação bancária fica ligada à obra de origem, com responsável e prazo visíveis."],
@@ -175,15 +143,6 @@ export function EvaCallWidget() {
   const miniRef = useRef<HTMLElement>(null);
   const fullRef = useRef<HTMLDialogElement>(null);
   const wasOpen = useRef(false);
-  const [launcherReady, setLauncherReady] = useState(false);
-  useEffect(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      setLauncherReady(true);
-      return;
-    }
-    const timer = window.setTimeout(() => setLauncherReady(true), 3500);
-    return () => window.clearTimeout(timer);
-  }, []);
   // "mini" is the small card above the launcher; "full" is the side panel.
   const [view, setView] = useState<"mini" | "full">("mini");
   const [callState, setCallState] = useState<CallState>("idle");
@@ -214,7 +173,8 @@ export function EvaCallWidget() {
   const connectTimeoutRef = useRef<number | null>(null);
   const volumeRef = useRef(0);
   const [voiceCaption, setVoiceCaption] = useState("");
-  const ringtoneStopRef = useRef<(() => void) | null>(null);
+  const ringtoneStopRef = useRef<((answered?: boolean) => void) | null>(null);
+  const answerTimerRef = useRef<number | null>(null);
   const callStartedAtRef = useRef<number | null>(null);
   const connectedAtRef = useRef<number | null>(null);
   const pendingPartialRef = useRef<string | null>(null);
@@ -234,8 +194,10 @@ export function EvaCallWidget() {
     });
   }, [config.tenantId]);
 
-  const stopRingtone = useCallback(() => {
-    ringtoneStopRef.current?.();
+  const stopRingtone = useCallback((answered = false) => {
+    if (answerTimerRef.current !== null) window.clearTimeout(answerTimerRef.current);
+    answerTimerRef.current = null;
+    ringtoneStopRef.current?.(answered);
     ringtoneStopRef.current = null;
   }, []);
 
@@ -294,7 +256,7 @@ export function EvaCallWidget() {
     client.on("call-start", () => {
       if (!active()) { try { client.stop(); } catch { /* Already disconnected. */ } return; }
       clearConnectTimeout();
-      stopRingtone();
+      stopRingtone(true);
       connectedAtRef.current = Date.now();
       setCallState("connected");
       analytics("call_connected", {
@@ -357,7 +319,6 @@ export function EvaCallWidget() {
     setEvaSpeaking(false);
     setCallState("chat");
     setCaption("Sem microfone. Podemos continuar por texto.");
-    setView("full");
     analytics("text_fallback");
   }, [analytics, stopVoice]);
 
@@ -454,6 +415,14 @@ export function EvaCallWidget() {
     return () => window.clearInterval(timer);
   }, [callState, stopVoice]);
 
+  // Without voice the popup keeps the ring of the prototype and Eva answers by text. It is never shown as a voice call.
+  const ringText = useCallback(() => {
+    setErrorMessage("");
+    setCallState("calling");
+    try { ringtoneStopRef.current = createRingtone(); } catch { /* Audio policy must not block the conversation. */ }
+    answerTimerRef.current = window.setTimeout(() => { stopRingtone(true); setCallState("chat"); }, 2900);
+  }, [stopRingtone]);
+
   const resetChat = useCallback(() => {
     chatAbortRef.current?.abort();
     chatAbortRef.current = null;
@@ -542,6 +511,23 @@ export function EvaCallWidget() {
     setCallState("idle");
   };
 
+  // Popup: a live conversation shows "Chamada encerrada" for 1.3 s before closing; a ringing one closes at once.
+  const hangUp = () => {
+    if (callState !== "connected" && callState !== "chat") { closeWidget(); return; }
+    chatAbortRef.current?.abort();
+    chatAbortRef.current = null;
+    setChatBusy(false);
+    setErrorMessage("");
+    requestEnd();
+  };
+  const closeRef = useRef(closeWidget);
+  useEffect(() => { closeRef.current = closeWidget; });
+  useEffect(() => {
+    if (!open || view !== "mini" || callState !== "ended" || errorMessage) return;
+    const timer = window.setTimeout(() => closeRef.current(), 1300);
+    return () => window.clearTimeout(timer);
+  }, [open, view, callState, errorMessage]);
+
   useEffect(() => {
     if (!open) {
       if (wasOpen.current) {
@@ -556,7 +542,7 @@ export function EvaCallWidget() {
     wasOpen.current = true;
     if (view === "mini") {
       // Non-modal card: focus enters it, but normal Tab may leave it.
-      miniRef.current?.querySelector<HTMLButtonElement>('[aria-label="Fechar"]')?.focus({preventScroll:true});
+      miniRef.current?.querySelector<HTMLButtonElement>("[data-eva-end]")?.focus({preventScroll:true});
       return;
     }
     const dialog = fullRef.current;
@@ -673,131 +659,29 @@ export function EvaCallWidget() {
               ? "Não foi possível conectar"
               : "Especialista IA";
 
-  const launcherPrimary = callState === "connected"
-    ? `${config.agentName} · ${secondsLabel(elapsed)}`
-    : callState === "calling" || callState === "permission"
-      ? `Chamando ${config.agentName}…`
-      : callState === "ended"
-        ? "Ligar novamente"
-        : config.launcherText;
-
-  const stageTitle = evaSpeaking
-    ? `${config.agentName} está falando`
-    : callState === "permission"
-      ? "Vamos iniciar a conversa"
-      : callState === "calling"
-        ? `Chamando ${config.agentName}…`
-        : callState === "connected"
-          ? `Você está com a ${config.agentName}`
-          : callState === "ended"
-            ? "Conversa encerrada"
-            : callState === "error"
-              ? "Não foi possível conectar"
-              : `${config.agentName}, especialista IA`;
-
-  // Voice calls stay inside the mini card unless the visitor expands it.
-  const startMiniCall = () => {
-    void beginCall(origin);
-  };
+  const phase: EvaPhase = !open ? "idle" : callState === "permission" || callState === "calling" ? "ringing" : callEnded ? "ended" : "live";
+  const popupStatus = callState === "permission" ? "Permita o microfone" : callState === "calling" ? "Chamando" : callState === "connected" ? "Ao vivo"
+    : callState === "ended" ? "Chamada encerrada" : callState === "error" ? "Não foi possível conectar" : chatBusy ? "Escrevendo…" : "Conversa por texto";
+  const lastUser = transcript.findLastIndex((line) => line.role === "user");
+  const popupMe = callState === "chat" ? transcript[lastUser]?.text : undefined;
+  const popupSay = callState === "connected" ? voiceCaption
+    : callState === "chat" ? (lastUser < 0 ? GREETING : transcript.slice(lastUser + 1).findLast((line) => line.role === "assistant")?.text ?? "") : "";
 
   return (
     <>
-      {!open && launcherReady && (
-        <div data-site20-eva-floating className={`${styles.launcherStack} ${config.position === "left" ? styles.launcherStackLeft : ""}`}>
-          {WHATSAPP_NUMBER && (
-            <a className={styles.launcherWhatsApp}
-              href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Olá! Quero conhecer o Dr. Tasks.")}`}
-              target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.4-4A8 8 0 1 1 20 11.5zM9.3 9.2c.3 2.1 1.8 3.8 3.9 4.5l1.3-1.2 1.5.7" /></svg>
-            </a>
-          )}
-          <button ref={launcherRef} type="button" className={styles.launcher}
-            onClick={() => openPanel("float", "mini")}
-            aria-label={`${launcherPrimary}. Conversar com ${config.agentName}`}
-            aria-haspopup="dialog" aria-expanded={false}>
-            <span className={styles.launcherIcon} aria-hidden="true">
-              <img src="/v82/img/eva-av.webp" width={38} height={38} alt="" />
-              <span className={styles.launcherDot} />
-            </span>
-            <span className={styles.launcherText}><strong>{launcherPrimary}</strong><small>{voiceAvailable ? "Assistente de IA · por voz" : "Atendimento por texto"}</small></span>
-          </button>
-        </div>
-      )}
-
-      {open && view === "mini" && (
-        <section ref={miniRef} data-site20-eva-floating data-site20-eva-mini
-          onKeyDown={event => { if (event.key === "Escape") { event.preventDefault(); event.stopPropagation(); closeWidget(); } }}
-          className={`${styles.mini} ${config.position === "left" ? styles.miniLeft : ""}`}
-          role="dialog"
-          aria-labelledby="eva-mini-title"
-          data-lenis-prevent
-          style={{ "--eva-accent": config.primaryColor } as React.CSSProperties}
-        >
-          <header className={styles.miniHead}>
-            <div>
-              <strong id="eva-mini-title">{config.agentName}</strong>
-              <span>Assistente de IA do Dr. Tasks</span>
-            </div>
-            <div className={styles.miniTools}>
-              <button type="button" onClick={() => setView("full")} aria-label="Expandir" title="Expandir">
-                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7" /></svg>
-              </button>
-              <button type="button" onClick={closeWidget} aria-label="Fechar" title="Fechar">
-                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M6 6l12 12M18 6 6 18" /></svg>
-              </button>
-            </div>
-          </header>
-
-          <div className={`${styles.miniMedia} ${inCall ? styles.miniMediaLive : ""}`}>
-            {inCall && (
-              <span className={`${styles.miniBadge} ${callState === "connected" ? styles.miniBadgeLive : styles.miniBadgeRinging}`} role="status"><i />{callState === "connected" ? `Ao vivo · ${secondsLabel(elapsed)}` : callState === "permission" ? "Permita o microfone" : "Chamando"}</span>
-            )}
-            <img className={`${styles.miniPhoto} ${callState === "calling" || callState === "permission" ? styles.miniPhotoRinging : ""} ${callState === "connected" ? styles.miniPhotoLive : ""}`} src="/v82/img/eva.webp" width={1080} height={740} alt="" aria-hidden="true" />
-            {inCall && <EvaVoiceWave volumeRef={volumeRef} ringing={callState !== "connected"} speaking={evaSpeaking} />}
-            {inCall && callState !== "connected" && <span className={`${styles.miniOrb} ${styles.miniOrbRinging}`} aria-hidden="true" />}
-            {inCall ? (
-              <>
-                <div className={styles.miniCallControls}>
-                  <button type="button" className={`${styles.miniRound} ${muted ? styles.miniRoundOn : ""}`} onClick={toggleMute} disabled={callState !== "connected"} aria-label={muted ? "Ativar microfone" : "Silenciar microfone"} aria-pressed={muted}>
-                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="9" y="3" width="6" height="11" rx="3" /><path d="M5 11a7 7 0 0 0 14 0M12 18v3" />{muted ? <path d="M4 4l16 16" /> : null}</svg>
-                  </button>
-                  <span className={styles.miniCallDivider} aria-hidden="true" />
-                  <button type="button" className={styles.miniHang} onClick={requestEnd} aria-label="Encerrar chamada">Encerrar</button>
-                </div>
-              </>
-            ) : voiceAvailable ? (
-              <button type="button" className={styles.speakNow} onClick={startMiniCall} disabled={chatBusy}>
-                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="9" y="3" width="6" height="11" rx="3" /><path d="M5 11a7 7 0 0 0 14 0M12 18v3" /></svg>
-                {callEnded ? "Ligar de novo" : "Falar agora"}
-              </button>
-            ) : null}
-          </div>
-          {callState === "ended" && <p className={styles.miniNote}>Chamada encerrada · {secondsLabel(elapsed)}</p>}
-          {!voiceAvailable && !inCall && <p className={styles.miniNote}>Voz indisponível neste momento. Continue por texto.</p>}
-          {callState === "ended" && <p className={styles.miniNote}><a href={WHATSAPP_NUMBER ? whatsappUrl() : "/demo"} target={WHATSAPP_NUMBER ? "_blank" : undefined} rel={WHATSAPP_NUMBER ? "noopener noreferrer" : undefined}>Continuar com a equipe</a></p>}
-          {errorMessage && <p className={`${styles.miniNote} ${styles.miniNoteError}`} role="status">{errorMessage}</p>}
-
-          {inCall && <EvaVoiceCaption text={callState === "connected" ? voiceCaption : ""} />}
-          {(!inCall || (callState === "connected" && voiceCaption)) && <div className={styles.miniActions}>
-            <a href="/demo" onClick={() => { closeWidget(); analytics("mini_demo_click"); }}>Agendar demonstração</a>
-            <a href="/planos" onClick={closeWidget}>Ver planos</a>
-          </div>}
-
-          <form className={styles.miniComposer} onSubmit={(event) => { if (!inCall) setView("full"); void sendChat(event); }}>
-            <input value={chatInput} onChange={(event) => setChatInput(event.target.value)} placeholder={`Escreva para a ${config.agentName}`} maxLength={300} aria-label={`Mensagem para ${config.agentName}`} />
-            {voiceAvailable && !inCall && (
-              <button type="button" className={styles.miniMic} onClick={startMiniCall} disabled={inCall || chatBusy} aria-label="Falar por voz">
-                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="9" y="3" width="6" height="11" rx="3" /><path d="M5 11a7 7 0 0 0 14 0M12 18v3" /></svg>
-              </button>
-            )}
-            <button type="submit" className={styles.miniSend} disabled={chatBusy || !chatInput.trim() || callState === "permission" || callState === "calling"} aria-label="Enviar">
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
-            </button>
-          </form>
-
-          <p className={styles.miniLegal}>A Eva apresenta o produto. Voz e mensagens podem ser processadas pelo provedor de IA. Não envie senhas nem dados de clientes. Veja nossa <a href="/privacidade">Política de Privacidade</a>.</p>
-        </section>
-      )}
+      <EvaPopup phase={phase} open={open} full={open && view === "full"} left={config.position === "left"} name={config.agentName}
+        status={popupStatus} elapsed={callState === "connected" ? secondsLabel(elapsed) : ""}
+        say={popupSay} me={popupMe} warning={errorMessage}
+        voice={voiceAvailable} inVoiceCall={voiceAvailable && inCall} speaking={evaSpeaking} muted={muted}
+        busy={chatBusy || !chatInput.trim()} input={chatInput} volumeRef={volumeRef} launcherRef={launcherRef} panelRef={miniRef}
+        onCall={() => { openPanel("float", "mini"); if (voiceAvailable) void beginCall("float"); else ringText(); }}
+        onHang={hangUp} onMute={toggleMute} onInput={setChatInput} onSubmit={(event) => void sendChat(event)}
+        actions={<>
+          {callState === "error" && voiceAvailable && <button type="button" onClick={() => void beginCall(origin)}>Ligar de novo</button>}
+          {handoff && WHATSAPP_NUMBER && <a href={whatsappUrl()} target="_blank" rel="noopener noreferrer" onClick={() => analytics("whatsapp_handoff_click")}>Falar com a equipe</a>}
+          <a href="/demo" onClick={() => { closeWidget(); analytics("mini_demo_click"); }}>Solicitar demonstração</a>
+          <a href="/planos" onClick={closeWidget}>Ver planos</a>
+        </>} />
 
       {open && view === "full" && (
         <dialog ref={fullRef} className={`${styles.layer} ${styles.sheetLayer} ${styles.nativeDialog}`}

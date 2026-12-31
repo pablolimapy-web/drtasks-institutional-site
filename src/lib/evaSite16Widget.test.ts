@@ -28,7 +28,7 @@ test("SITE16: chat leaves no stale update after closing and no untrusted chat id
 test("SITE16: fallback responses clearly identified and no personal handoff text in URL", () => {
   assert.match(widget, /source: "guide"/);
   assert.match(widget, /Guia do site · resposta predefinida/);
-  assert.match(widget, /Voz indisponível neste momento/);
+  assert.match(read("../components/eva/EvaPopup.tsx"), /Voz indisponível neste momento/);
   const handoff = widget.slice(widget.indexOf("function whatsappUrl"), widget.indexOf("type DataLayerWindow"));
   assert.doesNotMatch(handoff, /nome|motivo|transcript|telefone/);
   assert.doesNotMatch(widget, /Especialista Dr.Tasks · online/);

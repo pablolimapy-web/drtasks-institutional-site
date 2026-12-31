@@ -14,7 +14,7 @@ export const metadata = createPageMetadata(
 export default function FluxosGuidePage() {
   return (
     <>
-      <Header />
+      <Header dark />
       <main id="v82-main" tabIndex={-1} className={styles.page}>
         <section className={styles.articleHero}>
           <div className={`container ${styles.articleHeroInner}`}>

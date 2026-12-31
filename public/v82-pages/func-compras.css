@@ -624,3 +624,14 @@
 
 .v82-detail[data-page="func-compras"] .mb[hidden]{display:none!important}
 .v82-detail[data-page="func-compras"] .vf-a .v82-lead-copy{margin:0}
+/* Prototype rules missing from the first import (scripts/fix-v82-missing-styles.mjs). */
+.v82-detail[data-page="func-compras"] .vc-q{display:flex;flex-wrap:wrap;gap:8px;margin-top:-6px}
+.v82-detail[data-page="func-compras"] .vc-q button{height:38px;padding:0 14px;border-radius:999px;border:1px solid #C9D5E8;background:#fff;color:#1E3A8A;font:650 14px Inter,sans-serif;cursor:pointer}
+.v82-detail[data-page="func-compras"] .vc-q button[aria-pressed=true]{background:#2563EB;border-color:#2563EB;color:#fff}
+.v82-detail[data-page="func-compras"] .vc-q button:focus-visible{outline:2px solid #2563EB;outline-offset:2px}
+.v82-detail[data-page="func-compras"] .vc-r .vc-hn{font-size:14.5px;color:#33435C}
+.v82-detail[data-page="func-compras"] .vc-r .vc-pg{font-size:15px;font-weight:650;color:#0B1F3A}
+@media(prefers-reduced-motion:no-preference){
+.v82-detail[data-page="func-compras"] .vc-q button{transition:background .2s,border-color .2s,color .2s,transform .3s cubic-bezier(.34,1.56,.64,1)}
+.v82-detail[data-page="func-compras"] .vc-q button[aria-pressed=true]{transform:scale(1.04)}
+}

@@ -23,3 +23,4 @@
 }
 body:has([data-site20-eva-mini]) .s19-cookie-notice,body:has(.v82-drawer:not([hidden])) .s19-cookie-notice{visibility:hidden}
 .s19-cookie-page{padding-top:calc(var(--v82-header-height,76px) + 44px)}
+.s19-cookie-notice p a{color:#174da8;text-decoration:underline}

@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
-import { attachSmoothScroll, bypassSmoothScroll, shouldHideHeader } from "../components/motion/v82Scroll.ts";
+import { attachSmoothScroll, bypassSmoothScroll } from "../components/motion/v82Scroll.ts";
 import type { LenisOptions } from "../components/motion/v82Scroll.ts";
 
 const read = (path: string) => readFileSync(path, "utf8");
@@ -13,13 +13,10 @@ test("SITE10: the original local Lenis v82 bundle is intact and uses no external
   assert.match(read("src/components/motion/v82Scroll.ts"), /script\.src = "\/v82-motion\/lenis\.min\.js"/);
 });
 
-test("SITE10: directional header respects threshold, upward motion, focus and open menu", () => {
-  assert.equal(shouldHideHeader(399, 200, false, false), false);
-  assert.equal(shouldHideHeader(500, 490, false, false), true);
-  assert.equal(shouldHideHeader(500.5, 500, true, false), true);
-  assert.equal(shouldHideHeader(450, 500, true, false), false);
-  assert.equal(shouldHideHeader(700, 650, true, true), false);
-  assert.equal(shouldHideHeader(0, 700, true, false), false);
+test("SITE10: the header stays fixed while scrolling (no hide-on-scroll)", () => {
+  assert.match(read("src/app/site-v82.css"), /\.v82-header\{position:fixed;inset:0 0 auto;/);
+  for (const file of ["src/components/motion/SiteV82Motion.tsx", "src/components/motion/v82Scroll.ts", "src/components/motion/v82-motion.css"])
+    assert.doesNotMatch(read(file), /scroll-hidden|DirectionalHeader|shouldHideHeader/, file);
 });
 
 test("SITE10: wheel handling excludes dialogs, menus and editable controls", () => {

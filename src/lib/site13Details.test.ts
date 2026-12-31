@@ -15,15 +15,15 @@ const manifest = JSON.parse(read("scripts/site12-assets.json")).assets;
 const embedded = JSON.parse(read("src/lib/site13/embedded-assets.json"));
 const imported = new Set<string>([...Object.keys(oldManifest).map(k=>"v82/"+k),...Object.values(manifest).map((v:any)=>v.target),...Object.keys(embedded)]);
 
-test("SITE13: 34 page summaries are local, unique, lazy and match SITE12 reference including 33 transcripts",()=>{
+test("SITE13: 34 page summaries are local, unique, lazy and match SITE12 reference including every transcript",()=>{
   assert.equal(Object.keys(narrations).length,34);
   assert.equal(new Set(Object.values(narrations).map(n=>n.src)).size,34);
-  assert.equal(Object.values(narrations).filter(n=>n.transcript.length>0).length,33);
+  assert.equal(Object.values(narrations).filter(n=>n.transcript.length>0).length,34);
   for(const [key,n] of Object.entries(narrations)){
     const r=reference.find((page:any)=>page.reference===(key==="home"?"index.html":key+".html"));
     assert.equal(n.src,"/"+manifest[r.summaryAudio].target,key);
     assert.ok(n.label.length>10 && existsSync("public"+n.src),key);
-    if(key!=="home")assert.ok(n.transcript.length>150,key);
+    assert.ok(n.transcript.length>150,key);
   }
   assert.match(read("src/components/PageNarration.tsx"),/preload="none"/);
   assert.doesNotMatch(read("src/components/PageNarration.tsx"),/autoPlay/);
@@ -138,10 +138,21 @@ test("SITE13 FIX01: the header reproduces the reference order, blue speaker and 
   assert.match(component,/className="site13-sound-wave-one"/);
   assert.match(component,/audio.current\?\.play\(\)/);
   assert.match(component,/audio.current\?\.pause\(\)/);
-  assert.match(component,/Ler transcrição/);
+  assert.match(component,/Ler a transcrição do áudio/);
+  assert.match(component,/className="site13-transcript-toggle"[^>]*/);
+  assert.doesNotMatch(component,/<audio[^>]*controls/);
   const css=read("src/app/site-v82.css");
   assert.match(css,/\.site13-summary-trigger\{[^}]*background:#2563EB;color:#fff/);
   assert.match(css,/site13-header-audio-ring 1\.4s ease-out infinite/);
   assert.match(css,/animation-delay:\.7s/);
   assert.match(css,/@media\(prefers-reduced-motion:reduce\)\{\.site13-summary-trigger[^}]*animation:none!important/);
+});
+
+test("Áudio do topo: blog e todos os artigos com áudio têm transcrição revisada",()=>{
+  const transcripts=JSON.parse(read("src/lib/site17/transcripts.json")) as Record<string,string>;
+  assert.equal(Object.keys(transcripts).length,26);
+  for(const [key,text] of Object.entries(transcripts)){
+    assert.ok(reference.find((p:any)=>p.reference===key)?.summaryAudio,key);
+    assert.ok(text.length>150,key);assert.equal(text.split("Dr. Tasks. Feito por quem constrói").length,2,key);
+  }
 });

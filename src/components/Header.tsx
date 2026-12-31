@@ -22,7 +22,9 @@ const whatsapp = normalizeWhatsAppNumber(process.env.NEXT_PUBLIC_EVA_WHATSAPP_NU
 function Chevron() { return <svg className="v82-chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" /></svg>; }
 function Icon({ path }: { path: string }) { return <span className="v82-menu-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={path}/></svg></span>; }
 
-export function Header({ summary }: { summary?: PageSummary } = {}) {
+export type LaunchOffer = { long: string[]; short: string[] };
+/** `dark`: for pages that open with a dark background. */
+export function Header({ summary, offer, dark = false }: { summary?: PageSummary; offer?: LaunchOffer; dark?: boolean } = {}) {
   const campaign=januaryCampaignLink(process.env.NEXT_PUBLIC_JANUARY_CAMPAIGN_ENABLED,"menu");
   const [open, setOpen] = useState<Menu | null>(null);
   const [mobile, setMobile] = useState(false);
@@ -100,7 +102,8 @@ export function Header({ summary }: { summary?: PageSummary } = {}) {
     return () => { restore(); release(); };
   }, [mobile]);
   return <>
-    <header ref={root} data-mobile-open={mobile} className={`v82-header${scrolled ? " is-scrolled" : ""}${open || mobile ? " menu-open" : ""}`}>
+    <header ref={root} data-mobile-open={mobile} className={`v82-header${dark ? " is-dark" : ""}${scrolled ? " is-scrolled" : ""}${open || mobile ? " menu-open" : ""}`}>
+      {offer && <Link className="v82-ofb" href="/planos" onClick={close}><span className="l"><b>{offer.long[0]}</b> {offer.long[1]}</span><span className="c"><b>{offer.short[0]}</b> {offer.short[1]}</span><span className="ar" aria-hidden="true">→</span></Link>}
       <div className="v82-wrap v82-header-row">
         <Link href="/" className="v82-brand" onClick={close} aria-label="Dr. Tasks, gestão de obras e manutenção. Início"><V82Brand/><small>Gestão de obras e manutenção</small></Link>
         <nav aria-label="Navegação principal" className="v82-desktop-nav">

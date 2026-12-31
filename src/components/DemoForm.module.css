@@ -100,3 +100,14 @@
 .v82 .channelNote{color:#5b6b82}
 :global(.v82-detail.noite) .v82 .channelNote{color:#c2cfe3}
 @media(max-width:520px){.channelActions>*{width:100%;min-width:0}}
+
+/* Lead form: consent box and the hidden anti-bot field. */
+.consent{display:grid;grid-template-columns:auto 1fr;gap:6px 10px;align-items:start;font-size:12.5px;line-height:1.5;color:#536377}
+.consent input{width:18px;height:18px;margin:1px 0 0;accent-color:#2563eb}
+.consent label{cursor:pointer}
+.consent a{text-decoration:underline}
+.consent .error{grid-column:2}
+.v82 .consent{color:#5b6b82;font-size:13px}
+:global(.v82-detail.noite) .v82 .consent{color:#c2cfe3}
+.footer p a{text-decoration:underline}
+.honeypot{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}

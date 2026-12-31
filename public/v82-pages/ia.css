@@ -307,7 +307,11 @@
 .v82-extra[data-page="ia"] :is(a,button,input,summary):focus-visible{outline:3px solid #60a5fa;outline-offset:3px}
 .v82-extra[data-page="ia"] [hidden]{display:none!important}
 .v82-extra[data-page="ia"] [id]{scroll-margin-top:calc(var(--v82-header-height) + 20px)}
-.v82-extra[data-page="ia"] .crumb{position:relative}
-.v82-extra[data-page="ia"] .crumb .tx-g{display:inline-flex;vertical-align:middle;margin-left:10px}
-.v82-extra[data-page="ia"] .crumb .tx-g .hs-snd{margin:0}
-.v82-extra[data-page="ia"] .crumb .tx-p{top:calc(100% + 10px)}
+/* The transcript toggle sits inside the window bar, beside the sound button, so the window top lines up with the chat card. */
+.v82-extra[data-page="ia"] .ix-g>div:last-child{position:relative;min-width:0}
+.v82-extra[data-page="ia"] .ia-txl{position:absolute;top:7px;right:48px;z-index:6;margin:0}
+.v82-extra[data-page="ia"] .ix-bar span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding-right:62px}
+/* Where the seven tabs fit on one row, the row fills the demo width, so its right edge meets the window's. */
+@media (min-width:1220px){.v82-extra[data-page="ia"] .ix-tabs button{flex:1 1 auto}}
+/* Side by side, the window card grows with the chat card (the screen keeps its 16:10 ratio, so the swarm boxes stay on target), so both columns end on the same line. */
+@media (min-width:901px){.v82-extra[data-page="ia"] .ix-g>div:last-child{display:flex;flex-direction:column}.v82-extra[data-page="ia"] .ix-win{flex:1}}

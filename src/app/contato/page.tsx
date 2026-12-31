@@ -13,7 +13,7 @@ export const metadata = createPageMetadata(
 export default function ContactPage() {
   return (
     <>
-      <Header />
+      <Header dark />
       <main id="v82-main" tabIndex={-1} className={styles.page}>
         <section className={styles.contactHero}>
           <div className={`container ${styles.contactHead}`}>

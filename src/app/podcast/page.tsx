@@ -19,7 +19,7 @@ export const metadata = {
 
 export default function PodcastPage() {
   return <>
-    <Header/>
+    <Header dark />
     <main id="v82-main" tabIndex={-1} className="site18-podcast">
       <section className="p18-hero">
         <div className="p18-wrap">

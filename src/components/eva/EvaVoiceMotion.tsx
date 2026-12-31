@@ -1,15 +1,17 @@
 "use client";
 
-import { useEffect, useRef, type RefObject, type CSSProperties } from "react";
-import styles from "./EvaCallWidget.module.css";
+import { useEffect, useRef, useState, type RefObject } from "react";
 
-/** The v82 three-layer wave, driven by the SDK's actual remote audio level. */
-export function EvaVoiceWave({ volumeRef, ringing, speaking }: {
+/** The v82 three-layer wave: the SDK's real remote level in a call, the prototype's speech curve while text is revealed. */
+export function EvaVoiceWave({ volumeRef, ringing, speaking, reading = false }: {
   volumeRef: RefObject<number>;
   ringing: boolean;
   speaking: boolean;
+  reading?: boolean;
 }) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
+  const mode = useRef({ ringing, speaking, reading });
+  useEffect(() => { mode.current = { ringing, speaking, reading }; }, [ringing, speaking, reading]);
   useEffect(() => {
     const canvas = canvasRef.current;
     if (!canvas) return;
@@ -29,7 +31,9 @@ export function EvaVoiceWave({ volumeRef, ringing, speaking }: {
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       ctx.clearRect(0, 0, w, h);
       const t = ts / 1000;
-      const target = motion.matches ? 0 : ringing ? .035 : speaking ? Math.max(.025, volumeRef.current) : 0;
+      const { ringing, speaking, reading } = mode.current;
+      const target = motion.matches ? .045 : ringing ? .1 : speaking ? Math.max(.025, volumeRef.current)
+        : reading ? .35 + .65 * Math.abs(Math.sin(t * 5.1) * Math.sin(t * 1.7 + 1) + .25 * Math.sin(t * 11)) : .045;
       level += (target - level) * .14;
       if (w > 0 && h > 0) {
         const layers = [
@@ -68,15 +72,41 @@ export function EvaVoiceWave({ volumeRef, ringing, speaking }: {
       motion.removeEventListener("change", refresh);
       document.removeEventListener("visibilitychange", refresh);
     };
-  }, [volumeRef, ringing, speaking]);
-  return <canvas className={styles.miniVoiceWave} ref={canvasRef} aria-hidden="true" />;
+  }, [volumeRef]);
+  return <canvas className="eva-wave" ref={canvasRef} aria-hidden="true" />;
 }
 
-/** Only actual provider transcript text is revealed; never invent a greeting. */
-export function EvaVoiceCaption({ text }: { text: string }) {
-  return <p className={styles.miniVoiceCaption} aria-live="polite">
-    {text.split(/\s+/).filter(Boolean).map((word, index) => (
-      <span key={`${index}-${word}`} style={{ "--eva-word-delay": `${Math.min(index * 35, 210)}ms` } as CSSProperties}>{word}{" "}</span>
-    ))}
+/**
+ * Caption revealed word by word, 210 ms each as in the prototype. Only text it receives is shown.
+ * A growing live transcript continues from the words already on screen instead of starting over.
+ */
+export function EvaVoiceCaption({ text, me, onReading }: { text: string; me?: string; onReading?: (reading: boolean) => void }) {
+  const words = text.split(/\s+/).filter(Boolean);
+  const [shown, setShown] = useState(0);
+  const shownRef = useRef(0);
+  const previous = useRef<string[]>([]);
+  const report = useRef(onReading);
+  useEffect(() => { report.current = onReading; }, [onReading]);
+  useEffect(() => {
+    const next = text.split(/\s+/).filter(Boolean);
+    let same = 0;
+    while (same < next.length && next[same] === previous.current[same]) same++;
+    previous.current = next;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) { shownRef.current = next.length; setShown(next.length); if (next.length) report.current?.(false); return; }
+    let count = Math.min(shownRef.current, same);
+    const show = (value: number) => { shownRef.current = value; setShown(value); };
+    show(count);
+    if (!next.length) return;
+    report.current?.(true);
+    const timer = window.setInterval(() => {
+      count += 1;
+      show(count);
+      if (count >= next.length) { window.clearInterval(timer); report.current?.(false); }
+    }, 210);
+    return () => window.clearInterval(timer);
+  }, [text]);
+  return <p className="eva-say" aria-live="polite">
+    {me && <span className="me on">Você: {me}</span>}
+    {words.map((word, index) => <span key={index} className={index < shown ? "on" : undefined}>{word}{" "}</span>)}
   </p>;
 }

@@ -26,7 +26,7 @@ test("SITE08: original SVG and scoped drawing, no prototype auth script",()=>{
 test("SITE09: plan preview is reachable, draft and checkout remain noindex",()=>{
  assert.doesNotMatch(read("next.config.mjs"),/source:\s*["']\/planos["']/);assert.ok(existsSync("src/app/planos/page.tsx"));
  assert.match(read("src/app/checkout/page.tsx"),/index: false, follow: false/);
- const sitemap=read("src/app/sitemap.ts");assert.match(sitemap,/publishedRoutes\.filter/);assert.match(sitemap,/v82Pages\.map/);assert.match(sitemap,/"\/login", "\/privacidade", "\/termos"/);
+ const sitemap=read("src/app/sitemap.ts");assert.match(sitemap,/publishedRoutes\.filter/);assert.match(sitemap,/v82Pages\.map/);assert.match(sitemap,/new Set\(\["\/login"\]\)/);for(const p of ["/planos","/privacidade","/termos"])assert.ok(sitemap.includes(`"${p}"`),p);
 });
 test("SITE09: 45 reference pages have local route inventory and all staged media are present",()=>{
  const all=[...readdirSync("src/lib/v82-pages").map(f=>`src/lib/v82-pages/${f}`),...readdirSync("src/lib/v82-extra").map(f=>`src/lib/v82-extra/${f}`)];assert.equal(all.length+2,45);

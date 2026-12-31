@@ -28,13 +28,6 @@ export function loadLenis(): Promise<LenisConstructor> {
   return loading;
 }
 
-export function shouldHideHeader(scroll: number, previous: number, hidden: boolean, blocked: boolean): boolean {
-  if (blocked || scroll <= 400) return false;
-  if (scroll > previous + 1) return true;
-  if (scroll < previous - 1) return false;
-  return hidden;
-}
-
 export function bypassSmoothScroll(node: HTMLElement): boolean {
   return node.matches("dialog, [role=dialog], .v82-mega, .v82-drawer, input, select, textarea, [contenteditable], [data-lenis-prevent]");
 }
@@ -87,21 +80,4 @@ export function attachSmoothScroll(Lenis: LenisConstructor, updateTriggers: () =
     if (["ArrowUp", "ArrowDown", "PageUp", "PageDown", "Home", "End", " ", "Tab"].includes(event.key)) lenis.reset();
   }, {signal: abort.signal});
   return () => { abort.abort(); observer.disconnect(); temporaryFocusTargets.forEach(target => target.removeAttribute("tabindex")); off(); lenis.destroy(); };
-}
-
-export function attachDirectionalHeader(header: HTMLElement) {
-  let previous = Math.max(0, window.scrollY), hidden = false;
-  const update = () => {
-    const scroll = Math.max(0, window.scrollY);
-    const blocked = header.classList.contains("menu-open") || header.matches(":focus-within") || header.querySelector('.site13-summary-trigger[aria-expanded="true"]') !== null || document.body.style.overflow === "hidden";
-    hidden = shouldHideHeader(scroll, previous, hidden, blocked);
-    header.classList.toggle("v82-scroll-hidden", hidden);
-    previous = scroll;
-  };
-  const show = () => { hidden = false; if (header.classList.contains("v82-scroll-hidden")) header.classList.remove("v82-scroll-hidden"); };
-  window.addEventListener("scroll", update, {passive: true});
-  header.addEventListener("focusin", show);
-  const observer = new MutationObserver(() => { if (header.classList.contains("menu-open")) show(); });
-  observer.observe(header, {attributes: true, attributeFilter: ["class"]});
-  return () => { window.removeEventListener("scroll", update); header.removeEventListener("focusin", show); observer.disconnect(); show(); };
 }

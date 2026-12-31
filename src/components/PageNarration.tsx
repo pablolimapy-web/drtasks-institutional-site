@@ -8,14 +8,8 @@ export function PageNarration({ summary }: { summary: PageSummary }) {
   const [playing, setPlaying] = useState(false);
   const [failed, setFailed] = useState(false);
   const root = useRef<HTMLDivElement>(null);
-  const button = useRef<HTMLButtonElement>(null);
+  const toggle = useRef<HTMLButtonElement>(null);
   const audio = useRef<HTMLAudioElement>(null);
-
-  function close(restoreFocus = false) {
-    audio.current?.pause();
-    setOpen(false);
-    if (restoreFocus) button.current?.focus();
-  }
 
   useEffect(() => {
     const player = audio.current;
@@ -24,44 +18,51 @@ export function PageNarration({ summary }: { summary: PageSummary }) {
     const onPause = () => setPlaying(false);
     const onError = () => { setFailed(true); setPlaying(false); };
     const hide = () => { if (document.hidden) player.pause(); };
+    // The /ia demo announces its own voice with this event; only one narration at a time.
+    const other = (event: Event) => { if ((event as CustomEvent).detail !== "topo") player.pause(); };
     player.addEventListener("play", onPlay);
     player.addEventListener("pause", onPause);
     player.addEventListener("ended", onPause);
     player.addEventListener("error", onError);
     document.addEventListener("visibilitychange", hide);
+    document.addEventListener("drt-audio", other);
     return () => {
       player.removeEventListener("play", onPlay);
       player.removeEventListener("pause", onPause);
       player.removeEventListener("ended", onPause);
       player.removeEventListener("error", onError);
       document.removeEventListener("visibilitychange", hide);
+      document.removeEventListener("drt-audio", other);
       player.pause();
     };
   }, [summary.src]);
 
+  // The transcript is independent of the audio: closing it never stops the narration.
   useEffect(() => {
     if (!open) return;
     const outside = (event: PointerEvent) => {
-      if (event.target instanceof Node && !root.current?.contains(event.target)) close();
+      if (event.target instanceof Node && !root.current?.contains(event.target)) setOpen(false);
+    };
+    const escape = (event: KeyboardEvent) => {
+      if (event.key === "Escape") { setOpen(false); toggle.current?.focus(); }
     };
     document.addEventListener("pointerdown", outside);
+    document.addEventListener("keydown", escape);
     return () => {
       document.removeEventListener("pointerdown", outside);
+      document.removeEventListener("keydown", escape);
     };
   }, [open]);
 
-  return <div ref={root} className="site13-page-narration"
-    onKeyDown={event => {
-      if (open && event.key === "Escape") { event.preventDefault(); event.stopPropagation(); close(true); }
-    }}
-    onBlur={event => { if (open && event.relatedTarget && !event.currentTarget.contains(event.relatedTarget)) close(); }}>
-    <button ref={button} className="site13-summary-trigger" type="button" aria-label={summary.label}
-      title={playing ? "Parar a narração" : summary.label} aria-controls="site13-page-summary" aria-expanded={open} aria-pressed={playing}
+  const label = playing ? "Parar o áudio" : summary.label;
+  return <div ref={root} className="site13-page-narration">
+    <button className="site13-summary-trigger" type="button" aria-label={label} title={label} aria-pressed={playing}
       onClick={() => {
-        if (open) { close(); return; }
-        setOpen(true);
-        // Only an explicit user gesture starts narration. Failure leaves the accessible player available.
-        void audio.current?.play().catch(() => setFailed(true));
+        if (playing) { audio.current?.pause(); return; }
+        document.dispatchEvent(new CustomEvent("drt-audio", { detail: "topo" }));
+        if (audio.current) audio.current.currentTime = 0;
+        // Only an explicit user gesture starts narration. A pause while loading rejects with AbortError.
+        void audio.current?.play().catch(error => { if (error?.name !== "AbortError") setFailed(true); });
       }}>
       {playing ? (
         <svg className="site13-speaker-stop" width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -75,11 +76,14 @@ export function PageNarration({ summary }: { summary: PageSummary }) {
         </svg>
       )}
     </button>
-    <div id="site13-page-summary" className="site13-summary-panel" hidden={!open}>
-      <div className="site13-summary-heading"><strong>{summary.label}</strong><button type="button" aria-label="Fechar narração" onClick={() => close(true)}>×</button></div>
-      <audio ref={audio} data-site13-audio="summary" src={summary.src} preload="none" controls aria-label={summary.label}/>
-      {failed && <p role="status">Não foi possível iniciar o áudio. Tente reproduzir novamente pelo controle.</p>}
-      {summary.transcript && <details><summary>Ler transcrição</summary><p>{summary.transcript}</p></details>}
-    </div>
+    <audio ref={audio} data-site13-audio="summary" src={summary.src} preload="none"/>
+    {summary.transcript && <>
+      <button ref={toggle} className="site13-transcript-toggle" type="button" aria-label="Ler a transcrição do áudio" title="Ler a transcrição do áudio"
+        aria-controls="site13-page-transcript" aria-expanded={open} onClick={() => setOpen(value => !value)}><span aria-hidden="true">Aa</span></button>
+      <div id="site13-page-transcript" className="site13-summary-transcript" role="region" aria-label="Transcrição do áudio" tabIndex={0} hidden={!open}>
+        <b>Transcrição do áudio</b><p>{summary.transcript}</p>
+      </div>
+    </>}
+    {failed && <p className="site13-audio-error" role="status">Não foi possível tocar o áudio. Tente de novo.</p>}
   </div>;
 }

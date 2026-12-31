@@ -28,7 +28,7 @@ test("SITE03/04: screenshot paths and per-page styles exist in the imported sour
 });
 test("SITE03/04: trusted reference markup excludes scripts, embedded frames, inline handlers and simulated lead forms",()=>{
   for(const p of pages) assert.doesNotMatch(markup(p),/<(?:script|iframe|form|object|embed)\b|\son[a-z]+\s*=|javascript:|Pedido recebido\./i,p.key);
-  const component=readFileSync("src/components/v82-details/V82DetailPage.tsx","utf8");assert.match(component,/<DemoForm variant="v82"\s*\/>/);assert.match(component,/NEXT_PUBLIC_V82_LAUNCH_OFFER/);assert.match(component,/<Header summary=\{pageSummary\(page.key\)\}\s*\/>/);assert.match(component,/<Footer\s*\/>/);
+  const component=readFileSync("src/components/v82-details/V82DetailPage.tsx","utf8");assert.match(component,/<DemoForm variant="v82"\s*\/>/);assert.match(component,/NEXT_PUBLIC_V82_LAUNCH_OFFER/);assert.match(component,/<Header summary=\{pageSummary\(page.key\)\} dark=\{page\.night\}\s*\/>/);assert.match(component,/<Footer\s*\/>/);
 });
 test("SITE03/04: desktop and phone timelines reference actual captured frames and Kanban has all original screenshot states",()=>{
  assert.equal(pages.filter(p=>p.dpData).length,27);assert.equal(pages.filter(p=>p.phData).length,3);

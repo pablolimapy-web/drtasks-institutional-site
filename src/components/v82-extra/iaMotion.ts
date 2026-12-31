@@ -18,7 +18,7 @@ export function attachIaDemo(main: HTMLElement): () => void {
   const on: On = (target, type, fn, capture = false) => target?.addEventListener(type, fn, { signal: life.signal, capture });
   const disposers: (() => void)[] = [];
   const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
-  disposers.push(attachPitch(main, on), attachTranscripts(main, on));
+  disposers.push(attachTranscripts(main, on));
   const root = main.querySelector<HTMLElement>("#ix");
   if (root) disposers.push(attachDemo(root, on, reduced));
   return () => { life.abort(); disposers.forEach(dispose => dispose()); };
@@ -201,33 +201,6 @@ function attachDemo(root: HTMLElement, on: On, reduced: MediaQueryList): () => v
     QB.classList.remove("mv");
     V.querySelectorAll("img:not([data-k='bancos'])").forEach(x => x.remove());
   };
-}
-
-// Pitch narration of the page (#hskjs): one audio at a time, stopped by any audible video or other narration.
-function attachPitch(main: HTMLElement, on: On): () => void {
-  const b = main.querySelector<HTMLButtonElement>(".hs-snd");
-  if (!b) return () => {};
-  const label = b.querySelector("span")!, idle = label.textContent ?? "";
-  let a: HTMLAudioElement | null = null;
-  const off = () => { a?.pause(); b.setAttribute("aria-pressed", "false"); label.textContent = b.title = idle; };
-  on(b, "click", e => {
-    e.stopImmediatePropagation();
-    if (b.getAttribute("aria-pressed") === "true") { off(); return; }
-    if (!a) { a = new Audio(b.dataset.src); a.preload = "auto"; a.addEventListener("ended", off); }
-    document.querySelectorAll("video").forEach(v => { if (!v.muted && !v.paused) v.pause(); });
-    document.dispatchEvent(new CustomEvent("drt-audio", { detail: "topo" }));
-    try { a.currentTime = 0; } catch { /* not loaded yet */ }
-    b.setAttribute("aria-pressed", "true"); label.textContent = b.title = "Parar o áudio";
-    a.play()?.catch?.(off);
-  }, true);
-  const audibleVideo = (e: Event) => { const t = e.target; if (t instanceof HTMLVideoElement && !t.muted && !t.paused) off(); };
-  on(document, "play", audibleVideo, true);
-  on(document, "volumechange", audibleVideo, true);
-  on(document, "drt-audio", e => { if ((e as CustomEvent).detail !== "topo") off(); });
-  on(window, "site13:pause-narration", off);
-  on(window, "site16:eva-voice", e => { if ((e as CustomEvent<boolean>).detail === true) off(); });
-  on(window, "pagehide", off);
-  return off;
 }
 
 // Transcripts (#txjs): Escape or a click outside closes them.

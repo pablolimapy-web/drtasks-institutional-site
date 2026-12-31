@@ -12,7 +12,7 @@ export function V82DetailPage({ page }: { page: V82Page }) {
   return <>
     <link rel="stylesheet" href={`/v82-pages/${page.key}.css`} precedence="v82-details" />
     <link rel="stylesheet" href="/v82-pages/site13.css" precedence="v82-details" />
-    <Header summary={pageSummary(page.key)} />
+    <Header summary={pageSummary(page.key)} dark={page.night} />
     <main id="v82-main" tabIndex={-1} className={`v82-detail${page.night ? " noite" : ""}`} data-page={page.key}>
       {page.sections.map((section, i) => {
         if (section.kind === "demo") return <section className="vf" id="demo" key={i}>

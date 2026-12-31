@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { gsap } from "gsap";
 import { attachV82Reveal } from "./v82Reveal";
-import { attachDirectionalHeader, attachSmoothScroll, loadLenis } from "./v82Scroll";
+import { attachSmoothScroll, loadLenis } from "./v82Scroll";
 import "./v82-motion.css";
 
 export function SiteV82Motion() {
@@ -26,8 +26,7 @@ export function SiteV82Motion() {
         gsap.registerPlugin(ScrollTrigger);
         const root = document.querySelector<HTMLElement>(".v82-home, main.v82-detail, main.v82-extra");
         if(root) dispose.push(attachV82Reveal(root));
-        const header = document.querySelector<HTMLElement>(".v82-header");
-        if(header) dispose.push(attachDirectionalHeader(header));
+        // The header stays fixed at the top while scrolling, as in the v82 prototype (no hide-on-scroll).
         // Use the exact original Lenis browser bundle, without a remote CDN.
         void loadLenis().then(Lenis => {
           if(token !== generation || reduced.matches) return;

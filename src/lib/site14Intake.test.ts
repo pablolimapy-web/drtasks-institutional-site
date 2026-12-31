@@ -2,13 +2,13 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import {existsSync,readFileSync} from "node:fs";
 import {retiredIntakeResponse} from "./retiredIntake.ts";
-import {GET,POST} from "../app/api/leads/route.ts";
 import {POST as EVA_POST} from "../app/api/eva/lead/route.ts";
 import {contactChannels,contactDraft,normalizeContactEmail} from "./institutionalChannels.ts";
 
 const read=(p:string)=>readFileSync(p,"utf8");
-test("SITE19 replaces SITE14: legacy intake is permanently closed independent of environment",async()=>{
-  for(const handler of [GET,POST,EVA_POST,retiredIntakeResponse]){
+// The Eva lead endpoint stays closed; the site's own lead form now posts to /api/leads (see leadCapture.test.ts).
+test("SITE19 replaces SITE14: legacy Eva intake is permanently closed independent of environment",async()=>{
+  for(const handler of [EVA_POST,retiredIntakeResponse]){
     const result=handler();assert.equal(result.status,410);assert.equal(result.headers.get("Cache-Control"),"no-store");assert.equal((await result.json()).accepted,false);
   }
   assert.doesNotMatch(read("src/lib/retiredIntake.ts"),/fetch\(|process\.env|\.json\(\).*request/);
@@ -27,12 +27,11 @@ test("SITE19 career contact stays unavailable unless a dedicated approved channe
   const c=contactChannels("career",{careersEnabled:"true",careersEmail:"jobs@example.org"});
   assert.equal(c.length,1);assert.match(c[0].href,/^mailto:jobs@example.org\?/);
 });
-test("SITE19 prepares an optional local draft without copying answers to a channel URL",()=>{
+test("SITE19 local draft never copies answers to a channel URL; the lead form keeps answers out of browser storage",()=>{
   const draft=contactDraft("demo","Construção civil","1–10","Detalhe local");
   assert.match(draft,/Detalhe local/);assert.match(draft,/Segmento: Construção civil/);
   assert.ok(!contactChannels("demo",{whatsapp:"5543999999999"}).some(c=>c.href.includes("Detalhe")));
-  assert.match(read("src/components/DemoForm.tsx"),/navigator\.clipboard\.writeText\(draft\)/);
-  assert.doesNotMatch(read("src/components/DemoForm.tsx"),/fetch\(|sessionStorage|localStorage|transport\.submit/);
+  assert.doesNotMatch(read("src/components/DemoForm.tsx"),/sessionStorage|localStorage|transport\.submit/);
 });
 test("SITE19 partners and careers are preview-only, no uploaded applicant data or receipt",()=>{
   const mount=read("src/components/v82-extra/InstitutionalIntakeMount.tsx");

@@ -71,7 +71,7 @@ const productConnections = [
 export default function ConstructionPage() {
   return (
     <>
-      <Header />
+      <Header dark />
       <main id="v82-main" tabIndex={-1} className={styles.page}>
         <section className={styles.hero}>
           <div className={`container ${styles.heroGrid}`}>
