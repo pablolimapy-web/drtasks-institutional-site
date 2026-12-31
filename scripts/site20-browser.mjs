@@ -41,6 +41,8 @@ try{
     await page.evaluate(()=>Promise.race([document.fonts.ready,new Promise(resolve=>setTimeout(resolve,2000))]));
     await page.waitForTimeout(200);
   }
+  // On a slow connection the HTML arrives long before the page reacts to clicks.
+  const active=async()=>{await page.waitForLoadState("load");await page.waitForTimeout(800);};
   async function check(label,fn){
     report.total++;pageErrors=[];
     try{await fn();assert(pageErrors.length===0,"Erros JS: "+pageErrors.join(" | "));report.passed++;console.log("PASS",label);}
@@ -91,6 +93,7 @@ try{
   await check("mobile: menu, isolamento, ciclo de foco, contato e retorno",async()=>{
     await visit("/",390,740);
     const trigger=page.locator(".v82-burger");
+    await active();
     await trigger.click();
     const drawer=page.locator("#v82-drawer");await drawer.waitFor({state:"visible"});
     await page.waitForFunction(()=>document.querySelector("main")?.closest("[inert]")!==null&&document.activeElement?.matches("#v82-drawer summary"));
@@ -111,17 +114,18 @@ try{
     await page.waitForFunction(()=>{const e=document.querySelector("[data-site20-eva-floating] button[aria-haspopup=dialog]"),c=e&&getComputedStyle(e);return c&&c.visibility==="visible"&&c.opacity==="1";});
     const a=await notice.boundingBox(),b=await launcher.boundingBox();
     assert(a&&b&&(a.y+a.height<=b.y+1||b.y+b.height<=a.y+1||a.x+a.width<=b.x+1),"Aviso sobreposto ao lançador.");
-    await notice.getByRole("button",{name:"Entendi"}).click();await notice.waitFor({state:"hidden"});
+    await notice.getByRole("button",{name:"Só o essencial"}).click();await notice.waitFor({state:"hidden"});
     await page.reload({waitUntil:"domcontentloaded"});
     await page.waitForTimeout(300);assert(await notice.count()===0,"Aviso não respeitou preferência armazenada.");
   });
   await check("mobile paisagem: aviso e controles cabem na janela",async()=>{
     await visit("/cookies",640,360);
     const notice=page.locator(".s19-cookie-notice");
+    await active();
     await page.getByRole("button",{name:"Exibir aviso novamente"}).click();
     await notice.waitFor({state:"visible"});
     const box=await notice.boundingBox();assert(box&&box.y>=0&&box.y+box.height<=360,"Aviso fora da janela.");
-    const action=notice.getByRole("button",{name:"Entendi"});
+    const action=notice.getByRole("button",{name:"Só o essencial"});
     await action.scrollIntoViewIfNeeded();await action.click();await notice.waitFor({state:"hidden"});
   });
   await check("EVA: popup, conversa por texto, Escape e retorno do foco sem contato real",async()=>{
@@ -149,6 +153,7 @@ try{
   await check("narração: botão de parar, transcrição e Escape",async()=>{
     await visit("/",1440,900);
     const trigger=page.locator(".site13-summary-trigger"),toggle=page.locator(".site13-transcript-toggle"),panel=page.locator(".site13-summary-transcript");
+    await active();
     await trigger.click();
     await page.waitForFunction(()=>document.querySelector(".site13-summary-trigger")?.getAttribute("aria-pressed")==="true");
     assert(await panel.isHidden(),"A transcrição só abre pelo Aa.");
